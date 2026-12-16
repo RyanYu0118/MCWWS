@@ -39,6 +39,15 @@ public final class ChineseItemNames {
 
     public static String lookup(String itemKey) {
         String normalized = Messages.normalizeKey(itemKey);
+        PotionVariant potion = PotionVariant.lookup(normalized);
+        if (potion != null) {
+            String effect = potion.type().getKey().getKey();
+            String name = names.get(potion.bottle().translationKey() + ".effect."
+                    + effect.replaceFirst("^(long_|strong_)", ""));
+            if (name != null) {
+                return name + (effect.startsWith("long_") ? "（延长）" : effect.startsWith("strong_") ? "（增强）" : "");
+            }
+        }
         Material material = Material.matchMaterial(normalized.toUpperCase(Locale.ROOT));
         if (material != null) {
             String translationKey = material.translationKey();

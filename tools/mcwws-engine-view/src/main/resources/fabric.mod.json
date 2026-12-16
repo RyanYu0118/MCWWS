@@ -1,0 +1,8 @@
+{
+ "schemaVersion":1,"id":"mcwws_engine_view","version":"1.0.0",
+ "name":"MCWWS_EngineView","authors":["RYAN STUDIO"],"environment":"client",
+ "icon":"assets/mcwws_engine_view/icon.png",
+ "entrypoints":{"client":["work.mcwws.engine.EngineView"]},
+ "mixins":["engine-view.mixins.json"],
+ "depends":{"minecraft":"26.3","fabric-api":"*","sodium":"0.9.4"}
+}

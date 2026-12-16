@@ -16,7 +16,8 @@ flight:
 # 同分类同方向的连续变动在 merge-window-ms 内累加成一条（飞行每秒扣费、Axiom 逐包扣费），
 # 单笔变动照常单独显示，与网页零钱明细一致。
 notify:
-  enabled: true
+  # 左下角浮层与 action bar 提示；关闭后余额变动只由各插件自己的聊天消息说明
+  enabled: false
   actionbar-fallback: true
   merge-window-ms: 2000
   format: "{color}{sign}{amount} &7· &f{label} &7· 余 &e{balance}"
@@ -30,8 +31,10 @@ notify:
     flight: 飞行消耗
     axiom: Axiom 建造
     axiom_undo: Axiom 撤销退款
+    axiom_salvage: Axiom 拆除回收
     worldedit: 创世神建造
     worldedit_undo: 创世神撤销退款
+    worldedit_salvage: 创世神拆除回收
     shop_sell: 出售物品
     shop_buy: 购买物品
     other: 经济变动

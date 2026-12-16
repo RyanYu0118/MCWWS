@@ -1,55 +1,55 @@
 last-known-name: GuuuuuLei
 level: 3
 items:
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:iron_leggings
   count: 1
   components:
     minecraft:damage: '67'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:mace
   count: 1
   components:
     minecraft:damage: '8'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:iron_boots
   count: 1
   components:
     minecraft:damage: '191'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:shield
   count: 1
   components:
     minecraft:banner_patterns: '[{color:"yellow",pattern:"minecraft:base"},{color:"black",pattern:"minecraft:half_horizontal_bottom"},{color:"yellow",pattern:"minecraft:triangle_bottom"},{color:"red",pattern:"minecraft:rhombus"},{color:"black",pattern:"minecraft:circle"},{color:"red",pattern:"minecraft:flower"},{color:"black",pattern:"minecraft:triangle_top"}]'
     minecraft:lore: '[{color:"#77CC00",fallback:"Releases radiation",italic:0b,translate:"incendium.item.radiation_shield.desc1"},{color:"#77CC00",fallback:"when
       blocking an attack",italic:0b,translate:"incendium.item.radiation_shield.desc2"},"",{color:"#FF8000",fallback:"Incendium",italic:1b,translate:"incendium"}]'
-    minecraft:tooltip_display: '{hidden_components:["minecraft:banner_patterns"]}'
     minecraft:custom_name: '{color:"#44FF00",fallback:"Radiation Shield",italic:0b,translate:"incendium.item.radiation_shield.name"}'
+    minecraft:tooltip_display: '{hidden_components:["minecraft:banner_patterns"]}'
     minecraft:custom_model_data: '{floats:[1450302.0f]}'
     minecraft:custom_data: '{incendium:{item:"radiation_shield"}}'
     minecraft:damage: '77'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:turtle_scute
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:blast_protection":4}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:golden_pickaxe
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:mending":1}'
     minecraft:damage: '2'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:white_banner
   count: 4
   components:
@@ -58,36 +58,36 @@ items:
     minecraft:rarity: '"uncommon"'
     minecraft:item_name: '{translate:"block.minecraft.ominous_banner"}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:sentry_armor_trim_smithing_template
   count: 2
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:diamond_chestplate
   count: 1
   components:
-    minecraft:enchantments: '{"minecraft:blast_protection":5,"minecraft:projectile_protection":10,"minecraft:protection":10,"minecraft:thorns":10,"minecraft:unbreaking":10}'
     minecraft:custom_name: '{extra:[{bold:1b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"幸运甲",underlined:0b}],text:""}'
+    minecraft:enchantments: '{"minecraft:blast_protection":5,"minecraft:projectile_protection":10,"minecraft:protection":10,"minecraft:thorns":10,"minecraft:unbreaking":10}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:bane_of_arthropods":4,"minecraft:protection":4}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:diamond_sword
   count: 1
   components:
     minecraft:damage: '1'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:diamond_boots
   count: 1
   components:
     minecraft:damage: '143'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:soul_torch
   count: 2
   components:
@@ -99,88 +99,88 @@ items:
     minecraft:custom_model_data: '{floats:[1450400.0f]}'
     minecraft:custom_data: '{incendium:{item:"torch_of_lunacy"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:diamond_helmet
   count: 1
   components:
     minecraft:damage: '143'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:lure":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:blue_terracotta
   count: 4
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:golden_helmet
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:mending":1,"minecraft:projectile_protection":4}'
     minecraft:damage: '23'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bow
   count: 1
   components:
-    minecraft:enchantments: '{"minecraft:power":2}'
     minecraft:custom_name: '{italic:0b,text:"Bow"}'
+    minecraft:enchantments: '{"minecraft:power":2}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:tide_armor_trim_smithing_template
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:ominous_bottle
   count: 1
   components:
     minecraft:ominous_bottle_amplifier: '1'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:honeycomb
   count: 5
   components:
     minecraft:custom_name: '{extra:[{bold:0b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"蜂蜜蜂蜡",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"HONEY_COMB"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:tipped_arrow
   count: 6
   components:
     minecraft:potion_contents: '{potion:"minecraft:weakness"}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:golden_helmet
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:protection":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:efficiency":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:gold_ingot
   count: 23
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:fishing_rod
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:unbreaking":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:elytra
   count: 1
   components:
     minecraft:damage: '431'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 7
   components:
@@ -191,68 +191,68 @@ items:
     minecraft:custom_model_data: '{floats:[2200512.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"CARGO_NODE"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:jigsaw
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:fortune":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:unbreaking":2}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:fishing_rod
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:luck_of_the_sea":1,"minecraft:lure":1,"minecraft:unbreaking":2}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bow
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:unbreaking":1}'
     minecraft:damage: '263'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:golden_sword
   count: 1
   components:
-    minecraft:enchantments: '{"minecraft:fire_aspect":5,"minecraft:looting":10,"minecraft:sharpness":10,"minecraft:unbreaking":10}'
     minecraft:custom_name: '{extra:[{bold:1b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"幸运剑",underlined:0b}],text:""}'
+    minecraft:enchantments: '{"minecraft:fire_aspect":5,"minecraft:looting":10,"minecraft:sharpness":10,"minecraft:unbreaking":10}'
     minecraft:damage: '27'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:fire_protection":2}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:density":2}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:iron_pickaxe
   count: 1
   components:
     minecraft:damage: '103'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:efficiency":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 5
   components:
@@ -262,11 +262,11 @@ items:
     minecraft:custom_model_data: '{floats:[2200511.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"CARGO_MANAGER"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:lily_pad
   count: 4
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:glow_ink_sac
   count: 64
   components:
@@ -274,69 +274,69 @@ items:
       2",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"RSC_EXAMPLE_DROP_FROM_BLOCK_ITEM_2"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bucket
   count: 5
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:copper_helmet
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:protection":2,"minecraft:unbreaking":2}'
     minecraft:damage: '112'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:fire_protection":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:potion
   count: 1
   components:
     minecraft:potion_contents: '{potion:"minecraft:fire_resistance"}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:infinity":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:music_disc_lava_chicken
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:nether_wart
   count: 3
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:crossbow
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:piercing":1}'
     minecraft:damage: '177'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:efficiency":3,"minecraft:impaling":4,"minecraft:protection":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:knockback":2}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:lunge":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:activator_rail
   count: 3
   components:
@@ -344,46 +344,46 @@ items:
     minecraft:custom_model_data: '{floats:[2200051.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"BASIC_CIRCUIT_BOARD"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bow
   count: 1
   components:
     minecraft:damage: '108'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:efficiency":2,"minecraft:power":2,"minecraft:protection":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bow
   count: 1
   components:
     minecraft:repair_cost: '15'
     minecraft:enchantments: '{"minecraft:flame":1,"minecraft:mending":1,"minecraft:power":5,"minecraft:punch":1,"minecraft:unbreaking":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:diamond_boots
   count: 1
   components:
-    minecraft:custom_name: '{extra:[{bold:1b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"幸运靴",underlined:0b}],text:""}'
     minecraft:enchantments: '{"minecraft:blast_protection":5,"minecraft:projectile_protection":10,"minecraft:protection":10,"minecraft:thorns":10,"minecraft:unbreaking":10}'
+    minecraft:custom_name: '{extra:[{bold:1b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"幸运靴",underlined:0b}],text:""}'
     minecraft:damage: '306'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:density":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:piercing":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:crossbow
   count: 1
   components:
@@ -391,82 +391,82 @@ items:
     minecraft:charged_projectiles: '[{id:"minecraft:arrow"}]'
     minecraft:damage: '299'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:bane_of_arthropods":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:brush
   count: 1
   components:
     minecraft:damage: '1'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:aqua_affinity":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:silk_touch":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:sharpness":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:black_glazed_terracotta
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:respiration":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:golden_sword
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:bane_of_arthropods":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:sharpness":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bone
   count: 3
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:breach":2}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:netherite_boots
   count: 1
   components:
     minecraft:repair_cost: '31'
     minecraft:enchantments: '{"minecraft:depth_strider":3,"minecraft:feather_falling":4,"minecraft:mending":1,"minecraft:protection":4,"minecraft:unbreaking":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:lure":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bowl
   count: 1
   components:
@@ -476,132 +476,130 @@ items:
     minecraft:custom_model_data: '{floats:[2200053.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GOLD_PAN"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:protection":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:potion
   count: 1
   components:
     minecraft:potion_contents: '{custom_color:16753920,custom_effects:[{ambient:1b,duration:180,id:"minecraft:fire_resistance",show_icon:1b}]}'
     minecraft:custom_name: '{extra:[{bold:0b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"幸运药水",underlined:0b}],text:""}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bow
   count: 1
   components:
     minecraft:damage: '322'
   schema_version: 1
-- DataVersion: 4903
-  id: minecraft:diamond_helmet
-  count: 1
-  components:
-    minecraft:repair_cost: '7'
-    minecraft:enchantments: '{"minecraft:protection":4}'
-    minecraft:damage: '266'
-  schema_version: 1
-- DataVersion: 4903
-  id: minecraft:bow
-  count: 1
-  components:
-    minecraft:damage: '341'
-  schema_version: 1
-- DataVersion: 4903
-  id: minecraft:golden_boots
-  count: 1
-  components:
-    minecraft:enchantments: '{"minecraft:protection":2}'
-  schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:potion
   count: 1
   components:
     minecraft:potion_contents: '{potion:"minecraft:strength"}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
+  id: minecraft:bow
+  count: 1
+  components:
+    minecraft:damage: '341'
+  schema_version: 1
+- DataVersion: 5023
+  id: minecraft:golden_boots
+  count: 1
+  components:
+    minecraft:enchantments: '{"minecraft:protection":2}'
+  schema_version: 1
+- DataVersion: 5023
+  id: minecraft:splash_potion
+  count: 1
+  components:
+    minecraft:potion_contents: '{potion:"minecraft:long_swiftness"}'
+  schema_version: 1
+- DataVersion: 5023
   id: minecraft:golden_leggings
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:blast_protection":4}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:power":4,"minecraft:smite":4}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:netherite_upgrade_smithing_template
   count: 3
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:redstone
   count: 45
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:golden_pickaxe
   count: 1
   components:
-    minecraft:enchantments: '{"minecraft:efficiency":10,"minecraft:fortune":10,"minecraft:unbreaking":10}'
     minecraft:custom_name: '{extra:[{bold:1b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"幸运镐",underlined:0b}],text:""}'
+    minecraft:enchantments: '{"minecraft:efficiency":10,"minecraft:fortune":10,"minecraft:unbreaking":10}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:ominous_bottle
   count: 1
   components:
     minecraft:ominous_bottle_amplifier: '3'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:crossbow
   count: 1
   components:
     minecraft:damage: '171'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bamboo_trapdoor
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:glass_bottle
   count: 2
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:golden_axe
   count: 1
   components:
-    minecraft:enchantments: '{"minecraft:efficiency":10,"minecraft:fortune":10,"minecraft:sharpness":10,"minecraft:unbreaking":10}'
     minecraft:custom_name: '{extra:[{bold:1b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"幸运斧",underlined:0b}],text:""}'
+    minecraft:enchantments: '{"minecraft:efficiency":10,"minecraft:fortune":10,"minecraft:sharpness":10,"minecraft:unbreaking":10}'
     minecraft:damage: '6'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:breach":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:potion
   count: 1
   components:
     minecraft:potion_contents: '{custom_color:8388608,custom_effects:[{ambient:1b,duration:180,id:"minecraft:strength",show_icon:1b}]}'
     minecraft:custom_name: '{extra:[{bold:0b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"幸运药水",underlined:0b}],text:""}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:brush
   count: 1
   components:
     minecraft:damage: '13'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:aqua_affinity":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:diamond_helmet
   count: 1
   components:
@@ -609,37 +607,37 @@ items:
     minecraft:enchantments: '{"minecraft:binding_curse":1,"minecraft:protection":3,"minecraft:unbreaking":2}'
     minecraft:trim: '{material:"minecraft:netherite",pattern:"minecraft:silence"}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bow
   count: 1
   components:
     minecraft:damage: '210'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:loyalty":2}'
   schema_version: 1
-- DataVersion: 4903
-  id: minecraft:splash_potion
+- DataVersion: 5023
+  id: minecraft:potion
   count: 1
   components:
-    minecraft:potion_contents: '{potion:"minecraft:long_swiftness"}'
+    minecraft:potion_contents: '{potion:"minecraft:long_water_breathing"}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:wheat_seeds
   count: 20
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:spider_eye
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:string
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:glow_ink_sac
   count: 64
   components:
@@ -647,7 +645,7 @@ items:
       2",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"RSC_EXAMPLE_DROP_FROM_BLOCK_ITEM_2"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:diamond_pickaxe
   count: 1
   components:
@@ -655,15 +653,15 @@ items:
     minecraft:enchantments: '{"minecraft:efficiency":4,"minecraft:fortune":2,"minecraft:unbreaking":3}'
     minecraft:damage: '488'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:gravel
   count: 25
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:iron_nugget
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 1
   components:
@@ -671,43 +669,43 @@ items:
     minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"末影人头",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"ENDERMAN_HEAD"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:smithing_table
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:iron_spear
   count: 1
   components:
     minecraft:damage: '196'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bow
   count: 1
   components:
     minecraft:damage: '101'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:end_rod
   count: 29
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:clay_ball
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:netherite_ingot
   count: 2
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:dirt
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:raw_iron
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:quartz
   count: 64
   components:
@@ -716,11 +714,11 @@ items:
     minecraft:custom_model_data: '{floats:[2202001.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"BORAX"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:milk_bucket
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:quartz
   count: 64
   components:
@@ -729,7 +727,7 @@ items:
     minecraft:custom_model_data: '{floats:[2202001.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"BORAX"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 1
   components:
@@ -739,11 +737,11 @@ items:
       - 原始植物: 空气",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"CLT_PLANT_AIR"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:rotten_flesh
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 4
   components:
@@ -752,7 +750,7 @@ items:
     minecraft:custom_model_data: '{floats:[2200974.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"OAK_APPLE"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:cooked_mutton
   count: 1
   components:
@@ -760,13 +758,13 @@ items:
     minecraft:custom_name: '{extra:[{bold:1b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"恶魂肉",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GHAST_ROU"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:goat_horn
   count: 1
   components:
     minecraft:instrument: '"minecraft:sing_goat_horn"'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:gunpowder
   count: 8
   components:
@@ -774,13 +772,13 @@ items:
     minecraft:custom_model_data: '{floats:[2200096.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"IRON_DUST"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:golden_shovel
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:mending":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 6
   components:
@@ -789,44 +787,44 @@ items:
     minecraft:custom_model_data: '{floats:[2200113.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"CARBON"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:golden_axe
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:unbreaking":2}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:splash_potion
   count: 1
   components:
     minecraft:potion_contents: '{potion:"minecraft:long_swiftness"}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:splash_potion
   count: 1
   components:
     minecraft:potion_contents: '{potion:"minecraft:long_swiftness"}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:splash_potion
   count: 1
   components:
     minecraft:potion_contents: '{potion:"minecraft:long_swiftness"}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:splash_potion
   count: 1
   components:
     minecraft:potion_contents: '{potion:"minecraft:long_swiftness"}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:golden_pickaxe
   count: 1
   components:
-    minecraft:enchantments: '{"minecraft:efficiency":10,"minecraft:fortune":10,"minecraft:unbreaking":10}'
     minecraft:custom_name: '{extra:[{bold:1b,color:"yellow",italic:0b,obfuscated:0b,strikethrough:0b,text:"幸运镐",underlined:0b}],text:""}'
+    minecraft:enchantments: '{"minecraft:efficiency":10,"minecraft:fortune":10,"minecraft:unbreaking":10}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:glow_ink_sac
   count: 64
   components:
@@ -834,7 +832,7 @@ items:
       2",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"RSC_EXAMPLE_DROP_FROM_BLOCK_ITEM_2"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:glow_ink_sac
   count: 64
   components:
@@ -842,38 +840,38 @@ items:
       2",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"RSC_EXAMPLE_DROP_FROM_BLOCK_ITEM_2"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:density":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bow
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:power":1}'
     minecraft:damage: '196'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:unbreaking":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:unbreaking":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:efficiency":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:quartz
   count: 64
   components:
@@ -882,13 +880,13 @@ items:
     minecraft:custom_model_data: '{floats:[2202001.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"BORAX"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:protection":2}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 1
   components:
@@ -896,7 +894,7 @@ items:
     minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"尸壳头",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"HUSK_HEAD"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:gunpowder
   count: 64
   components:
@@ -904,7 +902,7 @@ items:
     minecraft:custom_model_data: '{floats:[2200055.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"SIFTED_ORE"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 6
   components:
@@ -915,7 +913,7 @@ items:
     minecraft:custom_model_data: '{floats:[2200513.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"CARGO_NODE_INPUT"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 5
   components:
@@ -926,13 +924,13 @@ items:
     minecraft:custom_model_data: '{floats:[2200514.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"CARGO_NODE_OUTPUT"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:wooden_hoe
   count: 1
   components:
     minecraft:damage: '1'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 2
   components:
@@ -943,7 +941,7 @@ items:
     minecraft:custom_model_data: '{floats:[2200515.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"CARGO_NODE_OUTPUT_ADVANCED"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:furnace
   count: 4
   components:
@@ -958,7 +956,7 @@ items:
     minecraft:custom_model_data: '{floats:[2200524.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"ELECTRIC_SMELTERY_2"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 6
   components:
@@ -968,55 +966,55 @@ items:
     minecraft:custom_model_data: '{floats:[2200339.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"ENERGY_REGULATOR"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bow
   count: 1
   components:
     minecraft:damage: '376'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bow
   count: 1
   components:
     minecraft:damage: '305'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bedrock
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:iron_shovel
   count: 1
   components:
     minecraft:damage: '189'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bow
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:unbreaking":1}'
     minecraft:damage: '301'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:stick
   count: 1
   components:
-    minecraft:custom_name: '{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"爷爷的拐杖",underlined:0b}],text:""}'
     minecraft:enchantments: '{"minecraft:knockback":5}'
+    minecraft:custom_name: '{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"爷爷的拐杖",underlined:0b}],text:""}'
     minecraft:custom_model_data: '{floats:[2200012.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GRANDPAS_WALKING_STICK"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:flint_and_steel
   count: 1
   components:
     minecraft:damage: '19'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:sea_pickle
   count: 4
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:nautilus_shell
   count: 1
   components:
@@ -1024,35 +1022,35 @@ items:
     minecraft:custom_model_data: '{floats:[2203098.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_CLAM"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:leather_boots
   count: 1
   components:
     minecraft:damage: '45'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:heart_pottery_sherd
   count: 15
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:string
   count: 30
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:firework_rocket
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:fire_protection":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:wildflowers
   count: 13
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 32
   components:
@@ -1061,7 +1059,7 @@ items:
     minecraft:custom_model_data: '{floats:[2201007.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"LEMON"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:quartz
   count: 59
   components:
@@ -1070,7 +1068,7 @@ items:
     minecraft:custom_model_data: '{floats:[2202001.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"BORAX"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 9
   components:
@@ -1078,7 +1076,7 @@ items:
     minecraft:custom_model_data: '{floats:[2200989.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"COCONUT_SAPLING"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 4
   components:
@@ -1086,7 +1084,7 @@ items:
     minecraft:custom_model_data: '{floats:[2201026.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"PLUM_SAPLING"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 2
   components:
@@ -1095,7 +1093,7 @@ items:
     minecraft:custom_name: '{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"杂音",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"ZAYIN"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 2
   components:
@@ -1103,7 +1101,7 @@ items:
     minecraft:custom_model_data: '{floats:[2201024.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"PINEAPPLE_BUSH"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 3
   components:
@@ -1111,7 +1109,7 @@ items:
     minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"卫道士头",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"VINDICATOR_HEAD"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 34
   components:
@@ -1120,14 +1118,14 @@ items:
     minecraft:custom_model_data: '{floats:[2201027.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"POMEGRANATE"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:leather
   count: 4
   components:
     minecraft:custom_name: '{extra:[{bold:0b,color:"green",italic:0b,obfuscated:0b,strikethrough:0b,text:"示例生物掉落物品",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"RSC_EXAMPLE_MOB_DROP"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:brown_mushroom
   count: 22
   components:
@@ -1135,7 +1133,7 @@ items:
     minecraft:custom_model_data: '{floats:[2203096.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_KING_OYSTER_MUSHROOM"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 3
   components:
@@ -1144,7 +1142,7 @@ items:
     minecraft:custom_model_data: '{floats:[2201011.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"LIME"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:melon_seeds
   count: 2
   components:
@@ -1152,7 +1150,7 @@ items:
     minecraft:custom_model_data: '{floats:[2203045.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_TURNIP_SEEDS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:glow_ink_sac
   count: 36
   components:
@@ -1160,18 +1158,18 @@ items:
       2",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"RSC_EXAMPLE_DROP_FROM_BLOCK_ITEM_2"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:white_dye
   count: 1
   components:
     minecraft:custom_name: '{extra:[{bold:0b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"幽灵精华",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"DYNATECH_GHOSTLY_ESSENCE"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:prismarine_crystals
   count: 3
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 1
   components:
@@ -1179,7 +1177,7 @@ items:
     minecraft:custom_model_data: '{floats:[2201020.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"PEACH_SAPLING"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 1
   components:
@@ -1187,19 +1185,19 @@ items:
     minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"溺尸头",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"DROWNED_HEAD"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:chainmail_leggings
   count: 1
   components:
     minecraft:damage: '211'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:golden_helmet
   count: 1
   components:
     minecraft:damage: '70'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 2
   components:
@@ -1208,14 +1206,14 @@ items:
     minecraft:custom_name: '{extra:[{bold:1b,color:"dark_red",italic:0b,obfuscated:0b,strikethrough:0b,text:"碳化的心脏",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"CREEPER_COAL_HEART"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 1
   components:
     minecraft:profile: '{id:[I;-1745674856,-1421657131,-1350432447,904298691],name:"CS-CoreLib",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvYTAwYzMwMjMzZmU0NmZiOTgzZWY2YzQ2YzAyYzllYzNlMmIyYjkxZmRmYjkxNmNiYTg3MjFiMjM1ZjI3M2Y5OCJ9fX0="}]}'
     minecraft:custom_name: '{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"杂音",underlined:0b}],text:""}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 6
   components:
@@ -1224,7 +1222,7 @@ items:
     minecraft:custom_model_data: '{floats:[2200998.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"DRAGON_FRUIT"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 1
   components:
@@ -1232,7 +1230,7 @@ items:
     minecraft:custom_model_data: '{floats:[2200999.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"DRAGON_FRUIT_SAPLING"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 3
   components:
@@ -1241,23 +1239,23 @@ items:
     minecraft:custom_name: '{extra:[{bold:1b,color:"dark_purple",italic:0b,obfuscated:0b,strikethrough:0b,text:"非线性思维",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"FEIXIANXINGSW"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:spruce_log
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:spruce_log
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:spruce_log
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:spruce_log
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:carrot
   count: 3
   components:
@@ -1265,19 +1263,19 @@ items:
     minecraft:custom_model_data: '{floats:[2203066.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_CASSAVA"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:dark_oak_leaves
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:dark_oak_sapling
   count: 3
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:dark_oak_log
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:brown_mushroom
   count: 20
   components:
@@ -1285,23 +1283,23 @@ items:
     minecraft:custom_model_data: '{floats:[2203095.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_ENOKI_MUSHROOMS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:spruce_log
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:dark_oak_leaves
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:dark_oak_leaves
   count: 59
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:spruce_sapling
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 3
   components:
@@ -1309,21 +1307,21 @@ items:
     minecraft:custom_name: '{extra:[{bold:0b,click_event:{action:"open_url",url:"http://entity.minecraft.spider头"},color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"entity.minecraft.spider头",underlined:0b},{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"SPIDER_HEAD"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:rotten_flesh
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:netherite_sword
   count: 1
   components:
     minecraft:lore: '[{extra:[{bold:1b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"钛合金制的剑",underlined:0b}],text:""},"",{extra:[{bold:0b,color:"dark_aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"至尊武器",underlined:0b}],text:""},{extra:[{bold:0b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"灵魂绑定",underlined:0b}],text:""}]'
-    minecraft:custom_name: '{extra:[{bold:1b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"钛合金剑",underlined:0b}],text:""}'
     minecraft:enchantments: '{"minecraft:fire_aspect":2,"minecraft:sharpness":8,"minecraft:unbreaking":8}'
+    minecraft:custom_name: '{extra:[{bold:1b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"钛合金剑",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"SUPREME_TITANIUM_SWORD"}}'
     minecraft:damage: '24'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 2
   components:
@@ -1331,11 +1329,11 @@ items:
     minecraft:custom_model_data: '{floats:[2203090.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_LYCHEE_SAPLING"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:light_gray_wool
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:beetroot_seeds
   count: 2
   components:
@@ -1343,11 +1341,11 @@ items:
     minecraft:custom_model_data: '{floats:[2203043.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_SORGHUM_SEEDS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:porkchop
   count: 18
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:cocoa_beans
   count: 2
   components:
@@ -1355,7 +1353,7 @@ items:
     minecraft:custom_model_data: '{floats:[2203081.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_RED_BEANS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:vine
   count: 1
   components:
@@ -1363,7 +1361,7 @@ items:
     minecraft:custom_model_data: '{floats:[2203088.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_VANILLA_PLANT"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 1
   components:
@@ -1371,7 +1369,7 @@ items:
     minecraft:custom_model_data: '{floats:[2201016.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"ONION_BUSH"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:wheat_seeds
   count: 2
   components:
@@ -1379,11 +1377,11 @@ items:
     minecraft:custom_model_data: '{floats:[2203039.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_BARLEY_SEEDS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:feather
   count: 3
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:beetroot_seeds
   count: 3
   components:
@@ -1391,7 +1389,7 @@ items:
     minecraft:custom_model_data: '{floats:[2203036.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_OATS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:pumpkin_seeds
   count: 1
   components:
@@ -1399,7 +1397,7 @@ items:
     minecraft:custom_model_data: '{floats:[2203067.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_LENTILS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 2
   components:
@@ -1407,7 +1405,7 @@ items:
     minecraft:custom_model_data: '{floats:[2200983.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"CABBAGE_BUSH"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:pumpkin_seeds
   count: 1
   components:
@@ -1415,7 +1413,7 @@ items:
     minecraft:custom_model_data: '{floats:[2203080.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_CUMIN_SEEDS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:melon_seeds
   count: 1
   components:
@@ -1424,7 +1422,7 @@ items:
     minecraft:custom_model_data: '{floats:[2203050.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_BOK_CHOY_SEEDS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:pumpkin_seeds
   count: 4
   components:
@@ -1432,15 +1430,15 @@ items:
     minecraft:custom_model_data: '{floats:[2203034.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_RICE"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:chicken
   count: 10
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:orange_tulip
   count: 4
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 1
   components:
@@ -1448,7 +1446,7 @@ items:
     minecraft:custom_model_data: '{floats:[2201038.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"TOMATO_BUSH"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:wheat_seeds
   count: 1
   components:
@@ -1456,19 +1454,19 @@ items:
     minecraft:custom_model_data: '{floats:[2203070.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_PEAS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:melon_slice
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:birch_sapling
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:mangrove_propagule
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:pumpkin_seeds
   count: 2
   components:
@@ -1476,11 +1474,11 @@ items:
     minecraft:custom_model_data: '{floats:[2203083.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_CANTALOUPE_SEEDS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:dandelion
   count: 4
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 1
   components:
@@ -1488,7 +1486,7 @@ items:
     minecraft:custom_model_data: '{floats:[2201001.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"ELDERBERRY_BUSH"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 2
   components:
@@ -1496,7 +1494,7 @@ items:
     minecraft:custom_model_data: '{floats:[2201008.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"LEMON_SAPLING"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 2
   components:
@@ -1504,7 +1502,7 @@ items:
     minecraft:custom_model_data: '{floats:[2200995.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"CRANBERRY_BUSH"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:pumpkin_seeds
   count: 1
   components:
@@ -1512,113 +1510,113 @@ items:
     minecraft:custom_model_data: '{floats:[2203076.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_CAULIFLOWER_SEEDS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:iron_ingot
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:mutton
   count: 9
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:crafting_table
   count: 2
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:spruce_sapling
   count: 19
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:torch
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:minecart
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:pumpkin_seeds
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:cocoa_beans
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:diamond
   count: 1
   components:
     minecraft:custom_name: '{italic:0b,text:"Diamond"}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:custom_name: '{italic:0b,text:"Enchanted Book"}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:spruce_pressure_plate
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bow
   count: 1
   components:
     minecraft:damage: '319'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:white_wool
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:flint
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:leather
   count: 9
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:slime_ball
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:clay_ball
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:brown_mushroom_block
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:beetroot_seeds
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:melon_seeds
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:snowball
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:gunpowder
   count: 6
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:ender_pearl
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:cobblestone
   count: 27
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:melon_seeds
   count: 2
   components:
@@ -1626,11 +1624,11 @@ items:
     minecraft:custom_model_data: '{floats:[2203065.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_PARSLEY_SEEDS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:torch
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:pumpkin_seeds
   count: 1
   components:
@@ -1638,7 +1636,7 @@ items:
     minecraft:custom_model_data: '{floats:[2203086.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_SESAME_SEEDS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:fern
   count: 11
   components:
@@ -1646,7 +1644,7 @@ items:
     minecraft:custom_model_data: '{floats:[2203093.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_FIDDLEHEADS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:beetroot_seeds
   count: 2
   components:
@@ -1654,7 +1652,7 @@ items:
     minecraft:custom_model_data: '{floats:[2203058.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_SPINACH_SEEDS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 1
   components:
@@ -1662,7 +1660,7 @@ items:
     minecraft:custom_model_data: '{floats:[2201010.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"LETTUCE_BUSH"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:pumpkin_seeds
   count: 2
   components:
@@ -1670,7 +1668,7 @@ items:
     minecraft:custom_model_data: '{floats:[2203041.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_RYE_SEEDS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:beetroot_seeds
   count: 1
   components:
@@ -1678,7 +1676,7 @@ items:
     minecraft:custom_model_data: '{floats:[2203037.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_SOYBEANS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 2
   components:
@@ -1686,32 +1684,32 @@ items:
     minecraft:custom_model_data: '{floats:[2200977.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"BLACK_PEPPER_BUSH"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bowl
   count: 4
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:copper_chestplate
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:blast_protection":2,"minecraft:unbreaking":2}'
     minecraft:damage: '153'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bow
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:unbreaking":1}'
     minecraft:damage: '383'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:golden_chestplate
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:unbreaking":1}'
     minecraft:damage: '60'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 1
   components:
@@ -1719,26 +1717,26 @@ items:
     minecraft:custom_model_data: '{floats:[2201018.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"ORANGE_SAPLING"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:leather_helmet
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:blast_protection":1}'
     minecraft:damage: '48'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:golden_apple
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:waxed_cut_copper
   count: 6
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:book
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 1
   components:
@@ -1747,7 +1745,7 @@ items:
     minecraft:custom_name: '{extra:[{bold:0b,color:"dark_green",italic:0b,obfuscated:0b,strikethrough:0b,text:"Forest雄蜂",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"FOREST_DRONE","slimybees:bee_type":"species:forest;species:forest|productivity:normal;productivity:normal|fertility:normal;fertility:normal|lifespan:long;lifespan:long|range:very_long;range:very_long|plant:none;plant:none|effect:none;effect:none"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 48
   components:
@@ -1755,7 +1753,7 @@ items:
     minecraft:custom_model_data: '{floats:[2201022.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"PEAR_SAPLING"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 1
   components:
@@ -1764,7 +1762,7 @@ items:
     minecraft:custom_model_data: '{floats:[2200976.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"BLACK_PEPPER"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 1
   components:
@@ -1773,13 +1771,13 @@ items:
     minecraft:custom_model_data: '{floats:[2201013.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"MUSTARD_SEED"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bowl
   count: 16
   components:
     minecraft:custom_name: '{italic:0b,text:"Bowl"}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 14
   components:
@@ -1788,7 +1786,7 @@ items:
     minecraft:custom_model_data: '{floats:[2201021.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"PEAR"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:brown_mushroom
   count: 20
   components:
@@ -1796,29 +1794,29 @@ items:
     minecraft:custom_model_data: '{floats:[2203097.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_BUTTON_MUSHROOM"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:stone
   count: 5
   components:
     minecraft:custom_name: '{italic:0b,text:"Tombstone"}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:firework_rocket
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:emerald
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:allium
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:acacia_sapling
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_sapling
   count: 1
   components:
@@ -1826,7 +1824,7 @@ items:
     minecraft:custom_model_data: '{floats:[2201034.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"SWEET_POTATO_BUSH"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:light
   count: 14
   components:
@@ -1836,101 +1834,101 @@ items:
       ",underlined:0b}]'
     minecraft:custom_data: '{PublicBukkitValues:{"mcwws:order_id":"46","mcwws:order_uuid":"55c6edae-e258-4161-8bcf-e7ee12a5c840","mcwws:pickup_code":"PVGHNC"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_trapdoor
   count: 60
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:tropical_fish
   count: 2
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:flower_pot
   count: 29
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:coal
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:spruce_leaves
   count: 24
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bone_meal
   count: 3
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:dirt
   count: 56
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:spruce_log
   count: 53
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:poppy
   count: 11
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:salmon
   count: 10
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:cod
   count: 18
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:pufferfish
   count: 2
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:beef
   count: 15
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:iron_nugget
   count: 17
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:gold_nugget
   count: 25
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:light
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:glowstone_dust
   count: 2
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:raw_iron
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:sugar
   count: 5
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:rabbit_foot
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:rabbit_hide
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:leather_boots
   count: 1
   components:
     minecraft:damage: '14'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:smooth_quartz_slab
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:mutton
   count: 4
   components:
@@ -1938,7 +1936,7 @@ items:
     minecraft:custom_model_data: '{floats:[2203099.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_RAW_CHEVON"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 17
   components:
@@ -1948,22 +1946,22 @@ items:
       - 原始植物: 大地",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"CLT_PLANT_EARTH"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:coal
   count: 31
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:cooked_porkchop
   count: 7
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:crossbow
   count: 1
   components:
     minecraft:charged_projectiles: '[{id:"minecraft:arrow"}]'
     minecraft:damage: '380'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 11
   components:
@@ -1972,51 +1970,51 @@ items:
     minecraft:custom_model_data: '{floats:[2201019.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"PEACH"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:blue_ice
   count: 16
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:lever
   count: 2
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:minecart
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:minecart
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:hopper_minecart
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:minecart
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:minecart
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:minecart
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:rail
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:copper_ingot
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_fence
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 5
   components:
@@ -2024,120 +2022,112 @@ items:
     minecraft:custom_name: '{extra:[{bold:0b,click_event:{action:"open_url",url:"http://entity.minecraft.guardian头"},color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"entity.minecraft.guardian头",underlined:0b},{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GUARDIAN_HEAD"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:potion
   count: 1
   components:
     minecraft:potion_contents: '{potion:"minecraft:water"}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:pitcher_plant
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:blackstone
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:blackstone
   count: 63
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:white_concrete
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:white_concrete
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:white_concrete
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:verdant_froglight
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:white_concrete
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:golden_sword
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:mending":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:multishot":1}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:elytra
   count: 1
   components:
     minecraft:damage: '363'
   schema_version: 1
-- DataVersion: 4903
-  id: minecraft:cooked_chicken
-  count: 2
-  components:
-    minecraft:lore: '[{extra:[{bold:0b,color:"gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"野味？",underlined:0b}],text:""}]'
-    minecraft:custom_name: '{extra:[{bold:1b,color:"dark_gray",italic:0b,obfuscated:0b,strikethrough:0b,text:"蝙蝠肉",underlined:0b}],text:""}'
-    minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"BAT_ROU"}}'
-  schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bamboo_trapdoor
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:smooth_quartz_slab
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:iron_ingot
   count: 5
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:smooth_quartz_slab
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bamboo_trapdoor
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:trident
   count: 1
   components:
     minecraft:damage: '112'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:smooth_quartz_slab
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:golden_axe
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:unbreaking":3}'
     minecraft:damage: '5'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:sulfur
   count: 2
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:baked_potato
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:light
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:pumpkin_seeds
   count: 1
   components:
@@ -2145,53 +2135,53 @@ items:
     minecraft:custom_model_data: '{floats:[2203085.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_HONEYDEW_MELON_SEEDS"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:sea_lantern
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:sea_lantern
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:sea_lantern
   count: 40
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:barrel
   count: 7
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:book
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:book
   count: 12
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bamboo_trapdoor
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bamboo_trapdoor
   count: 7
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:smooth_quartz_stairs
   count: 25
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:smooth_quartz_slab
   count: 40
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:leather_helmet
   count: 1
   components:
     minecraft:damage: '51'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:prismarine_shard
   count: 23
   components:
@@ -2199,57 +2189,57 @@ items:
     minecraft:custom_model_data: '{floats:[2203102.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"GN_GUARDIAN_FIN"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:lectern
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:red_mushroom
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:spider_eye
   count: 8
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:elytra
   count: 1
   components:
     minecraft:repair_cost: '1'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:elytra
   count: 1
   components:
     minecraft:repair_cost: '1'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:elytra
   count: 1
   components:
     minecraft:repair_cost: '1'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:elytra
   count: 1
   components:
     minecraft:repair_cost: '1'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:phantom_membrane
   count: 44
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bow
   count: 1
   components:
     minecraft:damage: '343'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:glass
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:magma_cream
   count: 25
   components:
@@ -2257,35 +2247,35 @@ items:
     minecraft:custom_name: '{extra:[{bold:1b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"魔法膏",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"MAGIC_CREAM"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:glass
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:lunge":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:glass
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_boat
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:splash_potion
   count: 1
   components:
     minecraft:potion_contents: '{potion:"minecraft:strong_healing"}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:wheat
   count: 2
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 12
   components:
@@ -2294,99 +2284,99 @@ items:
     minecraft:custom_model_data: '{floats:[2201025.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"PLUM"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:netherite_pickaxe
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:fortune":3}'
     minecraft:damage: '200'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:netherite_leggings
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:fire_protection":3,"minecraft:unbreaking":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:netherite_sword
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:fire_aspect":2,"minecraft:knockback":2,"minecraft:looting":3,"minecraft:smite":5}'
     minecraft:damage: '12'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:netherite_sword
   count: 1
   components:
     minecraft:damage: '885'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:turtle_helmet
   count: 1
   components:
     minecraft:damage: '6'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:ink_sac
   count: 10
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:elytra
   count: 1
   components:
     minecraft:repair_cost: '1'
     minecraft:damage: '349'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:cooked_cod
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:fortune":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:knockback":2}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:knockback":2}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:glass
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:lantern
   count: 36
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:glass
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bookshelf
   count: 48
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:copper_helmet
   count: 1
   components:
     minecraft:enchantments: '{"minecraft:protection":3,"minecraft:respiration":2,"minecraft:unbreaking":3}'
     minecraft:damage: '77'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:stick
   count: 3
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 3
   components:
@@ -2394,7 +2384,7 @@ items:
     minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"史莱姆头",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"SLIME_HEAD"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 1
   components:
@@ -2402,7 +2392,7 @@ items:
     minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"绵羊头",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"SHEEP_HEAD"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 1
   components:
@@ -2410,84 +2400,78 @@ items:
     minecraft:custom_name: '{extra:[{bold:0b,color:"white",italic:0b,obfuscated:0b,strikethrough:0b,text:"蜘蛛头",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"SPIDER_HEAD"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bow
   count: 1
   components:
     minecraft:damage: '377'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_boat
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_boat
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_boat
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_boat
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_boat
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_boat
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_boat
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:oak_boat
   count: 1
   schema_version: 1
-- DataVersion: 4903
-  id: minecraft:enchanted_book
-  count: 1
-  components:
-    minecraft:stored_enchantments: '{"minecraft:mending":1}'
-  schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:enchanted_book
   count: 1
   components:
     minecraft:stored_enchantments: '{"minecraft:looting":3}'
     minecraft:repair_cost: '3'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:rotten_flesh
   count: 2
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:slime_ball
   count: 32
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:netherite_spear
   count: 1
   components:
     minecraft:damage: '1352'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:spectral_arrow
   count: 35
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:emerald
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:emerald
   count: 11
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:beef
   count: 5
   components:
@@ -2496,41 +2480,41 @@ items:
     minecraft:custom_name: '{extra:[{bold:1b,color:"aqua",italic:0b,obfuscated:0b,strikethrough:0b,text:"人肉",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"VILLAGER_ROU"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:compass
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:arrow
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:packed_ice
   count: 54
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:shears
   count: 1
   components:
     minecraft:damage: '67'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:shears
   count: 1
   components:
     minecraft:damage: '3'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:light
   count: 40
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:obsidian
   count: 2
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
-  count: 2
+  count: 1
   components:
     minecraft:profile: '{id:[I;1147247507,747124443,-1528363618,-1287761749],name:"CS-CoreLib",properties:[{name:"textures",value:"eyJ0ZXh0dXJlcyI6eyJTS0lOIjp7InVybCI6Imh0dHA6Ly90ZXh0dXJlcy5taW5lY3JhZnQubmV0L3RleHR1cmUvMzJkNDEwNDJjZTk5MTQ3Y2MzOGNhYzllNDY3NDE1NzZlN2VlNzkxMjgzZTZmYWM4ZDMyOTJjYWUyOTM1ZjFmIn19fQ=="}]}'
     minecraft:lore: '["",{extra:[{bold:0b,italic:0b,obfuscated:0b,strikethrough:0b,text:"可以把不要的物品放进这里",underlined:0b}],text:""}]'
@@ -2538,26 +2522,26 @@ items:
     minecraft:custom_model_data: '{floats:[2200519.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"TRASH_CAN_BLOCK"}}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:ladder
   count: 61
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:spruce_stairs
   count: 62
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:glow_lichen
   count: 56
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:bow
   count: 1
   components:
     minecraft:repair_cost: '63'
     minecraft:enchantments: '{"minecraft:flame":1,"minecraft:mending":1,"minecraft:power":5,"minecraft:unbreaking":3}'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:player_head
   count: 1
   components:
@@ -2568,61 +2552,59 @@ items:
     minecraft:custom_model_data: '{floats:[2200013.0f]}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"PORTABLE_CRAFTER"}}'
   schema_version: 1
-- DataVersion: 4903
-  id: minecraft:potion
-  count: 1
-  components:
-    minecraft:potion_contents: '{potion:"minecraft:long_water_breathing"}'
-  schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:spruce_planks
   count: 17
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:mycelium
   count: 20
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:lime_wool
   count: 64
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:polished_deepslate_stairs
   count: 7
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:prismarine_shard
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:spruce_trapdoor
   count: 1
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:birch_stairs
   count: 55
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:iron_axe
   count: 1
   components:
     minecraft:damage: '2'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:iron_axe
   count: 1
   components:
     minecraft:damage: '124'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:flint_and_steel
   count: 1
   components:
     minecraft:damage: '12'
   schema_version: 1
-- DataVersion: 4903
+- DataVersion: 5023
   id: minecraft:stone_brick_stairs
   count: 61
+  schema_version: 1
+- DataVersion: 5023
+  id: minecraft:painting
+  count: 6
   schema_version: 1
 multiplier: 1.0
 ignore-item-value: false

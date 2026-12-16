@@ -42,6 +42,7 @@ regions:
     location-flags-only-inside-regions: false
     max-region-count-per-player:
         default: 7
+    use-pre-creature-spawn-event: false
 auto-invincible: false
 auto-invincible-group: false
 auto-no-drowning-group: false
@@ -169,6 +170,7 @@ dynamics:
     disable-copper-block-fade: false
     snow-fall-blocks: []
     disable-soil-moisture-change: false
+    disable-lava-harden: false
 blacklist:
     use-as-whitelist: false
     logging:

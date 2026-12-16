@@ -8,7 +8,7 @@ $McwwsJar = Get-McwwsPluginJarPaths -RepoRoot $Root -PluginName "MCWWS_WebHost" 
 $JarOut = $McwwsJar.JarOut
 $JarOutNew = $McwwsJar.JarOutNew
 
-$PaperApi = Join-Path $Root "libraries/io/papermc/paper/paper-api/1.21.11-R0.1-SNAPSHOT/paper-api-1.21.11-R0.1-SNAPSHOT.jar"
+$PaperApi = Join-Path $Root "libraries/io/papermc/paper/paper-api/26.3.build.273-stable/paper-api-26.3.build.273-stable.jar"
 $Libs = @(
     (Join-Path $Root "libraries/com/google/guava/guava/33.3.1-jre/guava-33.3.1-jre.jar"),
     (Join-Path $Root "libraries/com/google/guava/failureaccess/1.0.2/failureaccess-1.0.2.jar"),
@@ -21,6 +21,7 @@ $Libs = @(
     (Join-Path $Root "libraries/org/jetbrains/annotations/24.1.0/annotations-24.1.0.jar")
 )
 
+$Libs += (Get-ChildItem "$Root/libraries/net/kyori","$Root/libraries/org/jetbrains" -Recurse -Filter *.jar | Sort-Object Name -Descending).FullName
 $Cp = (@($PaperApi) + $Libs) -join ';'
 if (-not (Test-Path $PaperApi)) { throw "Missing paper-api: $PaperApi" }
 
@@ -42,3 +43,4 @@ if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
 Copy-Item -Recurse -Force (Join-Path $Res "*") $Out
 Publish-McwwsPluginJar -JarExe $JarExe -ClassesDir $Out -JarPaths $McwwsJar -PluginName "MCWWS_WebHost"
+

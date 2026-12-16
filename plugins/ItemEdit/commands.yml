@@ -80,6 +80,10 @@ itemedit:
     name: ''
   equipment:
     name: ''
+  kinetic:
+    name: kinetic
+  pierce:
+    name: pierce
 serveritem:
   give:
     name: give
@@ -137,3 +141,101 @@ itemstorage:
     name: update
   show:
     name: show
+itemeditfood:
+  help:
+    name: help
+    commands_per_page: 8
+  saturation:
+    name: saturation
+  canalwayseat:
+    name: canalwayseat
+  eatticks:
+    name: eatticks
+  addeffect:
+    name: addeffect
+  removeeffect:
+    name: removeeffect
+  reseteffects:
+    name: reseteffects
+  animation:
+    name: animation
+  convertto:
+    name: convertto
+  consumeparticles:
+    name: consumeparticles
+  nutrition:
+    name: nutrition
+  sound:
+    name: sound
+  info:
+    name: info
+  reset:
+    name: reset
+itemeditequipment:
+  help:
+    name: help
+    commands_per_page: 8
+  clear:
+    name: clear
+  slot:
+    name: slot
+  allowedentities:
+    name: allowedentities
+  equipsound:
+    name: equipsound
+  equiponinteract:
+    name: equiponinteract
+  dispensable:
+    name: dispensable
+  damageonhurt:
+    name: damageonhurt
+  swappable:
+    name: swappable
+  canbesheared:
+    name: canbesheared
+  cameraoverlay:
+    name: cameraoverlay
+  shearingsound:
+    name: shearingsound
+  model:
+    name: model
+  info:
+    name: info
+itemeditkinetic:
+  help:
+    name: help
+    commands_per_page: 8
+  contactcooldownticks:
+    name: contactcooldownticks
+  damagemultiplier:
+    name: damagemultiplier
+  delayticks:
+    name: delayticks
+  forwardmovement:
+    name: forwardmovement
+  hitsound:
+    name: hitsound
+  sound:
+    name: sound
+  damageconditions:
+    name: damageconditions
+  knockbackconditions:
+    name: knockbackconditions
+  dismountconditions:
+    name: dismountconditions
+  info:
+    name: info
+itemeditpiercing:
+  help:
+    name: help
+    commands_per_page: 8
+  dealsknockback:
+    name: dealsknockback
+  dismounts:
+    name: dismounts
+  hitsound:
+    name: hitsound
+  sound:
+    name: sound
+  info:
+    name: info

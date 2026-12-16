@@ -1,1115 +1,1438 @@
-player-only: '&4[&cItemEdit&4] &cCommand for Players only'
-no-item-on-hand: '&4[&cItemEdit&4] &cYou need to hold an item in hand'
-lack-permission: '&4[&cItemEdit&4] &cYou lack of permission %permission%'
-lack-permission-generic: '&4[&cItemEdit&4] &cYou don''t have permission to use this command'
-blocked-by-censure: '&4[&cItemEdit&4] &cYou can''t use this text, it contains blocked words'
-blocked-by-type-restriction: '&4[&cItemEdit&4] &cYou can''t rename this item'
-blocked-by-type-restriction-lore: '&4[&cItemEdit&4] &cYou can''t edit lore on this item'
-blocked-by-lore-line-limit: '&4[&cItemEdit&4] &cYou can''t add more lore lines on this item'
-blocked-by-lore-length-limit: '&4[&cItemEdit&4] &cYou can''t set lines longer than %limit% chars'
-blocked-by-rename-length-limit: '&4[&cItemEdit&4] &cYou can''t set names longer than %limit% chars'
-itemedit:
+generic:
   help:
-    header: "&9&lItemEdit - Help"
-    header-sub: "&9&lItemEdit %sub% - Help"
-    footer: "%prev_clickable% &9&lHelp [%page%/%max_page%] %next_clickable%"
-    next_text: " &d&l>&m> >&r "
-    prev_text: " &d&l&m< <&d&l< "
-    next_void: " &8&l>&m> >&r "
-    prev_void: " &8&l&m< <&8&l< "
-    next_hover: "&6&lGo to page %target%"
-    prev_hover: "&6&lGo to page %target%"
-    description:
-      - '&6&lShows help'
-      - ''
-      - '&e[page] &bhelp page'
-      - '&e[subcommand] &bhelp for subcommand'
-    params: '[page/subcommand]'
-  rename:
-    description:
-      - '&6&lSet item''s name'
-      - ''
-      - '&b&lTip: &btype &e-clear &bto revert name to default'
-      - '&b&lTip: &btype &e-copy &bto copy the name'
-      - '&b&lTip: &btype &e-paste &bto paste previously copied value'
-    params: '<name>'
-  lore:
-    description:
-      - '&6&lEdit lore'
-      - ''
-      - '&eAdd <text> &b- add text on a new line'
-      - '&eInsert <line> <text> &b- add text on selected line'
-      - '&eSet <line> <text> &b- set or replace text on chosen line'
-      - '&eRemove <line> &b- remove chosen line'
-      - '&eReset &b- remove all lines'
-      - '&eCopy &b- copy current item lore to paste it later'
-      - '&eCopyBook &b- same as copy but from pages of a book as lines'
-      - '&eCopyFile <path> &b- same as copy but from loreCopy.yml'
-      - '&ePaste &b- paste the last copied lore'
-      - '&eReplace <replaced> <replacer> &b- replace all occurrences'
-    params: '<add/set/remove...> [...]'
-    set:
-      params: '<line> <text>'
-      description:
-        - '&6&lSet or replace text on selected line'
-    remove:
-      params: '<line>'
-      description:
-        - '&6&lRemove selected line'
-    insert:
-      params: '<line> <text>'
-      description:
-        - '&6&lAdd text on selected line'
-    copy:
-      feedback: '&9[&fItemEdit&9] &aLore copied'
-    copyBook:
-      wrong-type: '&4[&cItemEdit&4] &cItem must be a written book or book and quill'
-      feedback: '&9[&fItemEdit&9] &aBook pages copied, and ready to be pasted'
-    copyFile:
-      no-path: '&4[&cItemEdit&4] &cSelect a path /ie lore copyfile &6<path>'
-      wrong-path: '&9[&fItemEdit&9] &cInvalid path, remember to reload the configuration and check the CaPs'
-      feedback: '&9[&fItemEdit&9] &aConfiguration copied, and ready to be pasted'
-    paste:
-      feedback: '&9[&fItemEdit&9] &aLore pasted'
-      no-copy: '&4[&cItemEdit&4] &cCopy a lore first'
-    replace:
-      params: '<replaced> <replacer>'
-      description:
-        - '&6&lReplace all occurrences on the lore'
-        - ''
-        - '&bIf you need to replace more than a word you have'
-        - '&b to close them inside &e{ }'
-        - ''
-        - '&bExample: &e/ie lore replace New Rusty'
-        - '&b''&eNew sword&b'' -> ''&eRusty sword&b'''
-        - ''
-        - '&bExample 2: &e/ie lore replace {Heavy} {Very light}'
-        - '&b''&eHeavy sword&b'' -> ''&eVery light sword&b'''
-  hide:
-    wrong-flag: '&4[&cItemEdit&4] &cWrong Flag Value! &4[&6hover here&4]'
-    description:
-      - '&6&lHide or show components'
-      - ''
-      - '&e<flag> &bitem flag to edit'
-      - '&e[true/false] &bset the flag value, by default toggle'
-      - ''
-      - '&b&lTip: &bhide banner pannerns with potion_effects flag'
-      - '&b&lTip: &bhide all flags at once with &e/itemedit hideall'
-    params: '<flag> [true/false]'
-  hideall:
-    description:
-      - '&6&lHide all components'
-      - ''
-      - '&bHides: enchants, potion effects, banner layers, attributes ...'
-      - ''
-      - '&b&lTip: &bhide single components with &e/itemedit hide <flag> true'
-    params: ''
-  damage:
-    description:
-      - '&6&lEdit durability'
-      - ''
-      - '&e<durability> &bdamage to apply'
-      - '&b&lN.B. &e0 &bmeans no damage, full durability'
-    params: '<durability>'
-  type:
-    description:
-      - '&6&lSet item''s type'
-      - ''
-      - '&b&lN.B. &ba few types as Air won''t work'
-    params: '<type>'
-  unbreakable:
-    description:
-      - '&6&lSet unbreakable state'
-      - ''
-      - '&bUnbreakable tools and armors won''t lost durability'
-      - '&e[true/false] &bset unbreakable value, by default toggle'
-    params: '[true/false]'
+    player-only: '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <red>Command for Players only'
+    no-item-on-hand: '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <red>You need to hold an item in hand'
+    lack-permission: '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <red>You lack of permission %permission%'
+    lack-permission-generic: '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <red>You don''t have permission to use this command'
+    blocked-by-censure: '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <red>You can''t use this text, it contains blocked words'
+    blocked-by-type-restriction: '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <red>You can''t rename this item'
+    blocked-by-type-restriction-lore: '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <red>You can''t edit lore on this item'
+    blocked-by-lore-line-limit: '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <red>You can''t add more lore lines on this item'
+    blocked-by-lore-length-limit: '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <red>You can''t set lines longer than %limit% chars'
+    blocked-by-rename-length-limit: '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <red>You can''t set names longer than %limit% chars'
+
+    prefix: "<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray>"
+    header-format: "<gradient:#54acff:#A78BFA><bold>%header%</bold></gradient> <dark_gray>»</dark_gray> <#A78BFA><bold>Help</bold></#A78BFA>"
+    header-sub-format: "<gradient:#54acff:#A78BFA><bold>%header%</bold></gradient> <dark_gray>»</dark_gray> <gradient:#A78BFA:#54acff><bold>%sub%</bold></gradient> <dark_gray>»</dark_gray> <#55d6ff><bold>Help</#55d6ff>"
+    command-format: "<gray>/%command%</gray> <#bad1ff>%sub%</#bad1ff> <#d7bbff>%params%</#d7bbff>"
+    footer-format: "%prev_clickable% <#7E9CFD><b>Help</b> [%page%/%max_page%]</#7E9CFD> %next_clickable%"
+    next_text: " <light_purple><b>><st>> ></st> "
+    prev_text: " <light_purple><b><st>< <</st>< "
+    next_void: " <dark_gray><b>><st>> ></st> "
+    prev_void: " <dark_gray><b><st>< <</st>< "
+    next_hover: "<gold><b>Go to page %target%"
+    prev_hover: "<gold><b>Go to page %target%"
+  wrong-material:
+    axolotl_bucket: '%prefix% <red>Item must be a axolotl bucket'
+    banner: '%prefix% <red>Item must be a banner'
+    damageable: '%prefix% <red>Item must have a durability like tools and armors'
+    player_head: '%prefix% <red>Item must be a player head'
+    rgb_colorable: '%prefix% <red>Item must be colorable type like leather armors, firework stars, potions or tipped arrows'
+    written_book: '%prefix% <red>Item must be a written book'
+    potion_effect_applicable: '%prefix% <red>Item must be a potion or a tipped arrow or a suspicious stew'
+    firework: '%prefix% <red>Item must be a firework'
+    spawner_egg: '%prefix% <red>Item must be a spawner egg'
+    tropical_fish_bucket: '%prefix% <red>Item must be a tropical fish bucket'
+    writable_book: '%prefix% <red>Item must be a written book or book and quill'
+    compass: '%prefix% <red>Item must be a compass'
+    music_instrument: '%prefix% <red>Item must be a goat horn'
+    armor: '%prefix% <red>Item must be an armor'
+    enchantment_storage: '%prefix% <red>Item must be a book or enchanted book'
+  wrong-alias:
+    axolotl_variant: '%prefix% <red>Wrong Axolotl Value! <dark_red>[<gold>hover here<dark_red>]'
+    potion_effect: '%prefix% <red>Wrong Effect Value! <dark_red>[<gold>hover here<dark_red>]'
+    animations: '%prefix% <red>Wrong Animation Value! <dark_red>[<gold>hover here<dark_red>]'
+    sound: '%prefix% <red>Wrong Sound Value! <dark_red>[<gold>hover here<dark_red>]'
+    enchant: '%prefix% <red>Wrong Enchant Value! <dark_red>[<gold>hover here<dark_red>]'
+    flag_type: '%prefix% <red>Wrong Flag Value! <dark_red>[<gold>hover here<dark_red>]'
+    book_type: '%prefix% <red>Wrong Book type Value! <dark_red>[<gold>hover here<dark_red>]'
+    equip_slot: '%prefix% <red>Wrong Equipment Slot Value! <dark_red>[<gold>hover here<dark_red>]'
+    banner_pattern: '%prefix% <red>Wrong Pattern Value! <dark_red>[<gold>hover here<dark_red>]'
+    color: '%prefix% <red>Wrong Color Value! <dark_red>[<gold>hover here<dark_red>]'
+    mob_type: '%prefix% <red>Wrong Egg type Value! <dark_red>[<gold>hover here<dark_red>]'
+    trim_material: '%prefix% <red>Wrong Trim Material Value! <dark_red>[<gold>hover here<dark_red>]'
+    tropical_fish_pattern: '%prefix% <red>Wrong Pattern Value! <dark_red>[<gold>hover here<dark_red>]'
+    trim_pattern: '%prefix% <red>Wrong Trim Pattern Value! <dark_red>[<gold>hover here<dark_red>]'
+    boolean: '%prefix% <red>Wrong Boolean Value! <dark_red>[<gold>hover here<dark_red>]'
+    attribute: '%prefix% <red>Wrong Attribute Value! <dark_red>[<gold>hover here<dark_red>]'
+    operation: '%prefix% <red>Wrong Operation Value! <dark_red>[<gold>hover here<dark_red>]'
+    itemrarity: '%prefix% <red>Wrong Rarity Value! <dark_red>[<gold>hover here<dark_red>]'
+    entitytype: '%prefix% <red>Wrong EntityType Value! <dark_red>[<gold>hover here<dark_red>]'
+    entitygroups: '%prefix% <red>Wrong EntityGroup Value! <dark_red>[<gold>hover here<dark_red>]'
+    consumable_effect: '%prefix% <red>Wrong Consumable Effect Value! <dark_red>[<gold>hover here<dark_red>]'
+    goat_horn_sound: '%prefix% <red>Wrong Goat Horn Sound Value! <dark_red>[<gold>hover here<dark_red>]'
+    error-pre-hover: '<gradient:#A78BFA:gold><b>Aliases:</b></gradient>'
+    first_color: '<aqua>'
+    second_color: '<yellow>'
+itemedit:
   amount:
     description:
-      - '&6&lSet amount'
+      - '<gradient:#A78BFA:gold><b>Set amount</b></gradient>'
       - ''
-      - '&e<amount> &bamount to set (up to 127)'
-      - '&b&lTip: &bNegative amounts are subtracted'
-      - '&b from item current amount'
+      - '<gray><yellow><amount> </yellow>amount to set (up to 127)'
+      - '<gold><b>Tip</b></gold> <gray>Negative amounts are subtracted'
+      - '<gray> from item current amount'
     params: '<amount>'
-  skullowner:
-    wrong-type: '&4[&cItemEdit&4] &cItem must be a player skull'
-    description:
-      - '&6&lSet skull owner'
-      - ''
-      - '&bWorks only on Player''s skulls'
-      - '&e<name> &bname of the owner'
-      - ''
-      - '&b&lTip: &bPlace and break the skull to update skins'
-    params: '<name>'
-  color:
-    wrong-type: '&4[&cItemEdit&4] &cItem must be colorable type like leather armors, firework stars, potions or tipped arrows'
-    description:
-      - '&6&lSet color'
-      - ''
-      - '&bWorks on leather armor and firework stars, on servers'
-      - '&b 1.11+ works on any Potion and Tipped arrows too!'
-      - '&e[red (0-255)] [green (0-255)] [blue (0-255)] &bare the amount of each color to combine'
-      - '&bEach color is an int value between 0 and 255'
-      - '&bIf you are confused google "&eRGB color picker&b"'
-    params: '[red (0-255)] [green (0-255)] [blue (0-255)]'
-  enchant:
-    wrong-enchant: '&4[&cItemEdit&4] &cWrong Enchant Value! &4[&6hover here&4]'
-    description:
-      - '&6&lSet enchants'
-      - ''
-      - '&e<enchant> &benchant type'
-      - '&e[level] &blevel of the enchant, by default &e1'
-      - ''
-      - '&b&lTip: &bSet &e[level] &bto &e0 &bto remove an enchant'
-    params: '<enchant> [level]'
-  booktype:
-    wrong-type: '&4[&cItemEdit&4] &cItem must be a written book'
-    wrong-generation: '&4[&cItemEdit&4] &cWrong Book type Value! &4[&6hover here&4]'
-    description:
-      - '&6&lSet book type'
-      - ''
-      - '&bWorks only on Written books'
-    params: '<booktype>'
-  bookauthor:
-    wrong-type: '&4[&cItemEdit&4] &cItem must be a written book'
-    description:
-      - '&6&lSet author'
-      - ''
-      - '&bAuthor name may contains spaces and be colored too'
-      - '&bWorks only on Written books'
-    params: '<name>'
-  potioneffect:
-    wrong-type: '&4[&cItemEdit&4] &cItem must be a potion or a tipped arrow or a suspicious stew'
-    wrong-effect: '&4[&cItemEdit&4] &cWrong Effect Value! &4[&6hover here&4]'
-    itemtag-tip: '&9[&fItemEdit&9] &bYou need to add potion effects to common items? try >ItemTag<'
-    itemtag-tip-hover:
-      - '&6Click me'
-    description:
-      - '&6&lEdit potion''s effects'
-      - ''
-      - '&bWorks on any Potion, Tipped arrows and Suspicious stew!'
-      - '&eAdd <effect> <duration> [level] &b- add effect'
-      - '&eRemove <effect> &b- removes selected effect'
-      - '&eReset &b- remove all effects'
-    params: '<add/remove/reset> [...]'
-    add:
-      params: '<effect> <duration> [level] [particles] [ambient] [icon]'
-      description:
-        - '&6&lAdds/Override selected effect'
-        - ''
-        - '&e<effect> &beffect type'
-        - '&e<duration> &bduration in seconds'
-        - '&e[level] &bUp to 127, by default &e1'
-        - '&e[particles] &bShould show particles? &etrue&b/&efalse'
-        - '&e[ambient] &bParticles should have ambient flag? &etrue&b/&efalse'
-        - '&e[icon] &bShow icon on top-right corner? &etrue&b/&efalse &b(for 1.13+ only)'
-    remove:
-      params: '<effect>'
-      description:
-        - '&6&lRemove selected effect'
-  banner:
-    wrong-type: '&4[&cItemEdit&4] &cItem must be a banner'
-    wrong-color: '&4[&cItemEdit&4] &cWrong Color Value! &4[&6hover here&4]'
-    wrong-pattern: '&4[&cItemEdit&4] &cWrong Pattern Value! &4[&6hover here&4]'
-    description:
-      - '&6&lEdit banner'
-    set:
-      params: '<type> <color> <line>'
-      description:
-        - '&6&lReplace the pattern on selected line'
-    add:
-      params: '<type> <color>'
-      description:
-        - '&6&lAdd a pattern'
-    remove:
-      params: '<line>'
-      description:
-        - '&6&lRemove pattern on selected line'
-    color:
-      params: '<line> <color>'
-      description:
-        - '&6&lChange pattern color on selected line'
-  fireworkpower:
-    wrong-type: '&4[&cItemEdit&4] &cItem must be a firework'
-    description:
-      - '&6&lSet firework power'
-      - ''
-      - '&e<power> &bpower of the firework, a value betwheen &e0 &band &e5'
-    params: '<power>'
-  firework:
-    wrong-type: '&4[&cItemEdit&4] &cItem must be a firework'
-    description:
-      - '&6&lEdit firework'
-    params: ''
-  spawnereggtype:
-    wrong-type: '&4[&cItemEdit&4] &cItem must be a spawner egg'
-    wrong-entity: '&4[&cItemEdit&4] &cWrong Egg type Value! &4[&6hover here&4]'
-    description:
-      - '&6&lSet type of entity spawned by spawner egg'
-      - ''
-      - '&e<type> &btype of the entity'
-      - '&bOnly some entity type are spawnable by eggs'
-    params: '<type>'
+    feedback: '%prefix% <green>Item amount set to <yellow>%amount%'
+    feedback-decrease: '%prefix% <green>Item amount decreased by <yellow>%amount%'
   attribute:
-    wrong-attribute: '&4[&cItemEdit&4] &cWrong Attribute Value! &4[&6hover here&4]'
-    wrong-operation: '&4[&cItemEdit&4] &cWrong Operation Value! &4[&6hover here&4]'
-    wrong-equipment: '&4[&cItemEdit&4] &cWrong Equipment Value! &4[&6hover here&4]'
     description:
-      - '&6&lEdit attribute modifiers'
+      - '<gradient:#A78BFA:gold><b>Edit attribute modifiers</b></gradient>'
       - ''
-      - '&eAdd <attribute> <amount> [operation] [slot] &b- add new modifiers'
-      - '&eRemove <attribute/slot> &b- removes some modifiers'
+      - '<gray><yellow>Add <attribute> <amount> [operation] [slot] </yellow><dark_gray>»</dark_gray> add new modifiers'
+      - '<gray><yellow>Remove <attribute/slot> </yellow><dark_gray>»</dark_gray> removes some modifiers'
     params: '<add/remove> [...]'
     add:
       params: '<attribute> <amount> [operation] [slot]'
       description:
-        - '&6&lAdd attribute modifier'
+        - '<gradient:#A78BFA:gold><b>Add attribute modifier</b></gradient>'
         - ''
-        - '&e<attribute> &battribute type'
-        - '&e<amount> &bamount to set'
-        - '&e[operation] &bhow the modifier is added, by default sums'
-        - '&e[slot] &bapply this modifier only when item is on selected'
-        - '&e       equipment slot or any equipment slot if not selected'
+        - '<gray><yellow><attribute> </yellow>attribute type'
+        - '<gray><yellow><amount> </yellow>amount to set'
+        - '<gray><yellow>[operation] </yellow>how the modifier is added, by default sums'
+        - '<gray><yellow>[slot] </yellow>apply this modifier only when item is on selected'
+        - '<gray>       equipment slot or any equipment slot if not selected'
+      feedback: '%prefix% <green>Added modifier'
     remove:
       params: '<attribute/slot>'
       description:
-        - '&6&lRemove modifiers'
+        - '<gradient:#A78BFA:gold><b>Remove modifiers</b></gradient>'
         - ''
-        - '&e<attribute/slot> &btype to remove, any modifiers with'
-        - '&b                 selected value are removed'
-  tropicalfish:
-    wrong-type: '&4[&cItemEdit&4] &cItem must be a tropical fish bucket'
-    wrong-color: '&4[&cItemEdit&4] &cWrong Color Value! &4[&6hover here&4]'
-    wrong-pattern: '&4[&cItemEdit&4] &cWrong Pattern Value! &4[&6hover here&4]'
+        - '<gray><yellow><attribute/slot> </yellow>type to remove, any modifiers with'
+        - '<gray>                 selected value are removed'
+      feedback-attribute: '%prefix% <green>Removed modifiers of attribute'
+      feedback-equipment: '%prefix% <green>Removed modifiers of equipment slot'
+  axolotlvariant:
     description:
-      - '&6&lSet property of tropical fish bucket'
+      - '<gradient:#A78BFA:gold><b>Edit Axolotl Variant on Axolotl bucket</b></gradient>'
+      - '<white><sprite:items:item/axolotl_bucket>'
+      - '<gray><yellow><type> </yellow>the type of axolotl'
+    params: '<type>'
+    feedback: '%prefix% <green>Changed Axolotl variant to <yellow>%variant%'
+  banner:
+    description:
+      - '<gradient:#A78BFA:gold><b>Edit banner</b></gradient>'
+    params: '<add/set/remove/color> [...]'
+    set:
+      params: '<type> <color> <line>'
+      description:
+        - '<gradient:#A78BFA:gold><b>Replace the pattern on selected line</b></gradient>'
+      feedback: '%prefix% <green>Pattern set'
+    add:
+      params: '<type> <color>'
+      description:
+        - '<gradient:#A78BFA:gold><b>Add a pattern</b></gradient>'
+      feedback: '%prefix% <green>Pattern added'
+    remove:
+      params: '<line>'
+      description:
+        - '<gradient:#A78BFA:gold><b>Remove pattern on selected line</b></gradient>'
+      feedback: '%prefix% <green>Pattern removed'
+    color:
+      params: '<line> <color>'
+      description:
+        - '<gradient:#A78BFA:gold><b>Change pattern color on selected line</b></gradient>'
+      feedback: '%prefix% <green>Pattern recolored'
+  bookauthor:
+    description:
+      - '<gradient:#A78BFA:gold><b>Set author</b></gradient>'
+      - '<white><sprite:items:item/written_book>'
+      - '<gray>Author name may contains spaces and be colored too'
+      - '<gray>Works only on Written books'
+    params: '<name>'
+    feedback: '%prefix% <green>Updated book author'
+    feedback-reset: '%prefix% <green>Reset book author'
+  bookenchant:
+    description:
+      - '<gradient:#A78BFA:gold><b>Set enchants on the book</b></gradient>'
+      - '<white><sprite:items:item/enchanted_book> <sprite:items:item/book>'
+      - '<gray>The difference between enchant and bookenchant is that'
+      - '<gray>a book with enchant fire aspect sets hit targets on fire'
+      - '<gray>while a book with bookenchant doesn''t'
       - ''
-      - '&epattern <pattern type> &b- type of fish'
-      - '&epatterncolor <color> &b- pattern color of fish'
-      - '&ebodycolor <color> &b- body color of fish'
+      - '<gray><yellow><enchant> </yellow>enchant type'
+      - '<gray><yellow>[level] </yellow>level of the enchant, by default <yellow>1'
+      - ''
+      - '<gold><b>Tip</b></gold> <gray>Set <yellow>[level] </yellow>to <yellow>0 </yellow>to remove an enchant'
+    params: '<enchant> [level]'
+    feedback-removed: '%prefix% <green>Removed book enchantment <yellow>%enchant%'
+    feedback: '%prefix% <green>Applied book enchantment <yellow>%enchant% <green>lv <yellow>%lv%'
+  booktype:
+    description:
+      - '<gradient:#A78BFA:gold><b>Set book type</b></gradient>'
+      - '<white><sprite:items:item/written_book>'
+      - '<gray>Works only on Written books'
+    params: '<booktype>'
+    feedback: '%prefix% <green>Updated book generation to <yellow>%generation%'
+    feedback-reset: '%prefix% <green>Reset book generation'
+  color:
+    description:
+      - '<gradient:#A78BFA:gold><b>Set color</b></gradient>'
+      - '<white><sprite:items:item/potion> <sprite:items:item/tipped_arrow_base> <sprite:items:item/firework_star> <sprite:items:item/leather_chestplate>'
+      - '<gray>Works on leather armor and firework stars, potions and Tipped arrows too!'
+      - '<gray><yellow>[red] [green] [blue] </yellow>are the amount of each color to combine'
+      - '<gray>Each color is an int value between 0 and 255'
+      - '<gray>If you are confused google "<yellow>RGB color picker</yellow>"'
+    params: '[red] [green] [blue]'
+    feedback: '%prefix% <green>Color updated'
+  compass:
+    description:
+      - '<gradient:#A78BFA:gold><b>Set compass target location</b></gradient>'
+      - '<white><sprite:items:item/compass_00>'
+      - '<gray><yellow>Set </yellow><dark_gray>»</dark_gray> set your location as compass target'
+      - '<gray><yellow>Clear </yellow><dark_gray>»</dark_gray> clear compass target'
+    params: '<set/clear>'
+    set:
+      feedback: '%prefix% <green>Compass now points to <yellow>%world% %x% %y% %z%'
+    clear:
+      feedback: '%prefix% <green>Compass target cleared'
+  custommodeldata:
+    description:
+      - '<gradient:#A78BFA:gold><b>Edit custom model data</b></gradient>'
+      - ''
+      - '<gray>Used for texture packs'
+      - '<gray><yellow>[value] </yellow>positive int of target data model'
+      - '<gray>Note: modern servers use itemmodel instead of custommodeldata'
+      - '<gray> for textures, this command is for legacy clients'
+    params: '<value>'
+    feedback: '%prefix% <green>Custom model data updated'
+    feedback-reset: '%prefix% <green>Custom model data reset'
+  damage:
+    description:
+      - '<gradient:#A78BFA:gold><b>Edit durability</b></gradient>'
+      - ''
+      - '<gray><yellow><durability> </yellow>damage to apply'
+      - '<gray><gold>N.B.</gold> <yellow>0 </yellow>means no damage, full durability'
+    params: '<durability>'
+    feedback-reset: '%prefix% <green>Durability restored'
+    feedback: '%prefix% <green>Durability updated'
+  equipment:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets Equipment property of the item</b></gradient>'
+      - ''
+      - '<gray><gold><b>Tip</b></gold> Use /itemequip or /iee'
+      - '<gray><gold>N.B.</gold> your drinkable items cannot be eaten'
+    params: ''
+  enchant:
+    description:
+      - '<gradient:#A78BFA:gold><b>Set enchants</b></gradient>'
+      - ''
+      - '<gray><yellow><enchant> </yellow>enchant type'
+      - '<gray><yellow>[level] </yellow>level of the enchant, by default <yellow>1'
+      - ''
+      - '<gold><b>Tip</b></gold> <gray>Set <yellow>[level] </yellow>to <yellow>0 </yellow>to remove an enchant'
+    params: '<enchant> [level]'
+    feedback-removed: '%prefix% <green>Removed enchantment <yellow>%enchant%'
+    feedback: '%prefix% <green>Applied enchantment <yellow>%enchant% <green>lv <yellow>%lv%'
+  fireresistent:
+    description:
+      - '<gradient:#A78BFA:gold><b>Set item resistence to fire/lava</b></gradient>'
+      - ''
+      - '<gray><yellow>[true/false] </yellow>set the value, by default toggle'
+      - ''
+      - '<gray>An item with fire resistance won''t be destroyed'
+      - '<gray> when falling into fire and will float over lava'
+    params: '[true/false]'
+    feedback: '%prefix% <green>Fire resistance set to <yellow>%value%'
+  fireworkpower:
+    description:
+      - '<gradient:#A78BFA:gold><b>Set firework power</b></gradient>'
+      - '<white><sprite:items:item/firework_rocket>'
+      - '<gray><yellow><power> </yellow>power of the firework, a value betwheen <yellow>0 </yellow>and <yellow>5'
+    params: '<power>'
+    feedback: '%prefix% <green>Updated firework power'
+  firework:
+    description:
+      - '<gradient:#A78BFA:gold><b>Edit firework with a GUI</b></gradient>'
+      - '<white><sprite:items:item/firework_rocket>'
+    params: ''
+  food:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets food property of the item</b></gradient>'
+      - ''
+      - '<gray><gold><b>Tip</b></gold> Use /itemfood or /if'
+      - '<gray><gold>N.B.</gold> your drinkable items cannot be eaten'
+    params: ''
+  glider:
+    description:
+      - '<gradient:#A78BFA:gold><b>Set Glider state</b></gradient>'
+      - ''
+      - '<gray>Glider item should allow gliding like on elytras'
+      - '<gray><yellow>[true/false] </yellow>set glider value, by default toggle'
+    params: '[true/false]'
+    feedback: '%prefix% <green>Updated Gliding set to <yellow>%value%'
+  glow:
+    description:
+      - '<gradient:#A78BFA:gold><b>Override enchantment glow effect</b></gradient>'
+      - ''
+      - '<gray><yellow>[true/false] </yellow>set the value, by default reset'
+      - ''
+      - '<gold><b>Tip</b></gold> <gray><yellow>no value specified </yellow>restore vanilla behavior'
+    params: '[true/false/default]'
+    feedback: '%prefix% <green>Glow set to <yellow>%value%'
+    feedback-reset: '%prefix% <green>Reset glow value to default'
+  goathornsound:
+    description:
+      - '<gradient:#A78BFA:gold><b>Set Goat Horn sound</b></gradient>'
+      - '<white><sprite:items:item/goat_horn>'
+      - '<gray><yellow><type> </yellow>the type of sound'
+    params: '<type>'
+    feedback: '%prefix% <green>Updated Sound'
+  hide:
+    description:
+      - '<gradient:#A78BFA:gold><b>Hide or show components</b></gradient>'
+      - ''
+      - '<gray><yellow><flag> </yellow>item flag to edit'
+      - '<gray><yellow>[true/false] </yellow>set the flag value, by default toggle'
+      - ''
+      - '<gold><b>Tip</b></gold> <gray>hide banner pannerns with potion_effects flag'
+      - '<gold><b>Tip</b></gold> <gray>hide all flags at once with <yellow>/itemedit hideall'
+    params: '<flag> [true/false]'
+    feedback: '%prefix% <green>Flag is now <yellow>%value%'
+  hidetooltip:
+    description:
+      - '<gradient:#A78BFA:gold><b>Hide or show tooltips</b></gradient>'
+      - ''
+      - '<gray><yellow>[true/false] </yellow>set the flag value, by default toggle'
+    params: '[true/false]'
+    feedback: '%prefix% <green>Tooltip hidden status is now <yellow>%value%'
+  hideall:
+    description:
+      - '<gradient:#A78BFA:gold><b>Hide all components</b></gradient>'
+      - ''
+      - '<gray>Hides: enchants, potion effects, banner layers, attributes ...'
+      - ''
+      - '<gold><b>Tip</b></gold> <gray>hide single components with <yellow>/itemedit hide <flag> true'
+    params: ''
+    feedback: '%prefix% <green>Hidden all the flags'
+  itemmodel:
+    description:
+      - '<gradient:#A78BFA:gold><b>Edit item model</b></gradient>'
+      - ''
+      - '<gray><yellow><namespaced key> </yellow>key to set for texture reference'
+      - '<gray>Example: /ie itemmodel <yellow>iron_sword'
+      - '<gray>Example: /ie itemmodel <yellow>minecraft:iron_sword'
+      - ''
+      - '<gray><yellow><namespace></yellow>:<yellow><id></yellow> will reference model:'
+      - '  /assets/<yellow><namespace></yellow>/models/item/<yellow><id>'
+    params: '<namespaced key>'
+    feedback: '%prefix% <green>Updated Item Model'
+    feedback-reset: '%prefix% <green>Reset Item Model'
+  kinetic:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets kinetic property of the item</b></gradient>'
+      - '<white><sprite:items:item/iron_spear>'
+      - '<gray><gold><b>Tip</b></gold> Use /itemkinetic or /iek'
+    params: ''
+  maxdurability:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets item max durability</b></gradient>'
+      - ''
+      - '<gray><yellow><max durability> </yellow>item new durability value,'
+      - '<gray>  must be bigger than 1'
+    params: '<max durability>'
+    feedback: '%prefix% <green>Updated Max durability to <yellow>%value%'
+  maxstacksize:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets item max stack size</b></gradient>'
+      - ''
+      - '<gray><yellow>[1-99] </yellow>set the flag value'
+      - ''
+      - '<gray><yellow>no value </yellow>will restore common stack size which is <yellow>64'
+      - '<gray> for most items, <yellow>1</yellow> for armors and tools, and other'
+      - '<gray> values for a few items'
+    params: '[1-99]'
+    feedback: '%prefix% <green>Updated Max stack size to <yellow>%value%'
+    feedback-reset: '%prefix% <green>Reset Max stack size'
+  pierce:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets piercing property of the item</b></gradient>'
+      - '<white><sprite:items:item/iron_spear>'
+      - '<gold><b>Tip</b></gold><gray> Use /itempiercing or /iep'
+    params: ''
+  potioneffect:
+    itemtag-tip: '%prefix% <gray>You need to add potion effects to common items? try >ItemTag<'
+    itemtag-tip-hover:
+      - '<gradient:#A78BFA:gold>Click me</gradient>'
+    description:
+      - '<gradient:#A78BFA:gold><b>Edit potion''s effects</b></gradient>'
+      - '<white><sprite:items:item/potion> <sprite:items:item/suspicious_stew> <sprite:items:item/tipped_arrow_base>'
+      - '<gray>Works on any Potion, Tipped arrows and Suspicious stew!'
+      - '<gray><yellow>Add <effect> <duration> [level] </yellow><dark_gray>»</dark_gray> add effect'
+      - '<gray><yellow>Remove <effect> </yellow><dark_gray>»</dark_gray> removes selected effect'
+      - '<gray><yellow>Reset </yellow><dark_gray>»</dark_gray> remove all effects'
+    params: '<add/remove/reset> [...]'
+    add:
+      params: '<effect> <duration> [level] [particles] [ambient] [icon]'
+      description:
+        - '<gradient:#A78BFA:gold><b>Adds/Override selected effect</b></gradient>'
+        - ''
+        - '<gray><yellow><effect> </yellow>effect type'
+        - '<gray><yellow><duration> </yellow>duration in seconds'
+        - '<gray><yellow>[level] </yellow>Up to 127, by default <yellow>1'
+        - '<gray><yellow>[particles] </yellow>Should show particles? <yellow>true</yellow>/<yellow>false'
+        - '<gray><yellow>[ambient] </yellow>Particles should have ambient flag? <yellow>true</yellow>/<yellow>false'
+        - '<gray><yellow>[icon] </yellow>Show icon on top-right corner? <yellow>true</yellow>/<yellow>false'
+      feedback: '%prefix% <green>Added potion effect'
+    remove:
+      params: '<effect>'
+      description:
+        - '<gradient:#A78BFA:gold><b>Remove selected effect</b></gradient>'
+      feedback: '%prefix% <green>Removed potion effect'
+    reset:
+      feedback: '%prefix% <green>Reset potion effects'
+  rarity:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets item rarity</b></gradient>'
+      - ''
+      - '<gray><yellow>[rarity] </yellow>set item rarity'
+      - ''
+      - '<gold><b>Tip</b><gold><gray> setting no rarity value will restore default'
+    params: '[rarity]'
+    feedback: '%prefix% <green>Updated rarity'
+    feedback-reset: '%prefix% <green>Reset Rarity'
+  repaircost:
+    description:
+      - '<gradient:#A78BFA:gold><b>Edit Anvil Repair Cost</b></gradient>'
+      - ''
+      - '<gray><yellow><cost> </yellow>levels amount'
+      - '<gray><gold>N.B.</gold> anvil repair/rename price is always at least <yellow>1'
+      - '<gray><gold>N.B.</gold> this command set base repair cost of the item, final levels cost on anvil is based what you do'
+      - '<gray>More info at <yellow>minecraft.gamepedia.com/Anvil/Mechanics'
+    params: '<cost>'
+    feedback: '%prefix% <green>Repair cost updated'
+  skullowner:
+    description:
+      - '<gradient:#A78BFA:gold><b>Set skull owner</b></gradient>'
+      - ''
+      - '<gray>Works only on Player''s skulls'
+      - '<gray><yellow>[name] </yellow>name of the owner'
+      - ''
+      - '<gold><b>Tip</b></gold> <gray>Place and break the skull to update skins'
+    params: '[name]'
+    feedback: '%prefix% <green>Updated Head owner'
+    feedback-reset: '%prefix% <green>Reset Head owner'
+  tooltipstyle:
+    description:
+      - '<gradient:#A78BFA:gold><b>Edit item tooltip style</b></gradient>'
+      - ''
+      - '<gray><yellow><style> </yellow>key to set for texture reference'
+      - '<gray>  style is composed by <white><namespace>:<id>'
+      - '<gray>Example: /ie tooltipstyle <yellow>my_style'
+      - '<gray>Example: /ie tooltipstyle <yellow>minecraft:my_style'
+      - '<gray>where <yellow>minecraft</yellow> is the <white><namespace></white> and'
+      - '<gray><yellow>my_style</yellow> is the <white><id>'
+      - '<gray>when set, this item can use custom sprites for'
+      - '<gray>its tooltip background and frame.'
+      - '<gray><white><namespace>:tooltip/<id>_background'
+      - '<gray>and <white><namespace>:tooltip/<id>_frame'
+    params: '<style/clear>'
+    feedback: '%prefix% <green>Updated tooltip style'
+    feedback-reset: '%prefix% <green>Reset tooltip style'
+  armortrim:
+    description:
+      - '<gradient:#A78BFA:gold><b>Set Armor Trim</b></gradient>'
+      - '<white><sprite:items:item/iron_chestplate>'
+      - '<gray><yellow><material> </yellow>the trim material'
+      - '<gray><yellow><pattern> </yellow>the trim pattern'
+    params: '<material> <pattern>'
+    feedback: '%prefix% <green>Updated Trim'
+    feedback-reset: '%prefix% <green>Trim removed'
+  tropicalfish:
+    description:
+      - '<gradient:#A78BFA:gold><b>Set property of tropical fish bucket</b></gradient>'
+      - '<white><sprite:items:item/tropical_fish_bucket>'
+      - '<gray><yellow>pattern <pattern type> </yellow><dark_gray>»</dark_gray> type of fish'
+      - '<gray><yellow>patterncolor <color> </yellow><dark_gray>»</dark_gray> pattern color of fish'
+      - '<gray><yellow>bodycolor <color> </yellow><dark_gray>»</dark_gray> body color of fish'
     params: '[...]'
     pattern:
       params: '<type>'
       description:
-        - '&6&lSet tropical fish pattern type'
+        - '<gradient:#A78BFA:gold><b>Set tropical fish pattern type</b></gradient>'
         - ''
-        - '&e<type> &bpattern type of the fish'
+        - '<gray><yellow><type> </yellow>pattern type of the fish'
+      feedback: '%prefix% <green>Updated Pattern'
     patterncolor:
       params: '<color>'
       description:
-        - '&6&lSet tropical fish pattern color'
+        - '<gradient:#A78BFA:gold><b>Set tropical fish pattern color</b></gradient>'
         - ''
-        - '&e<color> &bpattern color of the fish'
+        - '<gray><yellow><color> </yellow>pattern color of the fish'
+      feedback: '%prefix% <green>Updated Color'
     bodycolor:
       params: '<color>'
       description:
-        - '&6&lSet tropical fish body color'
+        - '<gradient:#A78BFA:gold><b>Set tropical fish body color</b></gradient>'
         - ''
-        - '&e<color> &bbody color of the fish'
-  repaircost:
+        - '<gray><yellow><color> </yellow>body color of the fish'
+      feedback: '%prefix% <green>Updated Color'
+  type:
     description:
-      - '&6&lEdit Anvil Repair Cost'
+      - '<gradient:#A78BFA:gold><b>Set item''s type</b></gradient>'
       - ''
-      - '&e<cost> &blevels amount'
-      - '&b&lN.B. &banvil repair/rename price is always at least &e1'
-      - '&b&lN.B. &bthis command set base repair cost of the item, final levels cost on anvil is based what you do'
-      - '&bMore info at &eminecraft.gamepedia.com/Anvil/Mechanics'
-    params: '<cost>'
-  custommodeldata:
-    description:
-      - '&6&lEdit custom model data'
-      - ''
-      - '&bUsed for texture packs'
-      - '&e<value> &bpositive int of target data model'
-    params: '<value>'
-  itemmodel:
-    description:
-      - '&6&lEdit item model'
-      - ''
-      - '&e<namespaced key> &bkey to set for texture reference'
-      - '&bExample: /ie itemmodel &eiron_sword'
-      - '&bExample: /ie itemmodel &eminecraft:iron_sword'
-      - ''
-      - '&e<namespace>&b:&e<id> &bwill reference model:'
-      - '  /assets/&e<namespace>&b/models/item/&e<id>'
-    params: '<namespaced key>'
-  axolotlvariant:
-    wrong-type: '&4[&cItemEdit&4] &cItem must be a axolotl bucket'
-    wrong-axolotl: '&4[&cItemEdit&4] &cWrong Axolotl Value! &4[&6hover here&4]'
-    description:
-      - '&6&lEdit Axolotl Variant on Axolotl bucket'
-      - ''
-      - '&e<type> &bthe type of axolotl'
+      - '<gray><gold>N.B.</gold> a few types as Air won''t work'
     params: '<type>'
+    feedback: '%prefix% <green>Updated Item Material'
+  unbreakable:
+    description:
+      - '<gradient:#A78BFA:gold><b>Set unbreakable state</b></gradient>'
+      - ''
+      - '<gray>Unbreakable tools and armors won''t lost durability'
+      - '<gray><yellow>[true/false] </yellow>set unbreakable value, by default toggle'
+    params: '[true/false]'
+    feedback: '%prefix% <green>Updated Item Unbreakable to <yellow>%value%'
+  help:
+    header-name: "ItemEdit"
+    description:
+      - '<gradient:#A78BFA:gold><b>Shows ItemEdit help</b></gradient>'
+      - ''
+      - '<gray><yellow>[page] </yellow>Help page'
+      - '<gray><yellow>[subcommand] </yellow>Help for a subcommand'
+    params: '[page/subcommand]'
+  rename:
+    description:
+      - '<gradient:#A78BFA:gold><b>Set item''s name</b></gradient>'
+      - ''
+      - '<gold><b>Tip</b></gold> <gray>type <yellow>/ie rename -clear </yellow>to revert name to default'
+      - '<gold><b>Tip</b></gold> <gray>type <yellow>/ie rename -copy </yellow>to copy the name'
+      - '<gold><b>Tip</b></gold> <gray>type <yellow>/ie rename -paste </yellow>to paste previously copied value'
+    params: '<name>'
+    feedback: '%prefix% <green>Item name updated'
+    rename-clear: '%prefix% <green>Item name cleared'
+    rename-copy: '%prefix% <green>Item name copied'
+    rename-paste-empty: '%prefix% <red>No copied item name to paste'
+    feedback-paste: '%prefix% <green>Copied item name pasted'
+    banned_words: '%prefix% <red>Item name contains blocked words'
+  lore:
+    description:
+      - '<gradient:#A78BFA:gold><b>Edit lore</b></gradient>'
+      - ''
+      - '<gray><yellow>Add <text> </yellow><dark_gray>»</dark_gray> add text on a new line'
+      - '<gray><yellow>Insert <line> <text> </yellow><dark_gray>»</dark_gray> add text on selected line'
+      - '<gray><yellow>Set <line> <text> </yellow><dark_gray>»</dark_gray> set or replace text on chosen line'
+      - '<gray><yellow>Remove <line> </yellow><dark_gray>»</dark_gray> remove chosen line'
+      - '<gray><yellow>Reset </yellow><dark_gray>»</dark_gray> remove all lines'
+      - '<gray><yellow>Copy </yellow><dark_gray>»</dark_gray> copy current item lore to paste it later'
+      - '<gray><yellow>CopyBook </yellow><dark_gray>»</dark_gray> same as copy but from pages of a book as lines'
+      - '<gray><yellow>CopyFile <path> </yellow><dark_gray>»</dark_gray> same as copy but from loreCopy.yml'
+      - '<gray><yellow>Paste </yellow><dark_gray>»</dark_gray> paste the last copied lore'
+      - '<gray><yellow>Replace <replaced> <replacer> </yellow><dark_gray>»</dark_gray> replace all occurrences'
+    params: '<add/set/remove...> [...]'
+    set:
+      params: '<line> <text>'
+      description:
+        - '<gradient:#A78BFA:gold><b>Set or replace text on selected line</b></gradient>'
+    remove:
+      params: '<line>'
+      description:
+        - '<gradient:#A78BFA:gold><b>Remove selected line</b></gradient>'
+    insert:
+      params: '<line> <text>'
+      description:
+        - '<gradient:#A78BFA:gold><b>Add text on selected line</b></gradient>'
+    copy:
+      feedback: '%prefix% <green>Lore copied'
+    copyBook:
+      feedback: '%prefix% <green>Book pages copied, and ready to be pasted'
+    copyFile:
+      wrong-path: '%prefix% <red>Invalid path, remember to reload the configuration and check the CaPs'
+      no-path: '%prefix% <red>Select a path /ie lore copyfile <gold><path>'
+      feedback: '%prefix% <green>Configuration copied, and ready to be pasted'
+    paste:
+      feedback: '%prefix% <green>Lore pasted'
+      no-copy: '%prefix% <red>Copy a lore first'
+    replace:
+      params: '<replaced> <replacer>'
+      description:
+        - '<gold><b>Replace all occurrences on the lore</b></gradient>'
+        - ''
+        - '<gray>If you need to replace more than a word you have'
+        - '<gray> to close them inside <yellow>{ }'
+        - ''
+        - '<gray>Example: <yellow>/ie lore replace New Rusty'
+        - '<gray>''<yellow>New sword</yellow>'' -> ''<yellow>Rusty sword</yellow>'''
+        - ''
+        - '<gray>Example 2: <yellow>/ie lore replace {Heavy} {Very light}'
+        - '<gray>''<yellow>Heavy sword</yellow>'' -> ''<yellow>Very light sword</yellow>'''
   listaliases:
     description:
-      - '&6&lShows allowed aliases parameters'
+      - '<gradient:#A78BFA:gold><b>Shows allowed aliases parameters</b>'
       - ''
-      - '&e<type> &bthe type of parameter to show'
+      - '<gray><yellow><type> </yellow>the type of parameter to show'
     params: '<type>'
-    prefix_line: '&1 ◆  ◆  ◆  ◆  &9Aliases  &1◆  ◆  ◆  ◆'
-    postfix_line: '&1 ◆  ◆  ◆  ◆  &9Aliases  &1◆  ◆  ◆  ◆'
-    first_color: '&b'
-    second_color: '&e'
-    hover_info: '&9Original value: &e%default%'
-    hover_type: '&6Click to examine'
-    error-pre-hover: "&6&lAliases:"
-  compass:
-    wrong-type: '&4[&cItemEdit&4] &cItem must be a compass'
+    prefix_line: '<dark_blue> ◆  ◆  ◆  ◆  <blue>Aliases  <dark_blue>◆  ◆  ◆  ◆'
+    postfix_line: '<dark_blue> ◆  ◆  ◆  ◆  <blue>Aliases  <dark_blue>◆  ◆  ◆  ◆'
+    first_color: '<aqua>'
+    second_color: '<yellow>'
+    hover_info: '<blue>Original value: <yellow>%default%'
+    hover_type: '<gold>Click to examine'
+    error-pre-hover: "<gradient:#A78BFA:gold><b>Aliases:</b></gradient>"
+itemeditequipment:
+  allowedentities:
+    invalid-type: '%prefix% <red>The value <gold>%value% <red>is neither a valid entity nor a valid group of entities'
     description:
-      - '&6&lSet compass target location'
+      - '<gradient:#A78BFA:gold><b>Sets entity types allowed to wear this equipment</b></gradient>'
       - ''
-      - '&eSet &b- set your location as compass target'
-      - '&eClear &b- clear compass target'
-    params: '<set/clear>'
-    set:
-      feedback: '&9[&fItemEdit&9] &aCompass now points to &e%world% %x% %y% %z%'
-    clear:
-      feedback: '&9[&fItemEdit&9] &aCompass target cleared'
-  goathornsound:
-    wrong-type: '&4[&cItemEdit&4] &cItem must be a goat horn'
-    wrong-sound: '&4[&cItemEdit&4] &cWrong Sound Value! &4[&6hover here&4]'
+      - '<gray><yellow>[entity] </yellow>which entity type'
+      - '<gray><yellow>[group] </yellow>which entity group'
+      - ''
+      - '<gray>All selected types are added'
+    params: "[entity/group] [entity/group] ..."
+    feedback: "%prefix% <green>Allowed entity types are now: <yellow>%value%"
+    feedback-reset: "%prefix% <green>Allowed entity types have been reset"
+  canshear:
+    unsupported-version: '%prefix% <red>You server version (<gold>%value%<red>) doesn''t support this feature'
     description:
-      - '&6&lSet Goat Horn sound'
+      - '<gradient:#A78BFA:gold><b>Sets equip on interaction</b></gradient>'
       - ''
-      - '&e<type> &bthe type of sound'
-    params: '<type>'
-  armortrim:
-    wrong-type: '&4[&cItemEdit&4] &cItem must be an armor'
-    wrong-material: '&4[&cItemEdit&4] &cWrong Trim Material Value! &4[&6hover here&4]'
-    wrong-pattern: '&4[&cItemEdit&4] &cWrong Trim Pattern Value! &4[&6hover here&4]'
+      - '<gray><yellow>[true/false] </yellow>true be able to shear the'
+      - '<gray>equipment from and entity, like pumpkin'
+      - '<gray>for snowman'
+    params: "[true/false]"
+    feedback: "%prefix% <green>Can shear property is now <yellow>%value%"
+  canbesheared:
     description:
-      - '&6&lSet Armor Trim'
+      - '<gradient:#A78BFA:gold><b>Sets whether this equipment can be sheared</b></gradient>'
       - ''
-      - '&e<material> &bthe trim material'
-      - '&e<pattern> &bthe trim pattern'
-    params: '<material> <pattern>'
-  bookenchant:
-    wrong-type: '&4[&cItemEdit&4] &cItem must be a book or enchanted book'
-    wrong-enchant: '&4[&cItemEdit&4] &cWrong Enchant Value! &4[&6hover here&4]'
-    description:
-      - '&6&lSet enchants on the book'
-      - '&bThe difference between enchant and bookenchant is that'
-      - '&ba book with enchant fire aspect sets hit targets on fire'
-      - '&bwhile a book with bookenchant doesn''t'
-      - ''
-      - '&e<enchant> &benchant type'
-      - '&e[level] &blevel of the enchant, by default &e1'
-      - ''
-      - '&b&lTip: &bSet &e[level] &bto &e0 &bto remove an enchant'
-    params: '<enchant> [level]'
-  hidetooltip:
-    description:
-      - '&6&lHide or show tooltips'
-      - ''
-      - '&e[true/false] &bset the flag value, by default toggle'
+      - '<gray><yellow>[true/false] </yellow>Whether the equipment can be sheared'
     params: '[true/false]'
-  fireresistent:
+    feedback: "%prefix% <green>Can be sheared property is now <yellow>%value%"
+  cameraoverlay:
     description:
-      - '&6&lSet item resistence to fire/lava'
+      - '<gradient:#A78BFA:gold><b>Sets camera overlay</b></gradient>'
       - ''
-      - '&e[true/false] &bset the value, by default toggle'
-      - ''
-      - '&bAn item with fire resistance won''t be destroyed'
-      - '&b when falling into fire and will float over lava'
-    params: '[true/false]'
-  glow:
+      - '<gray><yellow>[namespacedkey] </yellow>which overlay you want'
+      - '<gray>Overlays are set on texturepacks, the only vanilla'
+      - '<gray>overlay is the minecraft:misc/pumpkinblur'
+    params: "[namespacedkey]"
+    feedback: "%prefix% <green>Camera overlay has been updated"
+    feedback-reset: "%prefix% <green>Camera overlay has been removed"
+    invalid-namespacedkey: "<red>Namespacedkey <gold>%value% <red> is invalid"
+  clear:
     description:
-      - '&6&lOverride enchantment glow effect'
+      - '<gradient:#A78BFA:gold><b>Completely remove equipment property on item</b></gradient>'
       - ''
-      - '&e[true/false/default] &bset the value, by default toggle'
-      - ''
-      - '&b&lTip: &edefault &brestore vanilla behavior'
-    params: '[true/false/default]'
-  maxstacksize:
+      - '<gray>Or restore defaults if item is a vanilla equipment'
+    params: ""
+    feedback: "%prefix% <green>Equipment properties have been reset to default"
+  damageonhurt:
     description:
-      - '&6&lSets item max stack size'
+      - '<gradient:#A78BFA:gold><b>Sets damageable</gradient>'
       - ''
-      - '&e[1-99/default] &bset the flag value'
+      - '<gray><yellow>[true/false] </yellow>true to reduce durability with damage'
       - ''
-      - '&edefault &bwill restore common stack size which is &e64'
-      - '&b for most items, &e1&b for armors and tools, and other'
-      - '&b values for a few items'
-    params: '[1-99/default]'
-  rarity:
-    wrong-rarity: '&4[&cItemEdit&4] &cWrong Rarity Value! &4[&6hover here&4]'
+      - '<gray><gold>N.B.</gold> only item with max stack size of 1 can be damaged'
+      - '<gray>  use <yellow>/ie maxstacksize 1'
+      - '<gray><gold><b>Tip</b></gold> remember to set item max durability with'
+      - '  <yellow>/ie maxdurability <amount>'
+    params: "[true/false]"
+    feedback: "%prefix% <green>Damage on hurt property is now <yellow>%value%"
+    warning-maxstacksize: '%prefix% <red>Item max stack size must be <gold>1 <red>to be damageable <dark_red>[<gold>click to fix<dark_red>]'
+  dispensable:
     description:
-      - '&6&lSets item rarity'
+      - '<gradient:#A78BFA:gold><b>Sets dispensable</b>'
       - ''
-      - '&e[rarity] &bset item rarity'
-      - ''
-      - '&b&lTip: setting no rarity value will restore default'
-    params: '[rarity]'
-  maxdurability:
-    wrong-type: '&4[&cItemEdit&4] &cItem must have a durability like tools and armors'
+      - '<gray><yellow>[true/false] </yellow>true to equip with dispenser'
+    params: "[true/false]"
+    feedback: "%prefix% <green>Dispensable property is now <yellow>%value%"
+  equiponinteract:
     description:
-      - '&6&lSets item max durability'
+      - '<gradient:#A78BFA:gold><b>Sets equip on interaction</b>'
       - ''
-      - '&e<max durability> &bitem new durability value, must be bigger than 1'
-    params: '<max durability>'
-  food:
-    help-header: '&9&lItemEdit Food - Help'
-    wrong-effect: '&4[&cItemEdit&4] &cWrong Effect Value! &4[&6hover here&4]'
-    wrong-animation: '&4[&cItemEdit&4] &cWrong Animation Value! &4[&6hover here&4]'
-    wrong-sound: '&4[&cItemEdit&4] &cWrong Sound Value! &4[&6hover here&4]'
+      - '<gray><yellow>[true/false] </yellow>true to equip with interaction'
+    params: "[true/false]"
+    feedback: "%prefix% <green>Equip on interact property is now <yellow>%value%"
+  equipsound:
     description:
-      - '&6&lSets food property of the item'
+      - '<gradient:#A78BFA:gold><b>Sets equipping sound</b></gradient>'
       - ''
-      - '&bN.B. your drinkable items cannot be eaten'
-      - '&bTip: type &e/ie food&b for more info'
+      - '<gray><yellow>[sound] </yellow>which sound should be made'
+    params: "[sound]"
+    feedback: "%prefix% <green>Equip sound property is now <yellow>%value%"
+    feedback-reset: "%prefix% <green>Equip sound property has been reset to default"
+  help:
+    header-name: "ItemEquipment"
+    description:
+      - '<gradient:#A78BFA:gold><b>Shows ItemEditEquipment help</b></gradient>'
+      - ''
+      - '<gray><yellow>[page] </yellow>Help page'
+      - '<gray><yellow>[subcommand] </yellow>Help for a subcommand'
+    params: '[page/subcommand]'
+  info:
+    description:
+      - '<gradient:#A78BFA:gold><b>Shows the equipment properties on this item</b></gradient>'
+    params: ''
+    not_set: '%prefix% <gray>This item has no equippable component'
+    message:
+      - '%prefix% <dark_green><b>Equippable</b>'
+      - '<green>Slot: <yellow>%slot%'
+      - '<green>Can be sheared: <yellow>%canbesheared%'
+      - '<green>Damage on hurt: <yellow>%damageonhurt%'
+      - '<green>Dispensable: <yellow>%dispensable%'
+      - '<green>Equip on interact: <yellow>%equiponinteract%'
+      - '<green>Swappable: <yellow>%swappable%'
+      - '<green>Equip sound: <yellow>%equipsound%'
+      - '<green>Shear sound: <yellow>%shearsound%'
+      - '<green>Allowed entities: <yellow>%allowedentities%'
+      - '<green>Camera overlay: <yellow>%cameraoverlay%'
+      - '<green>Asset id: <yellow>%assetid%'
+  model:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets texture model</b></gradient>'
+      - ''
+      - '<gray><yellow>[key] </yellow>Namespaced ID of the equipment model to use when equipped'
+    params: "[key]"
+    feedback: "%prefix% <green>Equipment model is now <yellow>%key%"
+    feedback-reset: "%prefix% <green>Equipment model has been reset"
+  shearsound:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets sound when item is removed by shear</b></gradient>'
+      - ''
+      - '<gray><yellow>[sound] </yellow>which sound should be made'
+      - '<gray>when it''s removed by shear, like pumpkin'
+      - '<gray>for snowman'
+    params: "[sound]"
+    feedback: "%prefix% <green>Shear sound is now <yellow>%value%"
+    feedback-reset: "%prefix% <green>Shear sound property has been reset to default"
+  shearingsound:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets sound when item is removed by shear</b></gradient>'
+      - ''
+      - '<gray><yellow>[sound] </yellow>Which sound should be made'
+      - '<gray>when it''s removed by shear, like pumpkin for snowman'
+    params: '[sound]'
+    feedback: "%prefix% <green>Shearing sound is now <yellow>%value%"
+  slot:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets equippable slot</b></gradient>'
+      - ''
+      - '<gray><yellow><slot> </yellow>where the item can be equipped'
+    params: "<slot>"
+    feedback: "%prefix% <green>Equipment Slot is now <yellow>%value%"
+  swappable:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets the item swappable</b></gradient>'
+      - ''
+      - '<gray><yellow>[true/false] </yellow>true for the item to be swappable'
+    params: "[true/false]"
+    feedback: "%prefix% <green>Swappable property is now <yellow>%value%"
+itemeditfood:
+  addeffect:
+    description:
+      - '<gradient:#A78BFA:gold><b>Add an effect to the item</b></gradient>'
+      - '<gray><yellow>/ief addeffect </yellow>cleareffects'
+      - '<gray><yellow>/ief addeffect </yellow>teleport <range>'
+      - '<gray><yellow>/ief addeffect </yellow>applyeffects [chance] <potion> <lv> <duration> [ambient] [particle] [icon]'
+      - '<gray><yellow>/ief addeffect </yellow>removeeffects <potion>'
+      - '<gray><yellow>/ief addeffect </yellow>playsound <sound>'
+      - ''
     params: '[...]'
-    clear:
-      description:
-        - '&6&lCompletely remove food property on item'
-        - ''
-        - '&bOr restore defaults if item is a vanilla food'
-      params: ''
-    canalwayseat:
-      description:
-        - '&6&lSets whenever the item can be eaten'
-        - ''
-        - '&e[true/false] &bThe value to set, by default toggle'
-        - ''
-        - '&bUsually food require hunger to be eaten,'
-        - '&bsetting true will mimic golden apple behavior'
-      params: '[true/false]'
-    consumeparticles:
-      description:
-        - '&6&lSets whenever the item show particles when eaten'
-        - '&bOnly for &c1.21.2+'
-        - ''
-        - '&e[true/false] &bThe value to set, by default toggle'
-      params: '[true/false]'
-    animation:
-      description:
-        - '&6&lSets eat animation'
-        - '&bOnly for &c1.21.2+'
-        - ''
-        - '&e<animation> &bThe value to set, by default toggle'
-        - ''
-        - '&bSome animations are shown only on first person view,'
-        - '&bsome animations are shown only on third person view,'
-        - '&bsome animations are shown on both first and third person view'
-      params: '<animation>'
-    sound:
-      description:
-        - '&6&lSets eat sound'
-        - '&bOnly for &c1.21.2+'
-        - ''
-        - '&e<sound> &bThe value to set'
-      params: '<sound>'
-    eatticks:
-      description:
-        - '&6&lSets the time required to eat the item'
-        - ''
-        - '&e<ticks> &bThe amount of time to eat the item'
-        - '  &bmust be &e1 &bor bigger'
-        - ''
-        - '&e20 &bticks = &e1 &bsecond'
-      params: '<ticks>'
-    nutrition:
-      description:
-        - '&6&lSets recovered nutrition'
-        - ''
-        - '&e<amount> &bThe amount hunger to restore'
-        - '  &bmust be &e0 &bor bigger'
-        - ''
-        - '&bA full hunger bar is &e20'
-      params: '<amount>'
-    saturation:
-      description:
-        - '&6&lSets recovered saturation'
-        - ''
-        - '&e<amount> &bThe amount saturation to add'
-        - '  &bnegative values are allowed'
-        - ''
-        - '&bSaturation controls how fast food level'
-        - '&b  (nutrition) decrease'
-      params: '<amount>'
-    addeffect:
-      description:
-        - '&6&lAdd an effect to the item'
-        - ''
-        - '&e<type> &bThe potion effect type'
-        - '&e<duration> &bDuration as seconds of the effect'
-        - '  &btype &einfinite &bfor permanent effect'
-        - '&e[level] &blevel of the effect, &e1&b by default'
-        - '&e[particles] &bthe effect show particles?'
-        - '&e[ambient] &bthe effect is ambient?'
-        - '&e[icon] &bthe effect show icon on top right corner?'
-        - '&e[chance] &bwhat''s the % chance to apply the effect?'
-        - '  &bmust be bigger than &e0&b and lower equals to &e100'
-      params: '<type> <duration> [level] [particles] [ambient] [icon] [chance]'
-    removeeffect:
-      description:
-        - '&6&lRemove an effect from the item'
-        - ''
-        - '&e<type> &bThe potion effect type'
-        - '&e[level] &blevel of the effect to remove'
-        - '  &bif omitted remove all the effects of selected'
-        - '  &btype regardless of level'
-      params: '<type> [level]'
     cleareffects:
       description:
-        - '&6&lRemove effects from the item'
-      params: ''
-    info:
-      not_food: "&9[&fItemEdit&9] &bItem has no food property or has default property"
-      message:
-        - '&9[&fItemEdit&9] &2&lItem Food Property'
-        - '&aEat time: &e%eatseconds%&a s &8(&7%eatticks%&8 ticks)'
-        - '&aRestore Hunger: &e%nutrition% &8| &aSaturation: &e%saturation%&a '
-        - '&aAnimation: &e%animation% &8| &aSound: &e%sound% &8| &aParticles: &e%consumeparticles%'
-        - '&aEatable when full: &e%canalwayseat% &8| &aWhen eaten obtain: &e%convertto%'
-      apply_effect_prefix:
-        - '&2&lContains &e&l%effects%&2&l possible potion effects:'
-      apply_effect:
-        - '&a%index%. Type: &e&b%type% &8| &aLv: &e%level% &8| &aDuration: &e%duration_s%&a s &8(&7%duration_ticks%&8 ticks)'
-        - '&a   Particles: &e%hasparticle% &8| &aAmbient: &e%isambient% &8| &aIcon: &e%hasicon% &8| &aChance: &e%chance_perc%&a%'
-      description:
-        - '&6&lDescribe current food info for item'
-      params: ''
-    convertto:
-      description:
-        - '&6&lSets an item give when food is consumed'
-        - '&bOnly for &c1.21+'
+        - '<gradient:#A78BFA:gold><b>Add an effect to the item</b></gradient>'
         - ''
-        - '&e[type/serveritem id] &bthe item to return'
-        - '  &byou can set a Material or you can'
-        - '  &bselect an item from ServerItem saved items'
+        - '<gray>Remove any potion effect on the player, like milk bucket'
+      params: '<potion>'
+      feedback: "%prefix% <green>Added teleport effect when food is eaten"
+    teleport:
+      description:
+        - '<gradient:#A78BFA:gold><b>Add an effect to the item</b></gradient>'
+        - '<gray><yellow><range> </yellow>how far teleport the player'
         - ''
-        - '&bMimic bucket milk behavior where a bucket is'
-        - '&breturned when milk is consumed'
-      params: '[type/serveritem id]'
-  glider:
+        - '<gray>Randomly teleport player when food is eaten'
+      params: '<range>'
+      feedback: "%prefix% <green>Added teleport effect when food is eaten"
+    applyeffects:
+      description:
+        - '<gradient:#A78BFA:gold><b>Add an effect to the item</b></gradient>'
+        - '<gray><yellow>[chance] </yellow>what''s the % chance to apply the effect?'
+        - '<gray>  must be bigger than <yellow>0</yellow> and lower equals to <yellow>100'
+        - '<gray><yellow><potion> </yellow>The potion effect type'
+        - '<gray><yellow><lv> </yellow>level of the effect, <yellow>1</yellow> by default'
+        - '<gray><yellow><duration> </yellow>Duration as seconds of the effect or <yellow>-1 </yellow>for permanent effect'
+        - '<gray><yellow>[ambient] [particle] [icon] </yellow>true/false potioneffect customizations'
+        - ''
+        - '<gray>Apply selected effect to the player when food is eaten'
+      params: '<potion>'
+      feedback: "%prefix% <green>Added apply effect when food is eaten"
+    removeeffects:
+      description:
+        - '<gradient:#A78BFA:gold><b>Add an effect to the item</b></gradient>'
+        - '<gray><yellow><potion> </yellow>clear selected effect'
+        - ''
+        - '<gray>Remove selected effect from the player when food is eaten'
+      params: '<potion>'
+      feedback: "%prefix% <green>Added remove effect when food is eaten"
+    playsound:
+      description:
+        - '<gradient:#A78BFA:gold><b>Add an effect to the item</b></gradient>'
+        - '<gray><yellow><sound> </yellow>sound to play'
+        - ''
+        - '<gray>Play selected sound when food is eaten'
+      params: '<sound>'
+      feedback: "%prefix% <green>Added sound when food is eaten"
+  animation:
     description:
-      - '&6&lSet Glider state'
+      - '<gradient:#A78BFA:gold><b>Sets eat animation</b></gradient>'
+      - '<gray>Only for <red>1.21.2+'
       - ''
-      - '&bGlider item should allow gliding like on elytras'
-      - '&e[true/false] &bset glider value, by default toggle'
+      - '<gray><yellow><animation> </yellow>The value to set, by default toggle'
+      - ''
+      - '<gray>Some animations are shown only on first person view,'
+      - '<gray>some animations are shown only on third person view,'
+      - '<gray>some animations are shown on both first and third person view'
+    params: '<animation>'
+    feedback: "%prefix% <green>Applied animation"
+  canalwayseat:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets whenever the item can be eaten</b></gradient>'
+      - ''
+      - '<gray><yellow>[true/false] </yellow>The value to set, by default toggle'
+      - ''
+      - '<gray>Usually food require hunger to be eaten,'
+      - '<gray>setting true will mimic golden apple behavior'
     params: '[true/false]'
-  tooltipstyle:
+    feedback: "%prefix% <green>Item has Can always eat to <yellow>%value%"
+  consumeparticles:
     description:
-      - '&6&lEdit item tooltip style'
+      - '<gradient:#A78BFA:gold><b>Sets whenever the item show particles when eaten</b></gradient>'
+      - '<gray>Only for <red>1.21.2+'
       - ''
-      - '&e<style> &bkey to set for texture reference'
-      - '&b  style is composed by <namespace>:<id>'
-      - '&bExample: /ie tooltipstyle &emy_style'
-      - '&bExample: /ie tooltipstyle &eminecraft:my_style'
-      - '&bwhere minecraft is the <namespace> and'
-      - '&bmy_style is the <id>'
-      - '&bwhen set, this item can use custom sprites for'
-      - '&bits tooltip background and frame.'
-      - '&b<namespace>:tooltip/<id>_background'
-      - '&band <namespace>:tooltip/<id>_frame'
-    params: '<style/clear>'
-  equipment:
-    wrong-boolean: '&4[&cItemEdit&4] &cWrong Boolean Value! &4[&6hover here&4]'
-    wrong-sound: '&4[&cItemEdit&4] &cWrong Sound Value! &4[&6hover here&4]'
-    wrong-slot: '&4[&cItemEdit&4] &cWrong Equipment Value! &4[&6hover here&4]'
-    wrong-entitytype: '&4[&cItemEdit&4] &cWrong EntityType Value! &4[&6hover here&4]'
-    wrong-entitygroup: '&4[&cItemEdit&4] &cWrong EntityGroup Value! &4[&6hover here&4]'
+      - '<gray><yellow>[true/false] </yellow>The value to set, by default toggle'
+    params: '[true/false]'
+    feedback: "%prefix% <green>Consume particles is now <yellow>%value%"
+  convertto:
     description:
-      - '&6&lSets equipment property of the item'
+      - '<gradient:#A78BFA:gold><b>Sets an item give when food is consumed</b></gradient>'
+      - '<gray>Only for <red>1.21+'
       - ''
-      - '&bTip: type &e/ie equipment&b for more info'
-    params: '<slot/...>'
-    help-header: '&9&lItemEdit Equipment - Help'
-    model:
-      description:
-        - '&6&lSets texture model'
-        - ''
-        - '&e[key] &bNamespaced ID of the equipment model to use when equipped'
-      params: "[key]"
-      feedback: "&aEquipment model is now &e%key%"
-      feedback-reset: "&aEquipment model has been reset"
-    slot:
-      description:
-        - '&6&lSets equippable slot'
-        - ''
-        - '&e<slot> &bwhere the item can be equipped'
-      params: "<slot>"
-      feedback: "&aEquipment Slot is now &e%value%"
-    swappable:
-      description:
-        - '&6&lSets the item swappable'
-        - ''
-        - '&e[true/false] &btrue for the item to be swappable'
-      params: "[true/false]"
-      feedback: "&aSwappable property is now &e%value%"
-    allowedentities:
-      invalid-type: '&4[&cItemEdit&4] &cThe value &6%value% &cis neither a valid entity nor a valid group of entities'
-      description:
-        - '&6&lSets entity types allowed to wear this equipment'
-        - ''
-        - '&e[entity] &bwhich entity type'
-        - '&e[group] &bwhich entity group'
-        - ''
-        - '&bAll selected types are added'
-      params: "[entity/group] [entity/group] ..."
-      feedback: "&aAllowed entity types are now: &e%value%"
-      feedback-reset: "&aAllowed entity types have been reset"
-    equipsound:
-      description:
-        - '&6&lSets equipping sound'
-        - ''
-        - '&e[sound] &bwhich sound should be made'
-      params: "[sound]"
-      feedback: "&aEquip sound property is now &e%value%"
-      feedback-reset: "&aEquip sound property has been reset to default"
-    equiponinteract:
-      description:
-        - '&6&lSets equip on interaction'
-        - ''
-        - '&e[true/false] &btrue to equip with interaction'
-      params: "[true/false]"
-      feedback: "&aEquip on interact property is now &e%value%"
-    shearsound:
-      description:
-        - '&6&lSets sound when item is removed by shear'
-        - ''
-        - '&e[sound] &bwhich sound should be made'
-        - '&bwhen it''s removed by shear, like pumpkin'
-        - '&bfor snowman'
-      params: "[sound]"
-      feedback: "&aShear sound is now &e%value%"
-      feedback-reset: "&aShear sound property has been reset to default"
-    canshear:
-      unsupported-version: '&4[&cItemEdit&4] &cYou server version (&6%value%&c) doesn''t support this feature'
-      description:
-        - '&6&lSets equip on interaction'
-        - ''
-        - '&e[true/false] &btrue be able to shear the'
-        - '&bequipment from and entity, like pumpkin'
-        - '&bfor snowman'
-      params: "[true/false]"
-      feedback: "&aCan shear property is now &e%value%"
-    dispensable:
-      description:
-        - '&6&lSets dispensable'
-        - ''
-        - '&e[true/false] &btrue to equip with dispenser'
-      params: "[true/false]"
-      feedback: "&aDispensable property is now &e%value%"
-    damageonhurt:
-      description:
-        - '&6&lSets damageable'
-        - ''
-        - '&e[true/false] &btrue to reduce durability with damage'
-        - ''
-        - '&bN.B. only item with max stack size of 1 can be damaged'
-        - '&b  use &e/ie maxstacksize 1'
-        - '&bTip: remember to set item max durability with'
-        - '  &e/ie maxdurability <amount>'
-      params: "[true/false]"
-      feedback: "&aDamage on hurt property is now &e%value%"
-      warning-maxstacksize: '&4[&cItemEdit&4] &cItem max stack size must be &61 &cto be damageable &4[&6click to fix&4]'
-    cameraoverlay:
-      description:
-      - '&6&lSets camera overlay'
+      - '<gray><yellow>[type/serveritem id] </yellow>the item to return'
+      - '<gray>  you can set a Material or you can'
+      - '<gray>  select an item from ServerItem saved items'
       - ''
-      - '&e[namespacedkey] &bwhich overlay you want'
-      - '&bOverlays are set on texturepacks, the only vanilla'
-      - '&boverlay is the minecraft:misc/pumpkinblur'
-      params: "[namespacedkey]"
-      feedback: "&aCamera overlay has been updated"
-      feedback-reset: "&aCamera overlay has been removed"
-      invalid-namespacedkey: "&cNamespacedkey &6%value% &c is invalid"
-    clear:
-      description:
-        - '&6&lCompletely remove equipment property on item'
-        - ''
-        - '&bOr restore defaults if item is a vanilla equipment'
-      params: ""
-      feedback: "&aEquipment properties have been reset to default"
+      - '<gray>Mimic bucket milk behavior where a bucket is'
+      - '<gray>returned when milk is consumed'
+    params: '[type/serveritem id]'
+    feedback: "%prefix% <green>Convert to updated"
+  eatticks:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets the time required to eat the item</b></gradient>'
+      - ''
+      - '<gray><yellow><ticks> </yellow>The amount of time to eat the item'
+      - '<gray>  must be <yellow>1 </yellow>or bigger'
+      - ''
+      - '<gray><yellow>20 </yellow>ticks = <yellow>1 </yellow>second'
+    params: '<ticks>'
+    feedback: "%prefix% <green>Eat ticks updated to <yellow>%value%"
+  help:
+    header-name: "ItemFood"
+    description:
+      - '<gradient:#A78BFA:gold><b>Shows ItemFood help</b></gradient>'
+      - ''
+      - '<gray><yellow>[page] </yellow>Help page'
+      - '<gray><yellow>[subcommand] </yellow>Help for a subcommand'
+    params: '[page/subcommand]'
+  info:
+    not_food: "%prefix% <dark_green>Item has no food property or has default property"
+    message:
+      - '%prefix% <dark_green><b>Item Food Property</b>'
+      - '<green>Eat time: <yellow>%eatseconds%<green> s <dark_gray>(<gray>%eatticks%<dark_gray> ticks)'
+      - '<green>Restore Hunger: <yellow>%nutrition% <dark_gray>| <green>Saturation: <yellow>%saturation%<green> '
+      - '<green>Animation: <yellow>%animation% <dark_gray>| <green>Sound: <yellow>%sound% <dark_gray>| <green>Particles: <yellow>%consumeparticles%'
+      - '<green>Eatable when full: <yellow>%canalwayseat% <dark_gray>| <green>When eaten obtain: <yellow>%convertto%'
+    apply_effect_prefix:
+      - '<dark_green><b>Contains <yellow>%effects%<dark_green> possible potion effects:</b>'
+    apply_effect:
+      - '<green>%index%. Type: <yellow>%type% <dark_gray>| <green>Lv: <yellow>%level% <dark_gray>| <green>Duration: <yellow>%duration_s%<green> s <dark_gray>(<gray>%duration_ticks%<dark_gray> ticks)'
+      - '<green>   Particles: <yellow>%hasparticle% <dark_gray>| <green>Ambient: <yellow>%isambient% <dark_gray>| <green>Icon: <yellow>%hasicon% <dark_gray>| <green>Chance: <yellow>%chance_perc%<green>%'
+    consume_effect_teleport: '<green>Random teleport diameter: <yellow>%diameter%'
+    consume_effect_sound: '<green>Additional consume sound: <yellow>%sound%'
+    consume_effect_remove: '<green>Removed effects: <yellow>%effects%'
+    consume_effect_clear: '<green>Clears all active status effects'
+    consume_effect_unknown: '<green>Other consume effect: <yellow>%type%'
+    description:
+      - '<gradient:#A78BFA:gold><b>Describe current food info for item</b></gradient>'
+    params: ''
+  nutrition:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets recovered nutrition</b></gradient>'
+      - ''
+      - '<gray><yellow><amount> </yellow>The amount hunger to restore'
+      - '<gray>  must be <yellow>0 </yellow>or bigger'
+      - ''
+      - '<gray>A full hunger bar is <yellow>20'
+    params: '<amount>'
+    feedback: "%prefix% <green>Nutrition value is now <yellow>%value%"
+  removeeffect:
+    description:
+      - '<gradient:#A78BFA:gold><b>Remove an effect from the item</b></gradient>'
+      - ''
+      - '<gray><yellow><index> </yellow>Remove selected effect'
+    params: '<index>'
+    feedback: "%prefix% <green>Removed selected food effect"
+  reset:
+    description:
+      - '<gradient:#A78BFA:gold><b>Completely remove food property on item</b></gradient>'
+      - ''
+      - '<gray>Or restore defaults if item is a vanilla food'
+    params: ''
+    feedback: "%prefix% <green>Food properties removed"
+  reseteffects:
+    description:
+      - '<gradient:#A78BFA:gold><b>Remove effects from the item</b></gradient>'
+    params: ''
+    feedback: "%prefix% <green>Food effects removed"
+  saturation:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets recovered saturation</b></gradient>'
+      - ''
+      - '<gray><yellow><amount> </yellow>The amount saturation to add'
+      - '<gray>  negative values are allowed'
+      - ''
+      - '<gray>Saturation controls how fast food level'
+      - '<gray>  (nutrition) decrease'
+    params: '<amount>'
+    feedback: "%prefix% <green>Saturation is now <yellow>%value%"
+  sound:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets eat sound</b></gradient>'
+      - '<gray>Only for <red>1.21.2+'
+      - ''
+      - '<gray><yellow><sound> </yellow>The value to set'
+    params: '<sound>'
+    feedback: "%prefix% <green>Eating sound is now <yellow>%value%"
+itemeditkinetic:
+  contactcooldownticks:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets Kinetic Contact cooldown</b></gradient>'
+      - ''
+      - '<gray><yellow><cooldown> </yellow>contact cooldown ticks'
+    params: '<delay>'
+    feedback: "%prefix% <green>Contact cooldown set"
+  damageconditions:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets kinetic Damage conditions</b></gradient>'
+      - ''
+      - '<gray><yellow><max duration> </yellow>Max damage duration ticks'
+      - '<gray><yellow><min speed> </yellow>Minimal speed'
+      - '<gray><yellow><min relative speed> </yellow>minimal relative speed'
+    params: '<max duration> <min speed> <min relative speed>'
+    feedback: "%prefix% <green>Damage condition set"
+  damagemultiplier:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets Kinetic Damage multiplier</b></gradient>'
+      - ''
+      - '<gray><yellow><multiplier> </yellow>damage multiplier'
+    params: '<delay>'
+    feedback: "%prefix% <green>Kinetic damage multiplier set"
+  delayticks:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets Kinetic Delay ticks</b></gradient>'
+      - ''
+      - '<gray><yellow><delay> </yellow>kinetic delay ticks'
+    params: '<delay>'
+    feedback: "%prefix% <green>Delay ticks set"
+  dismountconditions:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets Kinetic Dismount conditions</b></gradient>'
+      - ''
+      - '<gray><yellow><max duration> </yellow>Max dismount duration ticks'
+      - '<gray><yellow><min speed> </yellow>Minimal speed to dismount'
+      - '<gray><yellow><min relative speed> </yellow>minimal relative speed to dismount'
+    params: '<max duration> <min speed> <min relative speed>'
+    feedback: "%prefix% <green>Dismount condition set"
+  forwardmovement:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets Kinetic Forward movement</b></gradient>'
+      - ''
+      - '<gray><yellow><movement> </yellow>Forward movement amount'
+    params: '<movement>'
+    feedback: "%prefix% <green>Forward movement set"
+  help:
+    header-name: "ItemKinetic"
+    description:
+      - '<gradient:#A78BFA:gold><b>Shows ItemKinetic help</b></gradient>'
+      - ''
+      - '<gray><yellow>[page] </yellow>Help page'
+      - '<gray><yellow>[subcommand] </yellow>Help for a subcommand'
+    params: '[page/subcommand]'
+  info:
+    description:
+      - '<gradient:#A78BFA:gold><b>Shows the kinetic weapon properties on this item</b></gradient>'
+    params: ''
+    not_set: '%prefix% <green>This item has no kinetic weapon component'
+    message:
+      - '%prefix% <dark_green><b>Kinetic Weapon</b>'
+      - '<green>Contact cooldown: <yellow>%contactcooldownticks% <green>ticks'
+      - '<green>Damage multiplier: <yellow>%damagemultiplier%'
+      - '<green>Delay: <yellow>%delayticks% <green>ticks'
+      - '<green>Forward movement: <yellow>%forwardmovement%'
+      - '<green>Hit sound: <yellow>%hitsound%'
+      - '<green>Sound: <yellow>%sound%'
+      - '<green>Damage conditions: <yellow>%damageconditions%'
+      - '<green>Dismount conditions: <yellow>%dismountconditions%'
+      - '<green>Knockback conditions: <yellow>%knockbackconditions%'
+  hitsound:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets Kinetic hit sound</b></gradient>'
+      - ''
+      - '<gray><yellow><sound> </yellow>The value to set'
+    params: '<sound>'
+    feedback: "%prefix% <green>Hit sound is now <yellow>%value%"
+  knockbackconditions:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets Kinetic Knockback conditions</b></gradient>'
+      - ''
+      - '<gray><yellow><max duration> </yellow>Max knockback duration ticks'
+      - '<gray><yellow><min speed> </yellow>Minimal speed to knockback'
+      - '<gray><yellow><min relative speed> </yellow>minimal relative speed to knockback'
+    params: '<max duration> <min speed> <min relative speed>'
+    feedback: "%prefix% <green>Knockback condition set"
+  sound:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets Kinetic sound</b></gradient>'
+      - ''
+      - '<gray><yellow><sound> </yellow>The value to set'
+    params: '<sound>'
+    feedback: "%prefix% <green>Sound is now <yellow>%value%"
+itemeditpiercing:
+  dealsknockback:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets whenever the hit cause knockback</b></gradient>'
+      - ''
+      - '<gray><yellow>[true/false] </yellow>true to apply knockback'
+    params: "[true/false]"
+    feedback: "%prefix% <green>Knockback is now <yellow>%value%"
+  dismounts:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets whenever the hit cause dismount</b></gradient>'
+      - ''
+      - '<gray><yellow>[true/false] </yellow>true to dismount'
+    params: "[true/false]"
+    feedback: "%prefix% <green>Dismount is now <yellow>%value%"
+  help:
+    header-name: "ItemPiercing"
+    description:
+      - '<gradient:#A78BFA:gold><b>Shows ItemPiercing help</b></gradient>'
+      - ''
+      - '<gray><yellow>[page] </yellow>Help page'
+      - '<gray><yellow>[subcommand] </yellow>Help for a subcommand'
+    params: '[page/subcommand]'
+  info:
+    description:
+      - '<gradient:#A78BFA:gold><b>Shows the piercing weapon properties on this item</b></gradient>'
+    params: ''
+    not_set: '%prefix% <green>This item has no piercing weapon component'
+    message:
+      - '%prefix% <dark_green><b>Piercing Weapon</b>'
+      - '<green>Deals knockback: <yellow>%dealsknockback%'
+      - '<green>Dismounts: <yellow>%dismounts%'
+      - '<green>Hit sound: <yellow>%hitsound%'
+      - '<green>Sound: <yellow>%sound%'
+  hitsound:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets Piercing hit sound</b></gradient>'
+      - ''
+      - '<gray><yellow><sound> </yellow>The value to set'
+    params: '<sound>'
+    feedback: "%prefix% <green>Hit sound is now <yellow>%value%"
+  sound:
+    description:
+      - '<gradient:#A78BFA:gold><b>Sets Piercing sound</b></gradient>'
+      - ''
+      - '<gray><yellow><sound> </yellow>The value to set'
+    params: '<sound>'
+    feedback: "%prefix% <green>Sound is now <yellow>%value%"
 serveritem:
-  help-header: '&9&lServerItem - Help'
+  help-header: '<gradient:#54acff:#A78BFA><bold>ServerItem</bold></gradient> <dark_gray>»</dark_gray> <#A78BFA><bold>Help</bold></#A78BFA>'
   give:
     #Holders: %id% %nick% %amount%
-    feedback: '&aObtained &e%amount% &aof &e%nick%'
+    feedback: '<green>Obtained <yellow>%amount% <green>of <yellow>%nick%'
     #Holders: %id% %nick% %amount% %player_name%
     log: '[serveritem][give] %player_name% obtained %amount% of %id% (%nick%)'
     description:
-      - '&6&lGive selected item to player'
+      - '<gradient:#A78BFA:gold><b>Give selected item to player</b></gradient>'
       - ''
-      - '&e<id> &bId of the item'
-      - '&e[amount] &bamount of items to give, by default 1'
-      - '&e[player] &bwho gets the items, by default you'
-      - '&e[silent] &btrue if no feedback should be send to player'
+      - '<gray><yellow><id> </yellow>Id of the item'
+      - '<gray><yellow>[amount] </yellow>amount of items to give, by default 1'
+      - '<gray><yellow>[player] </yellow>who gets the items, by default you'
+      - '<gray><yellow>[silent] </yellow>true if no feedback should be send to player'
     params: '<id> [amount] [player] [silent]'
   giveall:
     #Holders: %id% %nick% %amount%
-    feedback: '&aObtained &e%amount% &aof &e%nick%'
+    feedback: '<green>Obtained <yellow>%amount% <green>of <yellow>%nick%'
     #Holders: %id% %nick% %amount% %targets%
     log: '[serveritem][giveall] %targets% obtained %amount% of %id% (%nick%)'
     description:
-      - '&6&lGive selected item to all online players'
+      - '<gradient:#A78BFA:gold><b>Give selected item to all online players</b></gradient>'
       - ''
-      - '&e<id> &bId of the item'
-      - '&e[amount] &bamount of items to give, by default 1'
-      - '&e[silent] &btrue if no feedback should be send to players'
+      - '<gray><yellow><id> </yellow>Id of the item'
+      - '<gray><yellow>[amount] </yellow>amount of items to give, by default 1'
+      - '<gray><yellow>[silent] </yellow>true if no feedback should be send to players'
     params: '<id> [amount] [silent]'
   drop:
     #Holders: %id% %nick% %amount% %world% %x% %y% %z%
     log: '[serveritem][drop] dropped %amount% of %id% (%nick%) at %world% %x% %y% %z%'
     description:
-      - '&6&lDrop selected item at chosen location'
+      - '<gradient:#A78BFA:gold><b>Drop selected item at chosen location</b></gradient>'
       - ''
-      - '&e<id> &bId of the item'
-      - '&e<amount> &bamount of items to drop, 1 to 2304'
-      - '&e<world> &bwhich world'
-      - '&e<x> <y> <z> &bcoordinates'
+      - '<gray><yellow><id> </yellow>Id of the item'
+      - '<gray><yellow><amount> </yellow>amount of items to drop, 1 to 2304'
+      - '<gray><yellow><world> </yellow>which world'
+      - '<gray><yellow><x> <y> <z> </yellow>coordinates'
     params: '<id> <amount> <world> <x> <y> <z>'
   take:
     #Holders: %id% %nick% %amount%
-    feedback: '&aLost &e%amount% &aof &e%nick%'
+    feedback: '<green>Lost <yellow>%amount% <green>of <yellow>%nick%'
     #Holders: %id% %nick% %amount% %player_name%
     log: '[serveritem][take] %player_name% gave %amount% of %id% (%nick%)'
     description:
-      - '&6&lTake selected item from player'
+      - '<gradient:#A78BFA:gold><b>Take selected item from player</b></gradient>'
       - ''
-      - '&e<id> &bId of the item'
-      - '&e[amount] &bamount of items to give, by default 1'
-      - '&e[player] &bwho gets the items, by default you'
-      - '&e[silent] &btrue if no feedback should be send to player'
+      - '<gray><yellow><id> </yellow>Id of the item'
+      - '<gray><yellow>[amount] </yellow>amount of items to give, by default 1'
+      - '<gray><yellow>[player] </yellow>who gets the items, by default you'
+      - '<gray><yellow>[silent] </yellow>true if no feedback should be send to player'
     params: '<id> [amount] [player] [silent]'
   save:
     #Holders: %id%
-    success: '&9[&fItemEdit&9] &aItem &e%id% &aregistered'
-    already_used_id: '&4[&cItemEdit&4] &cItem with id &e%id% &calready exists, change the id or do /si update to override'
+    success: '%prefix% <green>Item <yellow>%id% <green>registered'
+    already_used_id: '%prefix% <red>Item with id <yellow>%id% <red>already exists, change the id or do /si update to override'
     description:
-      - '&bRegister the item in your hand'
+      - '<gradient:#A78BFA:gold><b>Register the item in your hand</b></gradient>'
       - ''
-      - '&e<id> &bidentify the item, case insensitive and can''t'
-      - '&b     contain spaces or dots also you can''t select'
-      - '&b     any already used id'
+      - '<gray><yellow><id> </yellow>identify the item, case insensitive and can''t'
+      - '<gray>     contain spaces or dots also you can''t select'
+      - '<gray>     any already used id'
       - ''
-      - '&b&lTip: &buse &e/serveritem update <id>&b, to change an existing item'
-      - '&b&lTip: &bretrieve saved items with &e/serveritem give <id>'
+      - '<gold><b>Tip</b></gold> <gray>use <yellow>/serveritem update <id></yellow>, to change an existing item'
+      - '<gold><b>Tip</b></gold> <gray>retrieve saved items with <yellow>/serveritem give <id>'
     params: '<id>'
   delete:
     #Holders: %id%
-    success: '&9[&fItemEdit&9] &aItem &e%id% &aunregistered'
+    success: '%prefix% <green>Item <yellow>%id% <green>unregistered'
     description:
-      - '&6&lDelete selected item'
+      - '<gradient:#A78BFA:gold><b>Delete selected item</b></gradient>'
       - ''
-      - '&e<id> &bId of the item'
+      - '<gray><yellow><id> </yellow>Id of the item'
     params: '<id>'
   update:
     #Holders: %id%
-    success: '&9[&fItemEdit&9] &aItem &e%id% &ahas been updated'
+    success: '%prefix% <green>Item <yellow>%id% <green>has been updated'
     description:
-      - '&6&lUpdate selected item'
+      - '<gradient:#A78BFA:gold><b>Update selected item</b></gradient>'
       - ''
-      - '&bChange the item associated with id with your hand item'
-      - '&e<id> &bId of the item'
+      - '<gray>Change the item associated with id with your hand item'
+      - '<gray><yellow><id> </yellow>Id of the item'
       - ''
-      - '&b&lTip: &buse &e/serveritem save <id>&b, to create a new item'
-      - '&b&lTip: &buse &e/serveritem delete <id>&b, to delete an item'
+      - '<gold><b>Tip</b></gold> <gray>use <yellow>/serveritem save <id></yellow>, to create a new item'
+      - '<gold><b>Tip</b></gold> <gray>use <yellow>/serveritem delete <id></yellow>, to delete an item'
     params: '<id>'
   show:
     description:
-      - '&6&lOpen a gui with server saved items'
+      - '<gradient:#A78BFA:gold><b>Open a gui with server saved items</b></gradient>'
       - ''
-      - '&e[page] &bpage of the gui, by default 1'
+      - '<gray><yellow>[page] </yellow>page of the gui, by default 1'
     params: '[page]'
   setnick:
     #Holders: %id% %nick%
-    success: '&9[&fItemEdit&9] &aItem &e%id% &anick has been updated to &e%nick%'
+    success: '%prefix% <green>Item <yellow>%id% <green>nick has been updated to <yellow>%nick%'
     description:
-      - '&bSet display name of selected item'
+      - '<gradient:#A78BFA:gold><b>Set display name of selected item</b></gradient>'
       - ''
-      - '&bNick is used for holder &e%nick%&b on buy/sell messages, by'
-      - '&b  default is the name of the item, or item type if has no name'
+      - '<gray>Nick is used for holder <yellow>%nick%</yellow> on buy/sell messages, by'
+      - '<gray>  default is the name of the item, or item type if has no name'
       - ''
-      - '&e<id> &bId of the item'
-      - '&e[nick] &bname to set'
+      - '<gray><yellow><id> </yellow>Id of the item'
+      - '<gray><yellow>[nick] </yellow>name to set'
       - ''
-      - '&b&lTip: &bto reset to default just use &e/serveritem setnick <id>'
+      - '<gold><b>Tip</b></gold> <gray>to reset to default just use <yellow>/serveritem setnick <id>'
     params: '<id> [nick]'
   sell:
     #Holders: %id% %nick% %amount% %price%
-    feedback: '&aBought &e%amount% &aof &e%nick% &afor &e%price%'
+    feedback: '<green>Bought <yellow>%amount% <green>of <yellow>%nick% <green>for <yellow>%price%'
     #Holders: %id% %nick% %amount%
-    not-enough-space: '&cYou don''t have enough inventory space to buy &6%amount% &cof &6%nick%'
+    not-enough-space: '<red>You don''t have enough inventory space to buy <gold>%amount% <red>of <gold>%nick%'
     #Holders: %id% %nick% %amount% %price%
-    not-enough-money: '&cYou don''t have &6%price% &cto buy &6%amount% &cof &6%nick%'
+    not-enough-money: '<red>You don''t have <gold>%price% <red>to buy <gold>%amount% <red>of <gold>%nick%'
     #Holders: %id% %nick% %amount% %player_name% %price%
     log: '[serveritem][sell] %player_name% paid %price% for %amount% of %id% (%nick%)'
     description:
-      - '&6&lSell items to player'
+      - '<gradient:#A78BFA:gold><b>Sell items to player</b></gradient>'
       - ''
-      - '&bSell differs from SellMax because you sell the whole amount'
-      - '&b  to player or you sell none'
-      - '&e<id> &bid of the item'
-      - '&e<amount> &bamount of items'
-      - '&e<player> &bwho should pay money and get items'
-      - '&e<price> &bprice for the whole amount of items, must be positive'
-      - '&e[silent] &btrue to send feedback to player'
+      - '<gray>Sell differs from SellMax because you sell the whole amount'
+      - '<gray>  to player or you sell none'
+      - '<gray><yellow><id> </yellow>id of the item'
+      - '<gray><yellow><amount> </yellow>amount of items'
+      - '<gray><yellow><player> </yellow>who should pay money and get items'
+      - '<gray><yellow><price> </yellow>price for the whole amount of items, must be positive'
+      - '<gray><yellow>[silent] </yellow>true to send feedback to player'
       - ''
-      - '&bTransaction fails if player has not enough money or enough'
-      - '&b  inventory space for the whole &e<amount>'
-      - '&bN.B. balance of the command executor is untouched'
+      - '<gray>Transaction fails if player has not enough money or enough'
+      - '<gray>  inventory space for the whole <yellow><amount>'
+      - '<gray><gold>N.B.</gold> balance of the command executor is untouched'
     params: '<id> <amount> <player> <price> [silent]'
   buy:
     #Holders: %id% %nick% %amount% %price%
-    feedback: '&aSold &e%amount% &aof &e%nick% &efor &a%price%'
+    feedback: '<green>Sold <yellow>%amount% <green>of <yellow>%nick% <yellow>for <green>%price%'
     #Holders: %id% %nick% %amount% %price%
-    not-enough-items: '&cYou don''t have &6%amount% &cof &6%nick% &cin your inventory'
+    not-enough-items: '<red>You don''t have <gold>%amount% <red>of <gold>%nick% <red>in your inventory'
     #Holders: %id% %nick% %amount% %player_name% %price%
     log: '[serveritem][buy] %player_name% sold %amount% of %id% (%nick%) for a total of %price%'
     description:
-      - '&6&lBuy items from player'
+      - '<gradient:#A78BFA:gold><b>Buy items from player</b></gradient>'
       - ''
-      - '&bBuy differs from BuyMax because you buy the whole amount'
-      - '&b  from player or you buy none'
-      - '&e<id> &bid of the item'
-      - '&e<amount> &bamount of items'
-      - '&e<player> &bwho should pay items and get money'
-      - '&e<price> &bprice for the whole amount of items, must be positive'
-      - '&e[silent] &btrue to send feedback to player'
+      - '<gray>Buy differs from BuyMax because you buy the whole amount'
+      - '<gray>  from player or you buy none'
+      - '<gray><yellow><id> </yellow>id of the item'
+      - '<gray><yellow><amount> </yellow>amount of items'
+      - '<gray><yellow><player> </yellow>who should pay items and get money'
+      - '<gray><yellow><price> </yellow>price for the whole amount of items, must be positive'
+      - '<gray><yellow>[silent] </yellow>true to send feedback to player'
       - ''
-      - '&bTransaction fails if player has not at least &e<amount>'
-      - '&b  of &e<id> &bitems'
-      - '&bN.B. balance of the command executor is untouched'
+      - '<gray>Transaction fails if player has not at least <yellow><amount>'
+      - '<gray>  of <yellow><id> </yellow>items'
+      - '<gray><gold>N.B.</gold> balance of the command executor is untouched'
     params: '<id> <amount> <player> <price> [silent]'
   sellmax:
     #Holders: %id% %nick% %amount% %price%
-    feedback: '&aBought &e%amount% &aof &e%nick% &efor &a%price%'
+    feedback: '<green>Bought <yellow>%amount% <green>of <yellow>%nick% <yellow>for <green>%price%'
     #Holders: %id% %nick%
-    not-enough-space: '&cYou don''t have enough inventory space to buy any &6%nick%'
+    not-enough-space: '<red>You don''t have enough inventory space to buy any <gold>%nick%'
     #Holders: %id% %nick% %price%
-    not-enough-money: '&cYou don''t have enough money to buy any &6%nick% &cfor &6%price% &ceach'
+    not-enough-money: '<red>You don''t have enough money to buy any <gold>%nick% <red>for <gold>%price% <red>each'
     #Holders: %id% %nick% %amount% %player_name% %price%
     log: '[serveritem][sell] %player_name% paid %price% for %amount% of %id% (%nick%)'
     description:
-      - '&6&lSell items to player'
+      - '<gradient:#A78BFA:gold><b>Sell items to player</b></gradient>'
       - ''
-      - '&bSellMax differs from Sell because you may sell the less of amount'
-      - '&b  to player if there are not enough money or space for the whole'
-      - '&e<id> &bid of the item'
-      - '&e<amount> &bamount of items'
-      - '&e<player> &bwho should pay money and get items'
-      - '&e<price> &bprice for the whole amount of items, must be positive'
-      - '&e[silent] &btrue to send feedback to player'
+      - '<gray>SellMax differs from Sell because you may sell the less of amount'
+      - '<gray>  to player if there are not enough money or space for the whole'
+      - '<gray><yellow><id> </yellow>id of the item'
+      - '<gray><yellow><amount> </yellow>amount of items'
+      - '<gray><yellow><player> </yellow>who should pay money and get items'
+      - '<gray><yellow><price> </yellow>price for the whole amount of items, must be positive'
+      - '<gray><yellow>[silent] </yellow>true to send feedback to player'
       - ''
-      - '&bTransaction fails if player has not enough money or enough'
-      - '&b  inventory space at least an item'
-      - '&bIf player buy less than &e<price>&b paid price will be scaled'
-      - '&bN.B. balance of the command executor is untouched'
+      - '<gray>Transaction fails if player has not enough money or enough'
+      - '<gray>  inventory space at least an item'
+      - '<gray>If player buy less than <yellow><price></yellow> paid price will be scaled'
+      - '<gray><gold>N.B.</gold> balance of the command executor is untouched'
     params: '<id> <amount> <player> <price> [silent]'
   buymax:
     #Holders: %id% %nick% %amount% %price%
-    feedback: '&aSold &e%amount% &aof &e%nick% &efor &a%price%'
+    feedback: '<green>Sold <yellow>%amount% <green>of <yellow>%nick% <yellow>for <green>%price%'
     #Holders: %id% %nick% %amount% %price%
-    not-enough-items: '&cYou don''t have any &6%nick% &cto sell in your inventory'
+    not-enough-items: '<red>You don''t have any <gold>%nick% <red>to sell in your inventory'
     #Holders: %id% %nick% %amount% %player_name% %price%
     log: '[serveritem][buy] %player_name% sold %amount% of %id% (%nick%) for a total of %price%'
     description:
-      - '&6&lBuy items from player'
+      - '<gradient:#A78BFA:gold><b>Buy items from player</b></gradient>'
       - ''
-      - '&bBuyMax differs from Buy because you may buy less of amount'
-      - '&b  from player if he has less than amount items in inventory'
-      - '&e<id> &bid of the item'
-      - '&e<amount> &bamount of items'
-      - '&e<player> &bwho should pay items and get money'
-      - '&e<price> &bprice for the whole amount of items, must be positive'
-      - '&e[silent] &btrue to send feedback to player'
+      - '<gray>BuyMax differs from Buy because you may buy less of amount'
+      - '<gray>  from player if he has less than amount items in inventory'
+      - '<gray><yellow><id> </yellow>id of the item'
+      - '<gray><yellow><amount> </yellow>amount of items'
+      - '<gray><yellow><player> </yellow>who should pay items and get money'
+      - '<gray><yellow><price> </yellow>price for the whole amount of items, must be positive'
+      - '<gray><yellow>[silent] </yellow>true to send feedback to player'
       - ''
-      - '&bTransaction fails if player has not at least an &e<id> &bitem'
-      - '&b  on inventory'
-      - '&bIf player sell less than &e<amount>&b price will be scaled'
-      - '&bN.B. balance of the command executor is untouched'
+      - '<gray>Transaction fails if player has not at least an <yellow><id> </yellow>item'
+      - '<gray>  on inventory'
+      - '<gray>If player sell less than <yellow><amount></yellow> price will be scaled'
+      - '<gray><gold>N.B.</gold> balance of the command executor is untouched'
     params: '<id> <amount> <player> <price> [silent]'
 itemstorage:
-  help-header: '&9&lItemStorage - Help'
+  help-header: '<gradient:#54acff:#A78BFA><bold>ItemStorage</bold></gradient> <dark_gray>»</dark_gray> <#A78BFA><bold>Help</bold></#A78BFA>'
   get:
     #Holders: %id% %amount%
-    success: '&9[&fItemEdit&9] &aObtained &e%amount% &aof &e%id%'
-    no-inventory-space: '&4[&cItemEdit&4] &cYou don''t have space in your inventory'
+    success: '%prefix% <green>Obtained <yellow>%amount% <green>of <yellow>%id%'
+    no-inventory-space: '%prefix% <red>You don''t have space in your inventory'
     description:
-      - '&6&lGet selected item'
+      - '<gradient:#A78BFA:gold><b>Get selected item</b></gradient>'
       - ''
-      - '&e<id> &bId of the item'
-      - '&e[amount] &bamount to get, by default 1'
+      - '<gray><yellow><id> </yellow>Id of the item'
+      - '<gray><yellow>[amount] </yellow>amount to get, by default 1'
     params: '<id> [amount]'
   save:
     #Holders: %id%
-    success: '&9[&fItemEdit&9] &aItem &e%id% &aregistered'
+    success: '%prefix% <green>Item <yellow>%id% <green>registered'
     #Holders: %limit%
-    limit-reached: '&4[&cItemEdit&4] &cYou reached the maximus number of savable items (%limit%)'
+    limit-reached: '%prefix% <red>You reached the maximus number of savable items (%limit%)'
     description:
-      - '&6&lRegister the item in your hand'
+      - '<gradient:#A78BFA:gold><b>Register the item in your hand</b></gradient>'
       - ''
-      - '&e<id> &bidentify your item, case insensitive and can''t'
-      - '&b     contain spaces or dots also you can''t select'
-      - '&b     any already used id'
+      - '<gray><yellow><id> </yellow>identify your item, case insensitive and can''t'
+      - '<gray>     contain spaces or dots also you can''t select'
+      - '<gray>     any already used id'
       - ''
-      - '&b&lTip: &buse &e/itemstorage update <id>&b, to change an existing item'
-      - '&b&lTip: &bretrieve your saved items with &e/itemstorage get <id>'
+      - '<gold><b>Tip</b></gold> <gray>use <yellow>/itemstorage update <id></yellow>, to change an existing item'
+      - '<gold><b>Tip</b></gold> <gray>retrieve your saved items with <yellow>/itemstorage get <id>'
     params: '<id>'
   delete:
     #Holders: %id%
-    success: '&9[&fItemEdit&9] &aItem &e%id% &aunregistered'
+    success: '%prefix% <green>Item <yellow>%id% <green>unregistered'
     description:
-      - '&6&lDelete selected item'
+      - '<gradient:#A78BFA:gold><b>Delete selected item</b></gradient>'
       - ''
-      - '&e<id> &bId of the item'
+      - '<gray><yellow><id> </yellow>Id of the item'
     params: '<id>'
   update:
     #Holders: %id%
-    success: '&9[&fItemEdit&9] &aItem &e%id% &ahas been updated'
+    success: '%prefix% <green>Item <yellow>%id% <green>has been updated'
     description:
-      - '&6&lUpdate selected item'
+      - '<gradient:#A78BFA:gold><b>Update selected item</b></gradient>'
       - ''
-      - '&bChange the item associated with id with your hand item'
-      - '&e<id> &bId of the item'
+      - '<gray>Change the item associated with id with your hand item'
+      - '<gray><yellow><id> </yellow>Id of the item'
       - ''
-      - '&bTip: use &e/itemstorage save <id>&b, to create a new item'
-      - '&bTip: use &e/itemstorage delete <id>&b, to delete an item'
+      - '<gray><gold><b>Tip</b></gold> use <yellow>/itemstorage save <id></yellow>, to create a new item'
+      - '<gray><gold><b>Tip</b></gold> use <yellow>/itemstorage delete <id></yellow>, to delete an item'
     params: '<id>'
   show:
     description:
-      - '&6&lOpen a gui with your saved items'
+      - '<gradient:#A78BFA:gold><b>Open a gui with your saved items</b></gradient>'
       - ''
-      - '&e[page] &bpage of the gui, by default 1'
+      - '<gray><yellow>[page] <gray>page of the gui, by default 1'
     params: '[page]'
 itemeditimport:
   help:
-    - '&a/itemeditimport ItemEditor &2- import items from ItemEditor plugin'
+    - '<green>/itemeditimport ItemEditor <dark_green>- import items from ItemEditor plugin'
   itemeditor:
     unable-to-get-item:
-      - '&4[&cItemEdit&4] &cUnable to load item &6%id%'
+      - '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <red>Unable to load item <gold>%id%'
     already-used-id:
-      - '&4[&cItemEdit&4] &6%id% &cis already used, maybe you already did this command before otherwise you may rename the file ItemEditor/items/%id%.yml'
+      - '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <gold>%id% <red>is already used, maybe you already did this command before otherwise you may rename the file ItemEditor/items/%id%.yml'
     invalid-id:
-      - '&4[&cItemEdit&4] &6%id% &cis not an acceptable id, you may rename the file ItemEditor/items/%id%.yml to an alphanumeric name'
+      - '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <gold>%id% <red>is not an acceptable id, you may rename the file ItemEditor/items/%id%.yml to an alphanumeric name'
     import-unsuccess:
-      - '&4[&cItemEdit&4] &cNo items of &6%max% &cwere imported, maybe you already did this command before(?)'
+      - '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <red>No items of <gold>%max% <red>were imported, maybe you already did this command before(?)'
     import-success:
-      - '&9[&fItemEdit&9] &aImported &e%done% &aof &e%max% &aitems from ItemEditor'
-      - '&9[&fItemEdit&9] &aImported items: &e%ids%'
+      - '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <green>Imported <yellow>%done% <green>of <yellow>%max% <green>items from ItemEditor'
+      - '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <green>Imported items: <yellow>%ids%'
     import-empty:
-      - '&4[&cItemEdit&4] &cItemEditor has no items to import'
+      - '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <red>ItemEditor has no items to import'
 itemeditreload:
-  success: '&9[&fItemEdit&9] &aReloaded'
+  success: '<dark_gray>[<gradient:#54acff:#A78BFA><bold>ItemEdit</bold></gradient><dark_gray>]</dark_gray> <green>Reloaded'
 gui:
+  color:
+    title: '<blue>Color Editor'
   middleclick: #middle click can't be used unless on creative mode, an alternative to middle click is pressing hotbar button 1
     creative: 'Middle Click'
     other: 'Press 1'
   colorselector:
-    title: '&9Choose colors'
+    title: '<blue>Choose colors'
     buttons:
       color:
-        - '&6Colors:'
-        - '&e%colors%'
-        - '&7[&fRight Click&7]&b Add &e%color%'
-        - '&7[&fLeft Click&7]&b Remove last color'
-        - '&7[&fShift+Right Click&7]&b Clear colors'
+        - '<gradient:#A78BFA:gold>Colors:</gradient>'
+        - '<gray><yellow>%colors%'
+        - '<gray>[<white>Right Click<gray>] Add <yellow>%color%'
+        - '<gray>[<white>Left Click<gray>] Remove last color'
+        - '<gray>[<white>Shift+Right Click<gray>] Clear colors'
   banner:
-    title: '&9Banner Editor'
-    color_selector_title: '&9Color selector'
-    pattern_selector_title: '&9Pattern selector'
+    title: '<blue>Banner Editor'
+    color_selector_title: '<blue>Color selector'
+    pattern_selector_title: '<blue>Pattern selector'
     buttons:
       pattern_selector_info:
-        - '&bSelect &6&l%type%'
+        - '<gray>Select <gold><b>%type%</b>'
       color_selector_info:
-        - '&bSelect &6&l%color%'
+        - '<gray>Select <gold><b>%color%</b>'
       position:
-        - '&6Pattern Controller'
+        - '<gradient:#A78BFA:gold>Pattern Controller</gradient>'
         - ''
-        - '&7[&f%middle_click%&7] &bToggle pattern'
-        - '&7[&fLeft/Right Click&7]&b << Move pattern >>'
+        - '<gray>[<white>%middle_click%<gray>] Toggle pattern'
+        - '<gray>[<white>Left/Right Click<gray>] << Move pattern >>'
       type:
-        - '&6Type Selector'
-        - '&bType: &e%type%'
+        - '<gradient:#A78BFA:gold>Type Selector</gradient>'
+        - '<gray>Type: <yellow>%type%'
         - ''
-        - '&7[&fClick&7]&b Change type'
+        - '<gray>[<white>Click<gray>] Change type'
       color:
-        - '&6Color Selector'
-        - '&bColor: &e%color%'
+        - '<gradient:#A78BFA:gold>Color Selector</gradient>'
+        - '<gray>Color: <yellow>%color%'
         - ''
-        - '&7[&fClick&7]&b Change color'
+        - '<gray>[<white>Click<gray>] Change color'
   firework:
-    title: '&9Firework Editor'
+    title: '<blue>Firework Editor'
     buttons:
       type:
-        - '&6Type Selector'
-        - '&bType: &e%type%'
+        - '<gradient:#A78BFA:gold>Type Selector</gradient>'
+        - '<gray>Type: <yellow>%type%'
         - ''
-        - '&7[&fClick&7]&b Change type'
+        - '<gray>[<white>Click<gray>] Change type'
       colors:
-        - '&6Colors Selector'
-        - '&bColors: &e%colors%'
+        - '<gradient:#A78BFA:gold>Colors Selector</gradient>'
+        - '<gray>Colors: <yellow>%colors%'
         - ''
-        - '&7[&fClick&7]&b to change colors'
+        - '<gray>[<white>Click<gray>] to change colors'
       fadecolors:
-        - '&6Fade Colors Selector'
-        - '&bFade Colors: &e%colors%'
+        - '<gradient:#A78BFA:gold>Fade Colors Selector</gradient>'
+        - '<gray>Fade Colors: <yellow>%colors%'
         - ''
-        - '&7[&fClick&7]&b to change colors'
+        - '<gray>[<white>Click<gray>] to change colors'
       flags:
-        none: '&cNothing active'
-        trail: '&eTrail &aActive'
-        flicker: '&eFlicker &aActive'
-        both: '&eTrail&b and &eFlicker &aActive'
+        none: '<red>Nothing active'
+        trail: '<yellow>Trail <green>Active'
+        flicker: '<yellow>Flicker <green>Active'
+        both: '<gray><yellow>Trail</yellow> and <yellow>Flicker <green>Active'
         info:
-          - '&6Trail and Flicker Activator'
+          - '<gradient:#A78BFA:gold>Trail and Flicker Activator</gradient>'
           - '%status%'
           - ''
-          - '&7[&fRight Click&7]&b Toggle Flicker effect'
-          - '&7[&fLeft Click&7]&b Toggle Trail effect'
+          - '<gray>[<white>Right Click<gray>] Toggle Flicker effect'
+          - '<gray>[<white>Left Click<gray>] Toggle Trail effect'
       position:
-        - '&bEffect Controller'
+        - '<gray>Effect Controller'
         - ''
-        - '&7[&f%middle_click%&7]&b Toggle effect'
-        - '&7[&fLeft/Right Click&7]&b Move this effect'
+        - '<gray>[<white>%middle_click%<gray>] Toggle effect'
+        - '<gray>[<white>Left/Right Click<gray>] Move this effect'
       power:
-        - '&bPower: &e%power%'
+        - '<gray>Power: <yellow>%power%'
         - ''
-        - '&7[&fLeft/Right Click&7]&b << Change >>'
+        - '<gray>[<white>Left/Right Click<gray>] << Change >>'
   previous-page:
     #Holders: %player_name% %page% %target_page%
     description:
-      - '&6&lPrevious Page'
+      - '<gold><b>Previous Page</b>'
       - ''
-      - '&7[&fClick&7]&b Go to page &e%target_page%'
+      - '<gray>[<white>Click<gray>] Go to page <yellow>%target_page%'
   next-page:
     #Holders: %player_name% %page% %target_page%
     description:
-      - '&6&lNext Page'
+      - '<gold><b>Next Page</b>'
       - ''
-      - '&7[&fClick&7]&b Go to page &e%target_page%'
+      - '<gray>[<white>Click<gray>] Go to page <yellow>%target_page%'
   back:
     #Holders: %player_name%
     description:
-      - '&6&lGo Back'
+      - '<gold><b>Go Back</b>'
       - ''
-      - '&7[&fClick&7]&b Go to previous gui'
+      - '<gray>[<white>Click<gray>] Go to previous gui'
   playeritems:
     #Holders: %player_name% %page%
-    title: '&9%player_name% items - page &b%page%'
+    title: '<blue>%player_name% items - page <aqua>%page%'
     page-info:
       #Holders: %player_name% %page%
       description:
-        - '&6&lPage &e&l%page%'
-        - '&7[&fClick&7]&b Toggle view of &eitem&b/&eID'
+        - '<gradient:#A78BFA:gold><b>Page <yellow>%page%</b></gradient>'
+        - '<gray>[<white>Click<gray>] Toggle view of <yellow>item</yellow>/<yellow>ID'
         - ''
-        - '&bClick on items:'
-        - '&7> [&fLeft Click&7]&b Gain &e1'
-        - '&7> [&fShift+Left Click&7]&b Gain &e64'
-        - '&7> [&fShift+Right Click&7]&b Delete item'
+        - '<gray>Click on items:'
+        - '<gray>> [<white>Left Click<gray>] Gain <yellow>1'
+        - '<gray>> [<white>Shift+Left Click<gray>] Gain <yellow>64'
+        - '<gray>> [<white>Shift+Right Click<gray>] Delete item'
   serveritems:
     #Holders: %player_name% %page%
-    title: '&9Server items - page &b%page%'
+    title: '<blue>Server items - page <aqua>%page%'
     page-info:
       #Holders: %player_name% %page%
       description:
-        - '&6&lPage &e&l%page%'
-        - '&7[&fClick&7]&b Toggle view of &eitem&b/&eID'
+        - '<gradient:#A78BFA:gold><b>Page <yellow>%page%</b></gradient>'
+        - '<gray>[<white>Click<gray>] Toggle view of <yellow>item</yellow>/<yellow>ID'
         - ''
-        - '&bClick on items:'
-        - '&7> [&fLeft Click&7]&b Gain &e1'
-        - '&7> [&fShift+Left Click&7]&b Gain &e64'
-        - '&7> [&fShift+Right Click&7]&b Delete item'
+        - '<gray>Click on items:'
+        - '<gray>> [<white>Left Click<gray>] Gain <yellow>1'
+        - '<gray>> [<white>Shift+Left Click<gray>] Gain <yellow>64'
+        - '<gray>> [<white>Shift+Right Click<gray>] Delete item'

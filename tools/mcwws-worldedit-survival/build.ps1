@@ -9,7 +9,7 @@ $McwwsJar = Get-McwwsPluginJarPaths -RepoRoot $Root -PluginName "MCWWS_WorldEdit
 $JarOut = $McwwsJar.JarOut
 $JarOutNew = $McwwsJar.JarOutNew
 
-$PaperApi = Join-Path $Root "libraries/io/papermc/paper/paper-api/26.2.build.103-stable/paper-api-26.2.build.103-stable.jar"
+$PaperApi = Join-Path $Root "libraries/io/papermc/paper/paper-api/26.3.build.273-stable/paper-api-26.3.build.273-stable.jar"
 if (-not (Test-Path $PaperApi)) {
     $PaperApiCandidates = Get-ChildItem (Join-Path $Root "libraries/io/papermc/paper/paper-api") -Recurse -Filter "paper-api-*.jar" | Sort-Object Name -Descending
     if ($PaperApiCandidates) { $PaperApi = $PaperApiCandidates[0].FullName }

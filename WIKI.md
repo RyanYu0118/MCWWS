@@ -1,7 +1,7 @@
 # 流浪世界（MCWWS）玩家指南
 
 > 本文面向**进服游玩的你**：用现实世界的学科眼光，理解这片大陆上的规则与生活方式。  
-> 本服是 Paper **26.2** 的**始终生存**服务器，对外简称 **MCWWS**，制作组 **RYAN STUDIO**。  
+> 本服是 Paper **26.3** 的**始终生存**服务器，对外简称 **MCWWS**，制作组 **RYAN STUDIO**。  
 > 公开站点 [RYAN-STUDIO](https://github.com/RyanYu0118/RYAN-STUDIO) 会据此发布；若游戏内体验与本文不一致，以游戏内提示为准。
 
 ---
@@ -159,11 +159,11 @@ python scripts/prepare-bluemap-surface.py D:/BlueMapSurface/next --source D:/Bac
 
 | 数据包 | 作用 |
 | ------ | ---- |
-| Terralith 26.2 v2.6.4 | 主世界生物群系与地貌大幅扩展 |
-| Terratonic 3.0.27 | 与 Terralith 配套的地形抬升与构造 |
-| Amplified Nether 1.2.15 | 下界地形放大与景观 |
-| Nullscape 26.2 v1.2.20 | 末地维度景观与结构 |
-| Structory 1.3.7 / Structory Towers 1.0.17 | ambient 结构与塔楼点缀 |
+| Terralith 26.3 v2.6.5 | 主世界生物群系与地貌大幅扩展 |
+| Terratonic 3.0.31 | 与 Terralith 配套的地形抬升与构造 |
+| Amplified Nether 1.3.0 | 下界地形放大与景观 |
+| Nullscape 26.3 v2.0.1 | 末地维度景观与结构 |
+| Structory 1.3.18 / Structory Towers 1.0.19 | ambient 结构与塔楼点缀 |
 
 主世界可放置方块的高度是 **Y=-64 到 Y=2031**，由数据包 **mcwws_overworld_height** 把维度高度设为 2096。地板仍是 Y=-64，Terralith / Terratonic 的噪声和生物群系没有改。下界、末地高度不变。
 
@@ -388,9 +388,9 @@ Skript `portable_crafter_place.sk` 在服务端强制拦截违规放置。
 | Skript `mcwws/` | 动态物价、传送计价、光源规则、账本队列等**服务器逻辑** |
 | Denizen + Citizens + Sentinel | NPC 对话、新手任务、守卫 AI |
 | ScriptBlockPlus / ScriptEntityPlus | 踩方块 / 点实体触发脚本（中文配置） |
-| BetonQuest | 新手包 `mcwws_newbie` 任务状态机 |
-| CommandTimer | 定时执行控制台指令 |
-| ServerVariables | 跨脚本的全局变量 |
+| BetonQuest | 3.3.0 |
+| CommandTimer | 8.20.0 |
+| ServerVariables | 3.9.1 |
 
 玩家日常只需与 NPC 和指南菜单交互；上表供想深入 Redstone 式自动化的玩家理解「谁在后台算账」。
 
@@ -504,7 +504,7 @@ Skript `portable_crafter_place.sk` 在服务端强制拦截违规放置。
 
 | 端 | 当前版本 |
 | -- | -------- |
-| 服务端 AxiomPaper | 6.0.1（MC 26.2） |
+| 服务端 AxiomPaper | 6.0.1（MC 26.3） |
 | 服务端生存扣费组件 | 1.1.13 |
 | 客户端 Axiom | **6.1.3（MC 26.3，当前最新）** |
 | 客户端生存配套模组 | **1.5.2+**（文件名 `MCWWS_AxiomSurvivalClient-1.5.2-needMCWWS_AxiomSurvival+1.1.12.jar`） |
@@ -574,11 +574,11 @@ Skript `portable_crafter_place.sk` 在服务端强制拦截违规放置。
 | ---- | ---- |
 | ColoredAnvils / AnvilPanel | 染色铁砧、自定义铁砧 GUI 面板 |
 | HeadDB | 自定义头颅库，建筑软装与招牌 |
-| DecentHolograms | 悬浮文字说明牌 |
+| DecentHolograms | 2.10.2 |
 | PlayerParticles | 个人粒子特效 |
 | ColorGradient | 渐变文字/物品名 |
-| GSit | 坐、躺、趴（`/gsit` 系列，潜行可起身） |
-| CreeperConfettiPro | 苦力怕死亡彩纸特效（纯视觉） |
+| GSit | 3.9.0 |
+| CreeperConfettiPro | 4.2.0-bukkit |
 
 **RandomBlockPlacement** 微调方块朝向随机性，偏景观自然感；**WorldEditSUI** 为选区可视化叠加层。
 
@@ -711,6 +711,10 @@ Skript `portable_crafter_place.sk` 在服务端强制拦截违规放置。
 
 **生存选块购买（建筑向）：** 对准世界里的方块按 **选块键**（默认鼠标中键）。若背包里**已有**该方块，行为与原版一致（切到快捷栏）；若**没有**且商店可买，第一次会提示「再中键一次购买一组（64 个）」并显示约价，**8 秒内**对同一方块再按选块键即走 `/shop quickbuy` 扣款发货，并将购得的一组**置于主手**（当次购买跳过仓库溢出入库）。若主手原有物品，会先挪到身上空位；身上满则进 **BetterBags 随身行囊**并提示；行囊也满则**取消购买**并提示。创造模式不受影响。
 
+**行星发动机显示（可选，重启客户端后生效）**：安装 MCWWS_EngineView 1.0.0（Fabric 26.3、Sodium 0.9.4、Fabric API）后，主世界默认完整显示。F8 切换隐藏 Y≥320 的地形，K 切换简化远景，再按相同按键恢复完整显示。可在控制设置中改键。远景按建造记录生成，省略后续改建及其他高空建筑。升到 Y=304 时恢复真实地形，降到 Y=288 以下恢复所选模式。每次进入世界重新选择。隐藏只影响画面，碰撞和天空光照仍然存在。
+
+**高空随机刻（服务端加载 MCWWS_EngineTicks 后生效）**：主世界所有玩家均低于 Y=288 时，随机刻只扫描 Y=-64～319。高空作物等依赖随机刻的方块会暂停生长，有人到达 Y=288 即恢复全高随机刻。
+
 **沉浸式创造（建筑向）：** 指南首页可开关，**重进服务器后仍会保持**上次选择。开启后按 **E** 打开与原版**相同的创造物品栏**（分类、搜索、底部仍是自己的生存背包），但游戏模式仍是生存：血条、饥饿、经验、受伤与挖掘进度不变，也不会因此获得创造飞行。关闭后 E 恢复生存背包。
 
 计费与操作：
@@ -719,7 +723,7 @@ Skript `portable_crafter_place.sk` 在服务端强制拦截违规放置。
 - 底部**生存背包与快捷栏之间**整理物品（含 Shift 快速移动）**不计费**，只挪自己已有的东西。
 - 把物品放回**分类页**按商店卖价回收入账（不能卖的会退回，不会凭空消失）。
 - **❌ 销毁格已禁用**：把物品放上去会退回它被拿出的那个背包槽；来自分类页、还没放进背包的则留在光标上。
-- 附魔装备、Slimefun 物品等带数据的特殊物品不能在创造栏买卖，操作会整次退回。
+- 附魔装备、Slimefun 物品等带数据的特殊物品不能在创造栏买卖，操作会整次退回。 仅带原版样式的画可以放回分类页，按画的商店卖价回收（待服务器重启后生效）。
 - 商店不出售或黑名单物品无法取出。
 - 客户端比本服新、创造栏出现本服没有的方块时，服务端会拒绝并强制同步背包，**不会白拿**（服务端 1.0.10+）。
 
@@ -730,6 +734,8 @@ Skript `portable_crafter_place.sk` 在服务端强制拦截违规放置。
 ```
 
 购买 `**ultradepository.*` 时效权限**后，符合条件的拾取/掉落进入**本地统一仓库**；聊天提示可点「返回至背包」，一次取回**最近 1 分钟内**入库的该种物品（不必逐条点），空间不足则整批留存；返回后 **1 分钟内**该物不再自动入库。商店内对该商品按 **Ctrl+丢弃键** 可持久关闭或重新开启自动吸取。入库提示音为轻声，连续入库时约每 0.8 秒最多响一次。
+
+酿造商店收录的原版药水按药效、时长、等级和瓶型分别入库。点击夜视药水的「返回至背包」只会取回同款夜视药水。带额外自定义效果的药水和无法原样还原的灾厄之瓶由玩家正常拾取。
 
 #### 网页贸易
 
@@ -919,7 +925,7 @@ Skript `portable_crafter_place.sk` 在服务端强制拦截违规放置。
 | ---- | ---- |
 | 白名单 | 须在名单内才能进服；新玩家请联系管理员添加；基岩账号用带 `.` 前缀的用户名 |
 | Geyser + floodgate | 基岩版玩家 UDP **25565** 进同一 Java 服；Bedrock 名前缀 `.`，支持账号链接 |
-| GSit | 坐在方块/玩家/楼梯上社交，见建筑学 · 装饰 |
+| GSit | 3.9.0 |
 | ChestSort | 中键或 `/sort`、`/isort` 整理箱子与背包 |
 | ZMusic | 点歌/背景音乐（配置于 `plugins/ZMusic/`） |
 | FakePlayerPlugin | 氛围假人，不影响经济排行 |
@@ -1153,6 +1159,7 @@ Halo 嵌入商店页：全宽、藏 TOC，只留商城本体。
 | 生存中键选块购买 | `tools/mcwws-pickblock-buy/` → `plugins/MCWWS_PickBlockBuy-1.0.1.jar` |
 | Cursor MCP 建造桥 | `tools/mcwws-build-bridge/` → `MCWWS_BuildBridge-1.1.0.jar`；MCP `tools/mcwws-build-bridge-mcp/` |
 | 两端世界互斥同步 | `tools/mcwws-world-sync/` → `MCWWS_WorldSync-1.2.10.jar`；数据 `plugins/MCWWS_WorldSync/` |
+| 行星发动机 | `tools/mcwws-engine-view/`（客户端显示及 server 目录下的随机刻补丁） |
 | 沉浸式创造 | `tools/mcwws-immersive-creative/` → `MCWWS_ImmersiveCreative-1.0.10-needMCWWS_ImmersiveCreativeClient+1.1.0.jar`；客户端 `tools/mcwws-immersive-creative-client/` |
 | 零钱明细 | `tools/mcwws-economy-ledger/` |
 | 网页服务 | `tools/mcwws-web-host/`、`plugins/Skript/scripts/web/` |
@@ -1222,8 +1229,8 @@ Halo 嵌入商店页：全宽、藏 TOC，只留商城本体。
 | Vault | — | 经济 API 桥 |
 | BankPlus | 6.4 | 银行账户、利息、转账日志 |
 | UltimateShop | 4.7.7 | 主商店；`/shop searchgui`；26.2 创造分类 |
-| ajLeaderboards | 2.11.0-b338 | 排行榜 |
-| LiteSignIn | 1.9.0.1 | 每日签到 `/signin gui` |
+| ajLeaderboards | 2.11.0 | 排行榜 |
+| LiteSignIn | 1.9.0.3 | 每日签到 `/signin gui` |
 | BossShopPro | — | 旧版 GUI 商店框架（配置保留，UltimateShop 为主） |
 | DynamicShop / Nascraft | — | 动态商店/股市插件（配置在，玩家面向以 UltimateShop 为准） |
 | UltraDepository | — | **已停用**（jar 在 `屏蔽/`；数据由 MCWWS_UltimateShopStash 迁移） |
@@ -1232,11 +1239,11 @@ Halo 嵌入商店页：全宽、藏 TOC，只留商城本体。
 
 | 插件 | 版本 | 本服作用 |
 | ---- | ---- | -------- |
-| FastAsyncWorldEdit | 2.15.3 | WorldEdit 高性能后端 |
+| FastAsyncWorldEdit | 2.16.3+44adc13 | WorldEdit 高性能后端 |
 | WorldEdit + WorldEditSUI | 1.8.0 | 选区指令与可视化选区 |
 | MCWWS_BuildBridge | 1.1.0 | 见 E.1 |
 | MCWWS_WorldEditSurvival | 1.0.6 | 见 E.1 |
-| AxiomPaper | 6.0.1 MC26.2 | 服务端 Axiom 支持（需与客户端 Axiom 6.x 配套） |
+| AxiomPaper | 6.0.1 MC26.3 | 服务端 Axiom 支持（需与客户端 Axiom 6.x 配套） |
 | MCWWS_AxiomSurvival | 1.1.13 | 见 E.1 |
 | CurveBuilding | 0.6.3 | 曲线/曲面建造辅助 |
 | ColoredAnvils | 2.0.0 | 染色铁砧 |
@@ -1252,10 +1259,10 @@ Halo 嵌入商店页：全宽、藏 TOC，只留商城本体。
 | ---- | ---- | -------- |
 | Residence | 6.0.2.4 | 主领地系统；中文 locale |
 | MCWWS_ResidenceQuiet | 1.5.3 | 见 E.1 |
-| GriefPrevention | — | 副圈地（world + dimensionalhome）；进服无登录冷却 |
-| WorldGuard | 7.0.17 | 区域 flag、spawn 保护 |
+| GriefPrevention | 16.18.8 | 副圈地（world + dimensionalhome）；进服无登录冷却 |
+| WorldGuard | 7.0.21+2424-da30a99 | 区域 flag、spawn 保护 |
 | CoreProtect | — | 方块日志与回档（管理） |
-| InventoryRollbackPlus | 1.8.4 | 死亡背包回档 |
+| InventoryRollbackPlus | 1.8.5 | 死亡背包回档 |
 | BanItem | 3.7 | 物品黑名单 |
 
 ### E.5 粘液科技核心与库
@@ -1288,11 +1295,11 @@ Halo 嵌入商店页：全宽、藏 TOC，只留商城本体。
 
 | 插件 | 版本 | 本服作用 |
 | ---- | ---- | -------- |
-| BetonQuest | 3.2.0 | 新手包 `mcwws_newbie` |
+| BetonQuest | 3.3.0 | 新手包 `mcwws_newbie` |
 | AdvancedAchievements | 7.4.2 | `/aach list` 成就 GUI |
 | MCWWS_IdeaAchievements | — | 本服特色成就 |
-| BattlePass-Fork | 8.2.4 | `/battlepass` 赛季通行证 |
-| UltimateAdvancementAPI | 2.8.1 | 进度 API |
+| BattlePass-Fork | v8.2.5 | `/battlepass` 赛季通行证 |
+| UltimateAdvancementAPI | 2.8.2 | 进度 API |
 | MCWWS_UltimateAdvancements | — | L 键「流浪世界」 |
 | CustomAdvancements | — | 额外进度定义 |
 
@@ -1300,27 +1307,27 @@ Halo 嵌入商店页：全宽、藏 TOC，只留商城本体。
 
 | 插件 | 版本 | 本服作用 |
 | ---- | ---- | -------- |
-| Citizens | 2.0.43-b4231 | NPC 基础 |
+| Citizens | 2.0.45-SNAPSHOT (build 4282) | NPC 基础 |
 | CitizensGui | — | NPC 相关 GUI |
-| Denizen | 1.3.3 DEV | NPC 脚本 |
+| Denizen | 1.3.4-SNAPSHOT (build 7315-DEV) | NPC 脚本 |
 | Sentinel | 2.9.4 | NPC 战斗 |
 | Depenizen | 2.1.1 | Denizen 桥接 |
-| Skript | 2.16.1 | 61+ 脚本配置 |
+| Skript | 2.17.2 | 61+ 脚本配置 |
 | skript-reflect / yaml / placeholders | 2.6.3 等 | Skript 扩展 |
 | ScriptBlockPlus | v2.3.3 | 方块脚本触发 |
 | ScriptEntityPlus | v1.2.3 | 实体脚本触发 |
-| CommandTimer | — | 定时命令 |
-| ServerVariables | 3.7.2 | 全局脚本变量 |
+| CommandTimer | 8.20.0 | 定时命令 |
+| ServerVariables | 3.9.1 | 全局脚本变量 |
 
 ### E.9 界面、地图与展示
 
 | 插件 | 版本 | 本服作用 |
 | ---- | ---- | -------- |
-| DeluxeMenus | 1.14.1 DEV | **指南针公共指南** |
+| DeluxeMenus | 1.14.1-Release | **指南针公共指南** |
 | BookNews | 6.26 | **服务器告示书本**；首页含发布时间；`/news`；书内打开指南为 `/dm open home`；进服弹书已交给留档插件 |
 | MCWWS_NewsArchive | 1.1.0 | **告示历史留档**与进服弹书；默认仅有更新才弹；`/newsarchive joinmode`；未读附魔书 / 已读普通书 |
-| BlueMap | 5.23 | 三维网页地图 + mcwws-gis.js |
-| DecentHolograms | 2.10.1 | 全息文字 |
+| BlueMap | 5.31 | 三维网页地图 + mcwws-gis.js |
+| DecentHolograms | 2.10.2 | 全息文字 |
 | TitleManager | — | 标题/Tab 动画 |
 | InfiniteScoreboard | 1.3.0 | 侧边栏记分板 |
 | AdvancedGUI | 2.2.10 | GUI 框架 |
@@ -1339,14 +1346,14 @@ Halo 嵌入商店页：全宽、藏 TOC，只留商城本体。
 | ChestSort | 14.2.0 | `/sort` `/isort` 整理 |
 | BetterBags | — | 扩展背包（本服禁用发放） |
 | BackpackPlus | 1.5.6 | 额外背包机制 |
-| GSit | 3.5.1 | 坐/躺/趴 |
+| GSit | 3.9.0 | 坐/躺/趴 |
 | FlyWithFood | 2.0.7 | 飞行耗能（账本挂钩） |
 | MultitoolPlus | 1.5.17 | 多功能工具（竹制品切斧见 MCWWS_MultitoolFix） |
-| CreeperConfettiPro | 2.2.0 | 苦力怕彩纸 |
+| CreeperConfettiPro | 4.2.0-bukkit | 苦力怕彩纸 |
 | One_day | 1.12-1.20 | 主世界天气同步 |
 | SaveItems | — | 指定物品死亡保留 |
 | ItemCommand / ItemCommands | 1.3.3 | 右键物品执行命令 |
-| ItemEdit | 3.7.10 | 物品编辑 GUI |
+| ItemEdit | 4.0.0 | 物品编辑 GUI |
 | ILoreEdit | 2.7.2 | Lore 模板编辑 |
 | ItemNBTEdit | 1.2.3 | NBT 编辑 |
 | HeadDB | 6.0.0-rc.2 | 头颅库 |
@@ -1369,9 +1376,9 @@ Halo 嵌入商店页：全宽、藏 TOC，只留商城本体。
 
 | 插件 | 版本 | 本服作用 |
 | ---- | ---- | -------- |
-| Geyser-Spigot | — | 基岩进 Java；UDP 25565 |
+| Geyser-Spigot | 2.12.2-SNAPSHOT | 基岩进 Java；UDP 25565 |
 | floodgate | — | 基岩认证；用户名前缀 `.` |
-| LuckPerms | 5.5.53 | 权限 |
+| LuckPerms | 5.5.95 | 权限 |
 | ClearLag / LagAssist / LagFixer | — | 清实体/性能调优 |
 | PluginUpdater | 1.0.11 | 更新检查 |
 | PluginPortal | 3.8.6 | 插件分发门户 |
@@ -1396,12 +1403,12 @@ BKCommonLib 2.0.2 · CommandAPI 12.0.0 · ProtocolLib 5.4.1 · NBTAPI 2.16.0 · 
 
 | 数据包 | 版本 | 作用 |
 | ------ | ---- | ---- |
-| Terralith | 26.2 v2.6.4 | 主世界生物群系与地形 |
-| Terratonic | 3.0.27 | 与 Terralith 配套构造 |
-| Amplified Nether | 1.2.15 | 下界放大地形 |
-| Nullscape | 26.2 v1.2.20 | 末地景观 |
-| Structory | 1.3.7 | 散布式结构 |
-| Structory Towers | 1.0.17 | 塔楼结构 |
+| Terralith | 26.3 v2.6.5 | 主世界生物群系与地形 |
+| Terratonic | 3.0.31 | 与 Terralith 配套构造 |
+| Amplified Nether | 1.3.0 | 下界放大地形 |
+| Nullscape | 26.3 v2.0.1 | 末地景观 |
+| Structory | 1.3.18 | 散布式结构 |
+| Structory Towers | 1.0.19 | 塔楼结构 |
 
 上述 zip 仅挂载在 `**world**`；下界/末地维度通过对应包覆盖 nether/end 生成。
 

@@ -18,7 +18,7 @@ function Find-NewestJar {
 $PaperApi = Find-NewestJar (Join-Path $Root "libraries/io/papermc/paper/paper-api") "paper-api-*.jar"
 if (-not $PaperApi) {
     # Fallback: 如果你机器上目录结构和脚本默认路径不一致，手动把 paper-api jar 放到 tools 的 libraries 里即可。
-    $PaperApi = Join-Path $Root "libraries/io/papermc/paper/paper-api/26.2.build.103-stable/paper-api-26.2.build.103-stable.jar"
+    $PaperApi = Join-Path $Root "libraries/io/papermc/paper/paper-api/26.3.build.273-stable/paper-api-26.3.build.273-stable.jar"
 }
 
 $UAAPI = Get-ChildItem (Join-Path $Root "plugins") -Filter "UltimateAdvancementAPI-*.jar" |

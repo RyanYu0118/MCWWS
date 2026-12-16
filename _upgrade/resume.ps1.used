@@ -1,0 +1,11 @@
+$ErrorActionPreference='Stop'
+Set-Location (Split-Path -Parent $PSScriptRoot)
+if ((Split-Path -Leaf (Get-Location).Path) -ne '26.3') {throw 'Wrong folder'}
+if (Get-CimInstance Win32_Process -Filter "Name='javaw.exe' OR Name='java.exe'" | Where-Object {$_.CommandLine -match 'paper-26\.'}) {throw 'Paper is still running'}
+if ((Get-FileHash _upgrade/zh_cn.json -Algorithm SHA1).Hash -ne 'de1ae476a280886cd270351333c1f05e4ee9c5a5') {throw 'Language file mismatch'}
+$lang='plugins/GuizhanLibPlugin/minecraft-lang/26.3.json'
+if(Test-Path $lang){ Copy-Item $lang "_upgrade/lang-before-$(Get-Date -Format yyyyMMddHHmmss).json" }
+Copy-Item _upgrade/zh_cn.json $lang -Force
+Copy-Item _upgrade/scafall-1.0-alpha.3.0-paper-26.3.jar plugins -Force
+Copy-Item logs/latest.log "_upgrade/boot-$(Get-Date -Format yyyyMMddHHmmss).log"
+& ./autostart-hidden.ps1

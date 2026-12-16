@@ -3,6 +3,7 @@ package work.mcwws.ultimateshopstash.gui;
 import cn.superiormc.ultimateshop.gui.inv.ShopGUI;
 import cn.superiormc.ultimateshop.objects.ObjectShop;
 import org.bukkit.Material;
+import work.mcwws.ultimateshopstash.util.PotionVariant;
 import org.bukkit.Sound;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
@@ -94,11 +95,12 @@ public final class WithdrawGuiListener implements Listener {
             return;
         }
         Material material = Material.matchMaterial(session.itemKey().toUpperCase(Locale.ROOT));
-        if (material == null) {
+        PotionVariant potion = PotionVariant.lookup(session.itemKey());
+        if (material == null && potion == null) {
             Chat.send(player, plugin.messages(), "not-shop-item", null);
             return;
         }
-        ItemStack prototype = ItemKeys.unitStack(session.objectItem(), player);
+        ItemStack prototype = potion != null ? potion.stack() : ItemKeys.unitStack(session.objectItem(), player);
         HashMap<Integer, ItemStack> leftover = new HashMap<>();
         long remain = totalItems;
         int maxStack = prototype.getMaxStackSize();

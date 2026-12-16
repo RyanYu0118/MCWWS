@@ -435,3 +435,6 @@ cartLimits:
   # and trains longer than this cannot be spawned
   # A value of -1 disables this limit, allowing any length (default)
   maxCartsPerTrain: -1
+
+# The delay (in ticks) between ejecting and automatic re-entering (e.g. collision enter)
+automatedEnterDelay: 100

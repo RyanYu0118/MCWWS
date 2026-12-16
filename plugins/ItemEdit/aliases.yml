@@ -142,6 +142,15 @@ potion_effect:
   raid_omen: raid_omen
   trial_omen: trial_omen
   breath_of_the_nautilus: breath_of_the_nautilus
+  jump_boost: jump_boost
+  mining_fatigue: mining_fatigue
+  strength: strength
+  slowness: slowness
+  haste: haste
+  instant_damage: instant_damage
+  nausea: nausea
+  instant_health: instant_health
+  resistance: resistance
 color:
   white: white
   orange: orange
@@ -231,6 +240,9 @@ flag_type:
   dye: dye
   armor_trim: armor_trim
   stored_enchants: stored_enchants
+  hide_additional_tooltip: hide_additional_tooltip
+  hide_armor_trim: hide_armor_trim
+  hide_stored_enchants: hide_stored_enchants
 boolean:
   'true': 'true'
   'false': 'false'
@@ -2374,6 +2386,29 @@ sound:
   block_potent_sulfur_noxious_gas: block_potent_sulfur_noxious_gas
   entity_baby_horse_angry: entity_baby_horse_angry
   entity_pig_mini_eat: entity_pig_mini_eat
+  entity_cushion_sit: entity_cushion_sit
+  entity_cushion_get_up: entity_cushion_get_up
+  block_poplar_leaves_step: block_poplar_leaves_step
+  block_straw_bed_hit: block_straw_bed_hit
+  block_poplar_leaves_fall: block_poplar_leaves_fall
+  block_shelf_mushroom_bounce: block_shelf_mushroom_bounce
+  block_red_shrub_break: block_red_shrub_break
+  block_shelf_mushroom_place: block_shelf_mushroom_place
+  block_shelf_mushroom_step: block_shelf_mushroom_step
+  block_straw_bed_break_leave: block_straw_bed_break_leave
+  block_poplar_leaves_ambient: block_poplar_leaves_ambient
+  block_straw_bed_place: block_straw_bed_place
+  block_straw_bed_break: block_straw_bed_break
+  block_shelf_mushroom_break: block_shelf_mushroom_break
+  block_shelf_mushroom_fall: block_shelf_mushroom_fall
+  block_red_shrub_place: block_red_shrub_place
+  block_poplar_leaves_place: block_poplar_leaves_place
+  block_poplar_leaves_hit: block_poplar_leaves_hit
+  entity_cushion_place: entity_cushion_place
+  block_poplar_leaves_break: block_poplar_leaves_break
+  block_straw_bed_step: block_straw_bed_step
+  block_straw_bed_fall: block_straw_bed_fall
+  entity_cushion_break: entity_cushion_break
 animations:
   drink: drink
   eat: eat
@@ -2545,6 +2580,9 @@ entitytype:
   zombified_piglin: zombified_piglin
   unknown: unknown
   sulfur_cube: sulfur_cube
+  cushion: cushion
+  poplar_boat: poplar_boat
+  poplar_chest_boat: poplar_chest_boat
 entitygroups:
   aquatic: aquatic
   nautilus_hostiles: nautilus_hostiles
@@ -2603,3 +2641,34 @@ entitygroups:
   candidate_for_iron_golem_gift: candidate_for_iron_golem_gift
   not_affected_by_geysers: not_affected_by_geysers
   cannot_be_age_locked: cannot_be_age_locked
+  cannot_be_dismounted_by_item_usage: cannot_be_dismounted_by_item_usage
+animation:
+  none: none
+  eat: eat
+  drink: drink
+  block: block
+  bow: bow
+  trident: trident
+  crossbow: crossbow
+  spyglass: spyglass
+  toot_horn: toot_horn
+  brush: brush
+  bundle: bundle
+  spear: spear
+dyecolor:
+  white: white
+  orange: orange
+  magenta: magenta
+  light_blue: light_blue
+  yellow: yellow
+  lime: lime
+  pink: pink
+  gray: gray
+  light_gray: light_gray
+  cyan: cyan
+  purple: purple
+  blue: blue
+  brown: brown
+  green: green
+  red: red
+  black: black

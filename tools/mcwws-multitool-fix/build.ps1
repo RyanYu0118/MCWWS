@@ -19,7 +19,7 @@ function Find-Newest {
 
 $PaperApi = Find-Newest "libraries/io/papermc/paper/paper-api" "paper-api-*.jar"
 if (-not $PaperApi) {
-    $PaperApi = Join-Path $Root "libraries/io/papermc/paper/paper-api/26.2.build.103-stable/paper-api-26.2.build.103-stable.jar"
+    $PaperApi = Join-Path $Root "libraries/io/papermc/paper/paper-api/26.3.build.273-stable/paper-api-26.3.build.273-stable.jar"
 }
 $MultitoolPlus = Get-ChildItem (Join-Path $Root "plugins") -Filter "MultitoolPlus*.jar" |
     Where-Object { $_.Name -notlike "*.new" } |

@@ -177,10 +177,16 @@ public final class ItemKeys {
         if (stack == null || stack.getType() == Material.AIR) {
             return null;
         }
-        if (!isVanillaPlain(stack)) {
-            return null;
+        Material material = stack.getType();
+        if (material == Material.POTION || material == Material.SPLASH_POTION || material == Material.LINGERING_POTION) {
+            var type = ((org.bukkit.inventory.meta.PotionMeta) stack.getItemMeta()).getBasePotionType();
+            if (type == null) return null;
+            PotionVariant variant = new PotionVariant(material, type);
+            String key = variant.key();
+            return catalog.contains(key) && stack.isSimilar(variant.stack()) ? key : null;
         }
-        String enumName = stack.getType().name();
+        if (!isVanillaPlain(stack)) return null;
+        String enumName = material.name();
         if (catalog.contains(enumName)) {
             return Messages.normalizeKey(enumName);
         }
@@ -193,7 +199,13 @@ public final class ItemKeys {
      * (which would indicate Slimefun or other plugin items).
      */
     public static boolean isVanillaPlain(ItemStack stack) {
-        if (stack == null || !stack.hasItemMeta()) {
+        if (stack == null) return true;
+        switch (stack.getType()) {
+            case POTION, SPLASH_POTION, LINGERING_POTION -> { return false; }
+            case OMINOUS_BOTTLE -> { return stack.isSimilar(new ItemStack(Material.OMINOUS_BOTTLE)); }
+            default -> { }
+        }
+        if (!stack.hasItemMeta()) {
             return true;
         }
         org.bukkit.inventory.meta.ItemMeta meta = stack.getItemMeta();

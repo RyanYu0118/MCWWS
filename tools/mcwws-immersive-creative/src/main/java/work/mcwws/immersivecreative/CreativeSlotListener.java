@@ -5,6 +5,7 @@ import com.comphenix.protocol.ProtocolLibrary;
 import com.comphenix.protocol.events.ListenerPriority;
 import com.comphenix.protocol.events.PacketAdapter;
 import com.comphenix.protocol.events.PacketEvent;
+import io.papermc.paper.datacomponent.DataComponentTypes;
 import org.bukkit.GameMode;
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
@@ -364,7 +365,7 @@ public final class CreativeSlotListener {
             return map;
         }
 
-        /** 带 ItemMeta 的特殊物品若在结算后少了，视为试图卖出/销毁，应整批回滚。 */
+        /** 受保护的特殊物品若在结算后少了，视为试图卖出/销毁，应整批回滚。 */
         boolean hasAnyCustomDataLost(Snapshot after) {
             Map<String, Integer> beforeCustom = customDataCounts();
             Map<String, Integer> afterCustom = after.customDataCounts();
@@ -390,13 +391,24 @@ public final class CreativeSlotListener {
                 return;
             }
             for (ItemStack stack : items) {
-                if (stack == null || stack.getType().isAir() || !stack.hasItemMeta()) {
+                if (stack == null || stack.getType().isAir() || !stack.hasItemMeta() || isPresetPainting(stack)) {
                     continue;
                 }
                 // isSimilar 无法做 map key；用类型 + meta 哈希区分附魔/Slimefun 等
                 String key = stack.getType().name() + "|" + stack.getItemMeta().hashCode();
                 map.merge(key, stack.getAmount(), Integer::sum);
             }
+        }
+
+        private static boolean isPresetPainting(ItemStack stack) {
+            if (stack.getType() != Material.PAINTING || !stack.hasData(DataComponentTypes.PAINTING_VARIANT)) {
+                return false;
+            }
+
+            // A preset painting differs from a random painting only by its vanilla variant.
+            ItemStack withoutVariant = stack.clone();
+            withoutVariant.resetData(DataComponentTypes.PAINTING_VARIANT);
+            return withoutVariant.isSimilar(new ItemStack(Material.PAINTING));
         }
 
         private static void add(Map<Material, Integer> map, ItemStack[] items) {
