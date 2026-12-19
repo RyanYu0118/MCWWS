@@ -1,5 +1,6 @@
-# UltimateShop 映射（由 server.js 根据 shops/*.yml 自动生成）
-# shop = 商店 ID（如 blocks、farming），item = 该商店 yml 中的槽位字母
+# UltimateShop 映射（由 sync-ultimateshop-from-items.js 根据 shops/*.yml 生成）
+# shop = 商店 ID，item = 该商店 yml 中的槽位字母
+# 沉浸式创造 / 选块购买 / 网页下单都读这份清单
 
 arrow_of_fire_resistance_1:
   shop: brewing
@@ -869,229 +870,281 @@ jungle_stairs:
   shop: building
   item: u
   amount: 1
-exposed_copper_trapdoor:
+cut_copper_slab:
   shop: building__p10
   item: A
   amount: 1
-weathered_copper_trapdoor:
+exposed_cut_copper_slab:
   shop: building__p10
   item: B
   amount: 1
-oxidized_copper_trapdoor:
+weathered_cut_copper_slab:
   shop: building__p10
   item: C
   amount: 1
-copper_bulb:
+oxidized_cut_copper_slab:
   shop: building__p10
   item: D
   amount: 1
-exposed_copper_bulb:
+copper_bars:
   shop: building__p10
   item: E
   amount: 1
-weathered_copper_bulb:
+exposed_copper_bars:
   shop: building__p10
   item: F
   amount: 1
-oxidized_copper_bulb:
+weathered_copper_bars:
   shop: building__p10
   item: G
   amount: 1
-copper_chain:
+oxidized_copper_bars:
   shop: building__p10
   item: H
   amount: 1
-exposed_copper_chain:
+copper_door:
   shop: building__p10
   item: I
   amount: 1
-weathered_copper_chain:
+exposed_copper_door:
   shop: building__p10
   item: J
   amount: 1
-oxidized_copper_chain:
+weathered_copper_door:
   shop: building__p10
   item: K
   amount: 1
-waxed_copper_block:
+oxidized_copper_door:
   shop: building__p10
   item: L
   amount: 1
-waxed_exposed_copper:
+copper_trapdoor:
   shop: building__p10
   item: M
   amount: 1
-waxed_weathered_copper:
+exposed_copper_trapdoor:
   shop: building__p10
   item: 'N'
   amount: 1
-waxed_oxidized_copper:
+weathered_copper_trapdoor:
   shop: building__p10
   item: O
   amount: 1
-waxed_chiseled_copper:
+oxidized_copper_trapdoor:
   shop: building__p10
   item: P
   amount: 1
-waxed_exposed_chiseled_copper:
+copper_bulb:
   shop: building__p10
   item: Q
   amount: 1
-waxed_weathered_chiseled_copper:
+exposed_copper_bulb:
   shop: building__p10
   item: R
   amount: 1
-waxed_oxidized_chiseled_copper:
+weathered_copper_bulb:
   shop: building__p10
   item: S
   amount: 1
-waxed_copper_grate:
+oxidized_copper_bulb:
   shop: building__p10
   item: T
   amount: 1
-waxed_exposed_copper_grate:
+copper_chain:
   shop: building__p10
   item: U
   amount: 1
-waxed_weathered_copper_grate:
+exposed_copper_chain:
   shop: building__p10
   item: V
   amount: 1
-waxed_oxidized_copper_grate:
+weathered_copper_chain:
   shop: building__p10
   item: W
   amount: 1
-waxed_cut_copper:
+oxidized_copper_chain:
   shop: building__p10
   item: X
   amount: 1
-waxed_exposed_cut_copper:
+waxed_copper_block:
   shop: building__p10
   item: 'Y'
   amount: 1
-waxed_weathered_cut_copper:
+waxed_exposed_copper:
   shop: building__p10
   item: Z
   amount: 1
-waxed_oxidized_cut_copper:
+waxed_weathered_copper:
   shop: building__p10
   item: a
   amount: 1
-waxed_cut_copper_stairs:
+waxed_oxidized_copper:
   shop: building__p10
   item: b
   amount: 1
-waxed_exposed_cut_copper_stairs:
+waxed_chiseled_copper:
   shop: building__p10
   item: c
   amount: 1
-waxed_weathered_cut_copper_stairs:
+waxed_exposed_chiseled_copper:
   shop: building__p10
   item: d
   amount: 1
-waxed_oxidized_cut_copper_stairs:
+waxed_weathered_chiseled_copper:
   shop: building__p10
   item: e
   amount: 1
-waxed_cut_copper_slab:
+waxed_oxidized_chiseled_copper:
   shop: building__p10
   item: g
   amount: 1
-waxed_exposed_cut_copper_slab:
+waxed_copper_grate:
   shop: building__p10
   item: h
   amount: 1
-waxed_weathered_cut_copper_slab:
+waxed_exposed_copper_grate:
   shop: building__p10
   item: i
   amount: 1
-waxed_oxidized_cut_copper_slab:
+waxed_weathered_copper_grate:
   shop: building__p10
   item: j
   amount: 1
-waxed_copper_bars:
+waxed_oxidized_copper_grate:
   shop: building__p10
   item: k
   amount: 1
-waxed_exposed_copper_bars:
+waxed_cut_copper:
   shop: building__p10
   item: l
   amount: 1
-waxed_weathered_copper_bars:
+waxed_exposed_cut_copper:
   shop: building__p10
   item: m
   amount: 1
-waxed_oxidized_copper_bars:
+waxed_weathered_cut_copper:
   shop: building__p10
   item: 'n'
   amount: 1
-waxed_copper_door:
+waxed_oxidized_cut_copper:
   shop: building__p10
   item: o
   amount: 1
-waxed_exposed_copper_door:
+waxed_cut_copper_stairs:
   shop: building__p10
   item: p
   amount: 1
-waxed_weathered_copper_door:
+waxed_exposed_cut_copper_stairs:
   shop: building__p10
   item: q
   amount: 1
-waxed_oxidized_copper_door:
+waxed_weathered_cut_copper_stairs:
   shop: building__p10
   item: r
   amount: 1
-waxed_copper_trapdoor:
+waxed_oxidized_cut_copper_stairs:
   shop: building__p10
   item: t
   amount: 1
-waxed_exposed_copper_trapdoor:
+waxed_cut_copper_slab:
   shop: building__p10
   item: u
   amount: 1
-waxed_weathered_copper_trapdoor:
+waxed_exposed_cut_copper_slab:
   shop: building__p11
   item: A
   amount: 1
-waxed_oxidized_copper_trapdoor:
+waxed_weathered_cut_copper_slab:
   shop: building__p11
   item: B
   amount: 1
-waxed_copper_bulb:
+waxed_oxidized_cut_copper_slab:
   shop: building__p11
   item: C
   amount: 1
-waxed_exposed_copper_bulb:
+waxed_copper_bars:
   shop: building__p11
   item: D
   amount: 1
-waxed_weathered_copper_bulb:
+waxed_exposed_copper_bars:
   shop: building__p11
   item: E
   amount: 1
-waxed_oxidized_copper_bulb:
+waxed_weathered_copper_bars:
   shop: building__p11
   item: F
   amount: 1
-waxed_copper_chain:
+waxed_oxidized_copper_bars:
   shop: building__p11
   item: G
   amount: 1
-waxed_exposed_copper_chain:
+waxed_copper_door:
   shop: building__p11
   item: H
   amount: 1
-waxed_weathered_copper_chain:
+waxed_exposed_copper_door:
   shop: building__p11
   item: I
   amount: 1
-waxed_oxidized_copper_chain:
+waxed_weathered_copper_door:
   shop: building__p11
   item: J
   amount: 1
-cut_sandstone_slab:
+waxed_oxidized_copper_door:
   shop: building__p11
   item: K
+  amount: 1
+waxed_copper_trapdoor:
+  shop: building__p11
+  item: L
+  amount: 1
+waxed_exposed_copper_trapdoor:
+  shop: building__p11
+  item: M
+  amount: 1
+waxed_weathered_copper_trapdoor:
+  shop: building__p11
+  item: 'N'
+  amount: 1
+waxed_oxidized_copper_trapdoor:
+  shop: building__p11
+  item: O
+  amount: 1
+waxed_copper_bulb:
+  shop: building__p11
+  item: P
+  amount: 1
+waxed_exposed_copper_bulb:
+  shop: building__p11
+  item: Q
+  amount: 1
+waxed_weathered_copper_bulb:
+  shop: building__p11
+  item: R
+  amount: 1
+waxed_oxidized_copper_bulb:
+  shop: building__p11
+  item: S
+  amount: 1
+waxed_copper_chain:
+  shop: building__p11
+  item: T
+  amount: 1
+waxed_exposed_copper_chain:
+  shop: building__p11
+  item: U
+  amount: 1
+waxed_weathered_copper_chain:
+  shop: building__p11
+  item: V
+  amount: 1
+waxed_oxidized_copper_chain:
+  shop: building__p11
+  item: W
+  amount: 1
+cut_sandstone_slab:
+  shop: building__p11
+  item: X
   amount: 1
 jungle_slab:
   shop: building__p2
@@ -1381,1155 +1434,1155 @@ pale_oak_button:
   shop: building__p3
   item: a
   amount: 1
-bamboo_block:
+poplar_log:
   shop: building__p3
   item: b
+  amount: 1
+poplar_wood:
+  shop: building__p3
+  item: c
+  amount: 1
+stripped_poplar_log:
+  shop: building__p3
+  item: d
+  amount: 1
+stripped_poplar_wood:
+  shop: building__p3
+  item: e
+  amount: 1
+poplar_planks:
+  shop: building__p3
+  item: g
+  amount: 1
+poplar_stairs:
+  shop: building__p3
+  item: h
+  amount: 1
+poplar_slab:
+  shop: building__p3
+  item: i
+  amount: 1
+poplar_fence:
+  shop: building__p3
+  item: j
+  amount: 1
+poplar_fence_gate:
+  shop: building__p3
+  item: k
+  amount: 1
+poplar_door:
+  shop: building__p3
+  item: l
+  amount: 1
+poplar_trapdoor:
+  shop: building__p3
+  item: m
+  amount: 1
+poplar_pressure_plate:
+  shop: building__p3
+  item: 'n'
+  amount: 1
+poplar_button:
+  shop: building__p3
+  item: o
+  amount: 1
+bamboo_block:
+  shop: building__p3
+  item: p
   amount: 1
 stripped_bamboo_block:
   shop: building__p3
-  item: c
+  item: q
   amount: 1
 bamboo_planks:
   shop: building__p3
-  item: d
+  item: r
   amount: 1
 bamboo_mosaic:
   shop: building__p3
-  item: e
+  item: t
   amount: 1
 bamboo_stairs:
   shop: building__p3
-  item: g
+  item: u
   amount: 1
 bamboo_mosaic_stairs:
-  shop: building__p3
-  item: h
+  shop: building__p4
+  item: A
   amount: 1
 bamboo_slab:
-  shop: building__p3
-  item: i
+  shop: building__p4
+  item: B
   amount: 1
 bamboo_mosaic_slab:
-  shop: building__p3
-  item: j
+  shop: building__p4
+  item: C
   amount: 1
 bamboo_fence:
-  shop: building__p3
-  item: k
+  shop: building__p4
+  item: D
   amount: 1
 bamboo_fence_gate:
-  shop: building__p3
-  item: l
+  shop: building__p4
+  item: E
   amount: 1
 bamboo_door:
-  shop: building__p3
-  item: m
+  shop: building__p4
+  item: F
   amount: 1
 bamboo_trapdoor:
-  shop: building__p3
-  item: 'n'
+  shop: building__p4
+  item: G
   amount: 1
 bamboo_pressure_plate:
-  shop: building__p3
-  item: o
+  shop: building__p4
+  item: H
   amount: 1
 bamboo_button:
-  shop: building__p3
-  item: p
+  shop: building__p4
+  item: I
   amount: 1
 crimson_stem:
-  shop: building__p3
-  item: q
+  shop: building__p4
+  item: J
   amount: 1
 crimson_hyphae:
-  shop: building__p3
-  item: r
+  shop: building__p4
+  item: K
   amount: 1
 stripped_crimson_stem:
-  shop: building__p3
-  item: t
+  shop: building__p4
+  item: L
   amount: 1
 stripped_crimson_hyphae:
-  shop: building__p3
-  item: u
+  shop: building__p4
+  item: M
   amount: 1
 crimson_planks:
   shop: building__p4
-  item: A
+  item: 'N'
   amount: 1
 crimson_stairs:
   shop: building__p4
-  item: B
+  item: O
   amount: 1
 crimson_slab:
   shop: building__p4
-  item: C
+  item: P
   amount: 1
 crimson_fence:
   shop: building__p4
-  item: D
+  item: Q
   amount: 1
 crimson_fence_gate:
   shop: building__p4
-  item: E
+  item: R
   amount: 1
 crimson_door:
   shop: building__p4
-  item: F
+  item: S
   amount: 1
 crimson_trapdoor:
   shop: building__p4
-  item: G
+  item: T
   amount: 1
 crimson_pressure_plate:
   shop: building__p4
-  item: H
+  item: U
   amount: 1
 crimson_button:
   shop: building__p4
-  item: I
+  item: V
   amount: 1
 warped_stem:
   shop: building__p4
-  item: J
+  item: W
   amount: 1
 warped_hyphae:
   shop: building__p4
-  item: K
+  item: X
   amount: 1
 stripped_warped_stem:
   shop: building__p4
-  item: L
+  item: 'Y'
   amount: 1
 stripped_warped_hyphae:
   shop: building__p4
-  item: M
+  item: Z
   amount: 1
 warped_planks:
   shop: building__p4
-  item: 'N'
+  item: a
   amount: 1
 warped_stairs:
   shop: building__p4
-  item: O
+  item: b
   amount: 1
 warped_slab:
   shop: building__p4
-  item: P
+  item: c
   amount: 1
 warped_fence:
   shop: building__p4
-  item: Q
+  item: d
   amount: 1
 warped_fence_gate:
   shop: building__p4
-  item: R
+  item: e
   amount: 1
 warped_door:
   shop: building__p4
-  item: S
+  item: g
   amount: 1
 warped_trapdoor:
   shop: building__p4
-  item: T
+  item: h
   amount: 1
 warped_pressure_plate:
   shop: building__p4
-  item: U
+  item: i
   amount: 1
 warped_button:
   shop: building__p4
-  item: V
+  item: j
   amount: 1
 stone:
   shop: building__p4
-  item: W
+  item: k
   amount: 1
 stone_stairs:
   shop: building__p4
-  item: X
+  item: l
   amount: 1
 stone_slab:
   shop: building__p4
-  item: 'Y'
+  item: m
   amount: 1
 stone_pressure_plate:
   shop: building__p4
-  item: Z
+  item: 'n'
   amount: 1
 stone_button:
   shop: building__p4
-  item: a
+  item: o
   amount: 1
 cobblestone:
   shop: building__p4
-  item: b
+  item: p
   amount: 1
 cobblestone_stairs:
   shop: building__p4
-  item: c
+  item: q
   amount: 1
 cobblestone_slab:
   shop: building__p4
-  item: d
+  item: r
   amount: 1
 cobblestone_wall:
   shop: building__p4
-  item: e
+  item: t
   amount: 1
 mossy_cobblestone:
   shop: building__p4
-  item: g
+  item: u
   amount: 1
 mossy_cobblestone_stairs:
-  shop: building__p4
-  item: h
+  shop: building__p5
+  item: A
   amount: 1
 mossy_cobblestone_slab:
-  shop: building__p4
-  item: i
+  shop: building__p5
+  item: B
   amount: 1
 mossy_cobblestone_wall:
-  shop: building__p4
-  item: j
+  shop: building__p5
+  item: C
   amount: 1
 smooth_stone:
-  shop: building__p4
-  item: k
+  shop: building__p5
+  item: D
   amount: 1
 smooth_stone_slab:
-  shop: building__p4
-  item: l
+  shop: building__p5
+  item: E
   amount: 1
 stone_bricks:
-  shop: building__p4
-  item: m
+  shop: building__p5
+  item: F
   amount: 1
 cracked_stone_bricks:
-  shop: building__p4
-  item: 'n'
+  shop: building__p5
+  item: G
   amount: 1
 stone_brick_stairs:
-  shop: building__p4
-  item: o
+  shop: building__p5
+  item: H
   amount: 1
 stone_brick_slab:
-  shop: building__p4
-  item: p
+  shop: building__p5
+  item: I
   amount: 1
 stone_brick_wall:
-  shop: building__p4
-  item: q
+  shop: building__p5
+  item: J
   amount: 1
 chiseled_stone_bricks:
-  shop: building__p4
-  item: r
+  shop: building__p5
+  item: K
   amount: 1
 mossy_stone_bricks:
-  shop: building__p4
-  item: t
+  shop: building__p5
+  item: L
   amount: 1
 mossy_stone_brick_stairs:
-  shop: building__p4
-  item: u
+  shop: building__p5
+  item: M
   amount: 1
 mossy_stone_brick_slab:
   shop: building__p5
-  item: A
+  item: 'N'
   amount: 1
 mossy_stone_brick_wall:
   shop: building__p5
-  item: B
+  item: O
   amount: 1
 granite:
   shop: building__p5
-  item: C
+  item: P
   amount: 1
 granite_stairs:
   shop: building__p5
-  item: D
+  item: Q
   amount: 1
 granite_slab:
   shop: building__p5
-  item: E
+  item: R
   amount: 1
 granite_wall:
   shop: building__p5
-  item: F
+  item: S
   amount: 1
 polished_granite:
   shop: building__p5
-  item: G
+  item: T
   amount: 1
 polished_granite_stairs:
   shop: building__p5
-  item: H
+  item: U
   amount: 1
 polished_granite_slab:
   shop: building__p5
-  item: I
+  item: V
   amount: 1
 diorite:
   shop: building__p5
-  item: J
+  item: W
   amount: 1
 diorite_stairs:
   shop: building__p5
-  item: K
+  item: X
   amount: 1
 diorite_slab:
   shop: building__p5
-  item: L
+  item: 'Y'
   amount: 1
 diorite_wall:
   shop: building__p5
-  item: M
+  item: Z
   amount: 1
 polished_diorite:
   shop: building__p5
-  item: 'N'
+  item: a
   amount: 1
 polished_diorite_stairs:
   shop: building__p5
-  item: O
+  item: b
   amount: 1
 polished_diorite_slab:
   shop: building__p5
-  item: P
+  item: c
   amount: 1
 andesite:
   shop: building__p5
-  item: Q
+  item: d
   amount: 1
 andesite_stairs:
   shop: building__p5
-  item: R
+  item: e
   amount: 1
 andesite_slab:
   shop: building__p5
-  item: S
+  item: g
   amount: 1
 andesite_wall:
   shop: building__p5
-  item: T
+  item: h
   amount: 1
 polished_andesite:
   shop: building__p5
-  item: U
+  item: i
   amount: 1
 polished_andesite_stairs:
   shop: building__p5
-  item: V
+  item: j
   amount: 1
 polished_andesite_slab:
   shop: building__p5
-  item: W
+  item: k
   amount: 1
 deepslate:
   shop: building__p5
-  item: X
+  item: l
   amount: 1
 cobbled_deepslate:
   shop: building__p5
-  item: 'Y'
+  item: m
   amount: 1
 cobbled_deepslate_stairs:
   shop: building__p5
-  item: Z
+  item: 'n'
   amount: 1
 cobbled_deepslate_slab:
   shop: building__p5
-  item: a
+  item: o
   amount: 1
 cobbled_deepslate_wall:
   shop: building__p5
-  item: b
+  item: p
   amount: 1
 chiseled_deepslate:
   shop: building__p5
-  item: c
+  item: q
   amount: 1
 polished_deepslate:
   shop: building__p5
-  item: d
+  item: r
   amount: 1
 polished_deepslate_stairs:
   shop: building__p5
-  item: e
+  item: t
   amount: 1
 polished_deepslate_slab:
   shop: building__p5
-  item: g
+  item: u
   amount: 1
 polished_deepslate_wall:
-  shop: building__p5
-  item: h
+  shop: building__p6
+  item: A
   amount: 1
 deepslate_bricks:
-  shop: building__p5
-  item: i
+  shop: building__p6
+  item: B
   amount: 1
 cracked_deepslate_bricks:
-  shop: building__p5
-  item: j
+  shop: building__p6
+  item: C
   amount: 1
 deepslate_brick_stairs:
-  shop: building__p5
-  item: k
+  shop: building__p6
+  item: D
   amount: 1
 deepslate_brick_slab:
-  shop: building__p5
-  item: l
+  shop: building__p6
+  item: E
   amount: 1
 deepslate_brick_wall:
-  shop: building__p5
-  item: m
+  shop: building__p6
+  item: F
   amount: 1
 deepslate_tiles:
-  shop: building__p5
-  item: 'n'
+  shop: building__p6
+  item: G
   amount: 1
 cracked_deepslate_tiles:
-  shop: building__p5
-  item: o
+  shop: building__p6
+  item: H
   amount: 1
 deepslate_tile_stairs:
-  shop: building__p5
-  item: p
+  shop: building__p6
+  item: I
   amount: 1
 deepslate_tile_slab:
-  shop: building__p5
-  item: q
+  shop: building__p6
+  item: J
   amount: 1
 deepslate_tile_wall:
-  shop: building__p5
-  item: r
+  shop: building__p6
+  item: K
   amount: 1
 tuff:
-  shop: building__p5
-  item: t
+  shop: building__p6
+  item: L
   amount: 1
 tuff_stairs:
-  shop: building__p5
-  item: u
+  shop: building__p6
+  item: M
   amount: 1
 tuff_slab:
   shop: building__p6
-  item: A
+  item: 'N'
   amount: 1
 tuff_wall:
   shop: building__p6
-  item: B
+  item: O
   amount: 1
 chiseled_tuff:
   shop: building__p6
-  item: C
+  item: P
   amount: 1
 polished_tuff:
   shop: building__p6
-  item: D
+  item: Q
   amount: 1
 polished_tuff_stairs:
   shop: building__p6
-  item: E
+  item: R
   amount: 1
 polished_tuff_slab:
   shop: building__p6
-  item: F
+  item: S
   amount: 1
 polished_tuff_wall:
   shop: building__p6
-  item: G
+  item: T
   amount: 1
 tuff_bricks:
   shop: building__p6
-  item: H
+  item: U
   amount: 1
 tuff_brick_stairs:
   shop: building__p6
-  item: I
+  item: V
   amount: 1
 tuff_brick_slab:
   shop: building__p6
-  item: J
+  item: W
   amount: 1
 tuff_brick_wall:
   shop: building__p6
-  item: K
+  item: X
   amount: 1
 chiseled_tuff_bricks:
   shop: building__p6
-  item: L
+  item: 'Y'
   amount: 1
 bricks:
   shop: building__p6
-  item: M
+  item: Z
   amount: 1
 brick_stairs:
   shop: building__p6
-  item: 'N'
+  item: a
   amount: 1
 brick_slab:
   shop: building__p6
-  item: O
+  item: b
   amount: 1
 brick_wall:
   shop: building__p6
-  item: P
+  item: c
   amount: 1
 packed_mud:
   shop: building__p6
-  item: Q
+  item: d
   amount: 1
 mud_bricks:
   shop: building__p6
-  item: R
+  item: e
   amount: 1
 mud_brick_stairs:
   shop: building__p6
-  item: S
+  item: g
   amount: 1
 mud_brick_slab:
   shop: building__p6
-  item: T
+  item: h
   amount: 1
 mud_brick_wall:
   shop: building__p6
-  item: U
+  item: i
   amount: 1
 resin_bricks:
   shop: building__p6
-  item: V
+  item: j
   amount: 1
 resin_brick_stairs:
   shop: building__p6
-  item: W
+  item: k
   amount: 1
 resin_brick_slab:
   shop: building__p6
-  item: X
+  item: l
   amount: 1
 resin_brick_wall:
   shop: building__p6
-  item: 'Y'
+  item: m
   amount: 1
 chiseled_resin_bricks:
   shop: building__p6
-  item: Z
+  item: 'n'
   amount: 1
 sandstone:
   shop: building__p6
-  item: a
+  item: o
   amount: 1
 sandstone_stairs:
   shop: building__p6
-  item: b
+  item: p
   amount: 1
 sandstone_slab:
   shop: building__p6
-  item: c
+  item: q
   amount: 1
 sandstone_wall:
   shop: building__p6
-  item: d
+  item: r
   amount: 1
 chiseled_sandstone:
   shop: building__p6
-  item: e
+  item: t
   amount: 1
 smooth_sandstone:
   shop: building__p6
-  item: g
+  item: u
   amount: 1
 smooth_sandstone_stairs:
-  shop: building__p6
-  item: h
+  shop: building__p7
+  item: A
   amount: 1
 smooth_sandstone_slab:
-  shop: building__p6
-  item: i
+  shop: building__p7
+  item: B
   amount: 1
 cut_sandstone:
-  shop: building__p6
-  item: j
+  shop: building__p7
+  item: C
   amount: 1
 red_sandstone:
-  shop: building__p6
-  item: k
+  shop: building__p7
+  item: D
   amount: 1
 red_sandstone_stairs:
-  shop: building__p6
-  item: l
+  shop: building__p7
+  item: E
   amount: 1
 red_sandstone_slab:
-  shop: building__p6
-  item: m
+  shop: building__p7
+  item: F
   amount: 1
 red_sandstone_wall:
-  shop: building__p6
-  item: 'n'
+  shop: building__p7
+  item: G
   amount: 1
 chiseled_red_sandstone:
-  shop: building__p6
-  item: o
+  shop: building__p7
+  item: H
   amount: 1
 smooth_red_sandstone:
-  shop: building__p6
-  item: p
+  shop: building__p7
+  item: I
   amount: 1
 smooth_red_sandstone_stairs:
-  shop: building__p6
-  item: q
+  shop: building__p7
+  item: J
   amount: 1
 smooth_red_sandstone_slab:
-  shop: building__p6
-  item: r
+  shop: building__p7
+  item: K
   amount: 1
 cut_red_sandstone:
-  shop: building__p6
-  item: t
+  shop: building__p7
+  item: L
   amount: 1
 cut_red_sandstone_slab:
-  shop: building__p6
-  item: u
+  shop: building__p7
+  item: M
   amount: 1
 cinnabar:
   shop: building__p7
-  item: A
+  item: 'N'
   amount: 1
 cinnabar_stairs:
   shop: building__p7
-  item: B
+  item: O
   amount: 1
 cinnabar_slab:
   shop: building__p7
-  item: C
+  item: P
   amount: 1
 cinnabar_wall:
   shop: building__p7
-  item: D
+  item: Q
   amount: 1
 chiseled_cinnabar:
   shop: building__p7
-  item: E
+  item: R
   amount: 1
 polished_cinnabar:
   shop: building__p7
-  item: F
+  item: S
   amount: 1
 polished_cinnabar_stairs:
   shop: building__p7
-  item: G
+  item: T
   amount: 1
 polished_cinnabar_slab:
   shop: building__p7
-  item: H
+  item: U
   amount: 1
 polished_cinnabar_wall:
   shop: building__p7
-  item: I
+  item: V
   amount: 1
 cinnabar_bricks:
   shop: building__p7
-  item: J
+  item: W
   amount: 1
 cinnabar_brick_stairs:
   shop: building__p7
-  item: K
+  item: X
   amount: 1
 cinnabar_brick_slab:
   shop: building__p7
-  item: L
+  item: 'Y'
   amount: 1
 cinnabar_brick_wall:
   shop: building__p7
-  item: M
+  item: Z
   amount: 1
 sulfur:
   shop: building__p7
-  item: 'N'
+  item: a
   amount: 1
 sulfur_stairs:
   shop: building__p7
-  item: O
+  item: b
   amount: 1
 sulfur_slab:
   shop: building__p7
-  item: P
+  item: c
   amount: 1
 sulfur_wall:
   shop: building__p7
-  item: Q
+  item: d
   amount: 1
 chiseled_sulfur:
   shop: building__p7
-  item: R
+  item: e
   amount: 1
 polished_sulfur:
   shop: building__p7
-  item: S
+  item: g
   amount: 1
 polished_sulfur_stairs:
   shop: building__p7
-  item: T
+  item: h
   amount: 1
 polished_sulfur_slab:
   shop: building__p7
-  item: U
+  item: i
   amount: 1
 polished_sulfur_wall:
   shop: building__p7
-  item: V
+  item: j
   amount: 1
 sulfur_bricks:
   shop: building__p7
-  item: W
+  item: k
   amount: 1
 sulfur_brick_stairs:
   shop: building__p7
-  item: X
+  item: l
   amount: 1
 sulfur_brick_slab:
   shop: building__p7
-  item: 'Y'
+  item: m
   amount: 1
 sulfur_brick_wall:
   shop: building__p7
-  item: Z
+  item: 'n'
   amount: 1
 sea_lantern:
   shop: building__p7
-  item: a
+  item: o
   amount: 1
 prismarine:
   shop: building__p7
-  item: b
+  item: p
   amount: 1
 prismarine_stairs:
   shop: building__p7
-  item: c
+  item: q
   amount: 1
 prismarine_slab:
   shop: building__p7
-  item: d
+  item: r
   amount: 1
 prismarine_wall:
   shop: building__p7
-  item: e
+  item: t
   amount: 1
 prismarine_bricks:
   shop: building__p7
-  item: g
+  item: u
   amount: 1
 prismarine_brick_stairs:
-  shop: building__p7
-  item: h
+  shop: building__p8
+  item: A
   amount: 1
 prismarine_brick_slab:
-  shop: building__p7
-  item: i
+  shop: building__p8
+  item: B
   amount: 1
 dark_prismarine:
-  shop: building__p7
-  item: j
+  shop: building__p8
+  item: C
   amount: 1
 dark_prismarine_stairs:
-  shop: building__p7
-  item: k
+  shop: building__p8
+  item: D
   amount: 1
 dark_prismarine_slab:
-  shop: building__p7
-  item: l
+  shop: building__p8
+  item: E
   amount: 1
 netherrack:
-  shop: building__p7
-  item: m
+  shop: building__p8
+  item: F
   amount: 1
 nether_bricks:
-  shop: building__p7
-  item: 'n'
+  shop: building__p8
+  item: G
   amount: 1
 cracked_nether_bricks:
-  shop: building__p7
-  item: o
+  shop: building__p8
+  item: H
   amount: 1
 nether_brick_stairs:
-  shop: building__p7
-  item: p
+  shop: building__p8
+  item: I
   amount: 1
 nether_brick_slab:
-  shop: building__p7
-  item: q
+  shop: building__p8
+  item: J
   amount: 1
 nether_brick_wall:
-  shop: building__p7
-  item: r
+  shop: building__p8
+  item: K
   amount: 1
 nether_brick_fence:
-  shop: building__p7
-  item: t
+  shop: building__p8
+  item: L
   amount: 1
 chiseled_nether_bricks:
-  shop: building__p7
-  item: u
+  shop: building__p8
+  item: M
   amount: 1
 red_nether_bricks:
   shop: building__p8
-  item: A
+  item: 'N'
   amount: 1
 red_nether_brick_stairs:
   shop: building__p8
-  item: B
+  item: O
   amount: 1
 red_nether_brick_slab:
   shop: building__p8
-  item: C
+  item: P
   amount: 1
 red_nether_brick_wall:
   shop: building__p8
-  item: D
+  item: Q
   amount: 1
 basalt:
   shop: building__p8
-  item: E
+  item: R
   amount: 1
 smooth_basalt:
   shop: building__p8
-  item: F
+  item: S
   amount: 1
 polished_basalt:
   shop: building__p8
-  item: G
+  item: T
   amount: 1
 blackstone:
   shop: building__p8
-  item: H
+  item: U
   amount: 1
 gilded_blackstone:
   shop: building__p8
-  item: I
+  item: V
   amount: 1
 blackstone_stairs:
   shop: building__p8
-  item: J
+  item: W
   amount: 1
 blackstone_slab:
   shop: building__p8
-  item: K
+  item: X
   amount: 1
 blackstone_wall:
   shop: building__p8
-  item: L
+  item: 'Y'
   amount: 1
 chiseled_polished_blackstone:
   shop: building__p8
-  item: M
+  item: Z
   amount: 1
 polished_blackstone:
   shop: building__p8
-  item: 'N'
+  item: a
   amount: 1
 polished_blackstone_stairs:
   shop: building__p8
-  item: O
+  item: b
   amount: 1
 polished_blackstone_slab:
   shop: building__p8
-  item: P
+  item: c
   amount: 1
 polished_blackstone_wall:
   shop: building__p8
-  item: Q
+  item: d
   amount: 1
 polished_blackstone_pressure_plate:
   shop: building__p8
-  item: R
+  item: e
   amount: 1
 polished_blackstone_button:
   shop: building__p8
-  item: S
+  item: g
   amount: 1
 polished_blackstone_bricks:
   shop: building__p8
-  item: T
+  item: h
   amount: 1
 cracked_polished_blackstone_bricks:
   shop: building__p8
-  item: U
+  item: i
   amount: 1
 polished_blackstone_brick_stairs:
   shop: building__p8
-  item: V
+  item: j
   amount: 1
 polished_blackstone_brick_slab:
   shop: building__p8
-  item: W
+  item: k
   amount: 1
 polished_blackstone_brick_wall:
   shop: building__p8
-  item: X
+  item: l
   amount: 1
 end_stone:
   shop: building__p8
-  item: 'Y'
+  item: m
   amount: 1
 end_stone_bricks:
   shop: building__p8
-  item: Z
+  item: 'n'
   amount: 1
 end_stone_brick_stairs:
   shop: building__p8
-  item: a
+  item: o
   amount: 1
 end_stone_brick_slab:
   shop: building__p8
-  item: b
+  item: p
   amount: 1
 end_stone_brick_wall:
   shop: building__p8
-  item: c
+  item: q
   amount: 1
 purpur_block:
   shop: building__p8
-  item: d
+  item: r
   amount: 1
 purpur_pillar:
   shop: building__p8
-  item: e
+  item: t
   amount: 1
 purpur_stairs:
   shop: building__p8
-  item: g
-  amount: 1
-purpur_slab:
-  shop: building__p8
-  item: h
-  amount: 1
-coal_block:
-  shop: building__p8
-  item: i
-  amount: 1
-iron_block:
-  shop: building__p8
-  item: j
-  amount: 1
-iron_bars:
-  shop: building__p8
-  item: k
-  amount: 1
-iron_door:
-  shop: building__p8
-  item: l
-  amount: 1
-iron_trapdoor:
-  shop: building__p8
-  item: m
-  amount: 1
-heavy_weighted_pressure_plate:
-  shop: building__p8
-  item: 'n'
-  amount: 1
-iron_chain:
-  shop: building__p8
-  item: o
-  amount: 1
-gold_block:
-  shop: building__p8
-  item: p
-  amount: 1
-light_weighted_pressure_plate:
-  shop: building__p8
-  item: q
-  amount: 1
-redstone_block:
-  shop: building__p8
-  item: r
-  amount: 1
-emerald_block:
-  shop: building__p8
-  item: t
-  amount: 1
-lapis_block:
-  shop: building__p8
   item: u
   amount: 1
-diamond_block:
+purpur_slab:
   shop: building__p9
   item: A
   amount: 1
-netherite_block:
+coal_block:
   shop: building__p9
   item: B
   amount: 1
-quartz_block:
+emerald_block:
   shop: building__p9
   item: C
   amount: 1
-quartz_stairs:
+lapis_block:
   shop: building__p9
   item: D
   amount: 1
-quartz_slab:
+amethyst_block:
   shop: building__p9
   item: E
   amount: 1
-chiseled_quartz_block:
+redstone_block:
   shop: building__p9
   item: F
   amount: 1
-quartz_bricks:
+quartz_block:
   shop: building__p9
   item: G
   amount: 1
-quartz_pillar:
+quartz_stairs:
   shop: building__p9
   item: H
   amount: 1
-smooth_quartz:
+quartz_slab:
   shop: building__p9
   item: I
   amount: 1
-smooth_quartz_stairs:
+chiseled_quartz_block:
   shop: building__p9
   item: J
   amount: 1
-smooth_quartz_slab:
+quartz_bricks:
   shop: building__p9
   item: K
   amount: 1
-amethyst_block:
+quartz_pillar:
   shop: building__p9
   item: L
   amount: 1
-copper_block:
+smooth_quartz:
   shop: building__p9
   item: M
   amount: 1
-exposed_copper:
+smooth_quartz_stairs:
   shop: building__p9
   item: 'N'
   amount: 1
-weathered_copper:
+smooth_quartz_slab:
   shop: building__p9
   item: O
   amount: 1
-oxidized_copper:
+iron_block:
   shop: building__p9
   item: P
   amount: 1
-chiseled_copper:
+iron_bars:
   shop: building__p9
   item: Q
   amount: 1
-exposed_chiseled_copper:
+iron_door:
   shop: building__p9
   item: R
   amount: 1
-weathered_chiseled_copper:
+iron_trapdoor:
   shop: building__p9
   item: S
   amount: 1
-oxidized_chiseled_copper:
+heavy_weighted_pressure_plate:
   shop: building__p9
   item: T
   amount: 1
-copper_grate:
+iron_chain:
   shop: building__p9
   item: U
   amount: 1
-exposed_copper_grate:
+gold_block:
   shop: building__p9
   item: V
   amount: 1
-weathered_copper_grate:
+light_weighted_pressure_plate:
   shop: building__p9
   item: W
   amount: 1
-oxidized_copper_grate:
+diamond_block:
   shop: building__p9
   item: X
   amount: 1
-cut_copper:
+netherite_block:
   shop: building__p9
   item: 'Y'
   amount: 1
-exposed_cut_copper:
+copper_block:
   shop: building__p9
   item: Z
   amount: 1
-weathered_cut_copper:
+exposed_copper:
   shop: building__p9
   item: a
   amount: 1
-oxidized_cut_copper:
+weathered_copper:
   shop: building__p9
   item: b
   amount: 1
-cut_copper_stairs:
+oxidized_copper:
   shop: building__p9
   item: c
   amount: 1
-exposed_cut_copper_stairs:
+chiseled_copper:
   shop: building__p9
   item: d
   amount: 1
-weathered_cut_copper_stairs:
+exposed_chiseled_copper:
   shop: building__p9
   item: e
   amount: 1
-oxidized_cut_copper_stairs:
+weathered_chiseled_copper:
   shop: building__p9
   item: g
   amount: 1
-cut_copper_slab:
+oxidized_chiseled_copper:
   shop: building__p9
   item: h
   amount: 1
-exposed_cut_copper_slab:
+copper_grate:
   shop: building__p9
   item: i
   amount: 1
-weathered_cut_copper_slab:
+exposed_copper_grate:
   shop: building__p9
   item: j
   amount: 1
-oxidized_cut_copper_slab:
+weathered_copper_grate:
   shop: building__p9
   item: k
   amount: 1
-copper_bars:
+oxidized_copper_grate:
   shop: building__p9
   item: l
   amount: 1
-exposed_copper_bars:
+cut_copper:
   shop: building__p9
   item: m
   amount: 1
-weathered_copper_bars:
+exposed_cut_copper:
   shop: building__p9
   item: 'n'
   amount: 1
-oxidized_copper_bars:
+weathered_cut_copper:
   shop: building__p9
   item: o
   amount: 1
-copper_door:
+oxidized_cut_copper:
   shop: building__p9
   item: p
   amount: 1
-exposed_copper_door:
+cut_copper_stairs:
   shop: building__p9
   item: q
   amount: 1
-weathered_copper_door:
+exposed_cut_copper_stairs:
   shop: building__p9
   item: r
   amount: 1
-oxidized_copper_door:
+weathered_cut_copper_stairs:
   shop: building__p9
   item: t
   amount: 1
-copper_trapdoor:
+oxidized_cut_copper_stairs:
   shop: building__p9
   item: u
   amount: 1
@@ -2597,733 +2650,1053 @@ pink_wool:
   shop: colored
   item: P
   amount: 1
-white_carpet:
+white_wool_stairs:
   shop: colored
   item: Q
   amount: 1
-light_gray_carpet:
+light_gray_wool_stairs:
   shop: colored
   item: R
   amount: 1
-gray_carpet:
+gray_wool_stairs:
   shop: colored
   item: S
   amount: 1
-black_carpet:
+black_wool_stairs:
   shop: colored
   item: T
   amount: 1
-brown_carpet:
+brown_wool_stairs:
   shop: colored
   item: U
   amount: 1
-red_carpet:
+red_wool_stairs:
   shop: colored
   item: V
   amount: 1
-orange_carpet:
+orange_wool_stairs:
   shop: colored
   item: W
   amount: 1
-yellow_carpet:
+yellow_wool_stairs:
   shop: colored
   item: X
   amount: 1
-lime_carpet:
+lime_wool_stairs:
   shop: colored
   item: 'Y'
   amount: 1
-green_carpet:
+green_wool_stairs:
   shop: colored
   item: Z
   amount: 1
-cyan_carpet:
+cyan_wool_stairs:
   shop: colored
   item: a
   amount: 1
-light_blue_carpet:
+light_blue_wool_stairs:
   shop: colored
   item: b
   amount: 1
-blue_carpet:
+blue_wool_stairs:
   shop: colored
   item: c
   amount: 1
-purple_carpet:
+purple_wool_stairs:
   shop: colored
   item: d
   amount: 1
-magenta_carpet:
+magenta_wool_stairs:
   shop: colored
   item: e
   amount: 1
-pink_carpet:
+pink_wool_stairs:
   shop: colored
   item: g
   amount: 1
-terracotta:
+white_wool_slab:
   shop: colored
   item: h
   amount: 1
-white_terracotta:
+light_gray_wool_slab:
   shop: colored
   item: i
   amount: 1
-light_gray_terracotta:
+gray_wool_slab:
   shop: colored
   item: j
   amount: 1
-gray_terracotta:
+black_wool_slab:
   shop: colored
   item: k
   amount: 1
-black_terracotta:
+brown_wool_slab:
   shop: colored
   item: l
   amount: 1
-brown_terracotta:
+red_wool_slab:
   shop: colored
   item: m
   amount: 1
-red_terracotta:
+orange_wool_slab:
   shop: colored
   item: 'n'
   amount: 1
-orange_terracotta:
+yellow_wool_slab:
   shop: colored
   item: o
   amount: 1
-yellow_terracotta:
+lime_wool_slab:
   shop: colored
   item: p
   amount: 1
-lime_terracotta:
+green_wool_slab:
   shop: colored
   item: q
   amount: 1
-green_terracotta:
+cyan_wool_slab:
   shop: colored
   item: r
   amount: 1
-cyan_terracotta:
+light_blue_wool_slab:
   shop: colored
   item: t
   amount: 1
-light_blue_terracotta:
+blue_wool_slab:
   shop: colored
   item: u
+  amount: 1
+purple_wool_slab:
+  shop: colored__p2
+  item: A
+  amount: 1
+magenta_wool_slab:
+  shop: colored__p2
+  item: B
+  amount: 1
+pink_wool_slab:
+  shop: colored__p2
+  item: C
+  amount: 1
+white_carpet:
+  shop: colored__p2
+  item: D
+  amount: 1
+light_gray_carpet:
+  shop: colored__p2
+  item: E
+  amount: 1
+gray_carpet:
+  shop: colored__p2
+  item: F
+  amount: 1
+black_carpet:
+  shop: colored__p2
+  item: G
+  amount: 1
+brown_carpet:
+  shop: colored__p2
+  item: H
+  amount: 1
+red_carpet:
+  shop: colored__p2
+  item: I
+  amount: 1
+orange_carpet:
+  shop: colored__p2
+  item: J
+  amount: 1
+yellow_carpet:
+  shop: colored__p2
+  item: K
+  amount: 1
+lime_carpet:
+  shop: colored__p2
+  item: L
+  amount: 1
+green_carpet:
+  shop: colored__p2
+  item: M
+  amount: 1
+cyan_carpet:
+  shop: colored__p2
+  item: 'N'
+  amount: 1
+light_blue_carpet:
+  shop: colored__p2
+  item: O
+  amount: 1
+blue_carpet:
+  shop: colored__p2
+  item: P
+  amount: 1
+purple_carpet:
+  shop: colored__p2
+  item: Q
+  amount: 1
+magenta_carpet:
+  shop: colored__p2
+  item: R
+  amount: 1
+pink_carpet:
+  shop: colored__p2
+  item: S
+  amount: 1
+terracotta:
+  shop: colored__p2
+  item: T
+  amount: 1
+white_terracotta:
+  shop: colored__p2
+  item: U
+  amount: 1
+light_gray_terracotta:
+  shop: colored__p2
+  item: V
+  amount: 1
+gray_terracotta:
+  shop: colored__p2
+  item: W
+  amount: 1
+black_terracotta:
+  shop: colored__p2
+  item: X
+  amount: 1
+brown_terracotta:
+  shop: colored__p2
+  item: 'Y'
+  amount: 1
+red_terracotta:
+  shop: colored__p2
+  item: Z
+  amount: 1
+orange_terracotta:
+  shop: colored__p2
+  item: a
+  amount: 1
+yellow_terracotta:
+  shop: colored__p2
+  item: b
+  amount: 1
+lime_terracotta:
+  shop: colored__p2
+  item: c
+  amount: 1
+green_terracotta:
+  shop: colored__p2
+  item: d
+  amount: 1
+cyan_terracotta:
+  shop: colored__p2
+  item: e
+  amount: 1
+light_blue_terracotta:
+  shop: colored__p2
+  item: g
   amount: 1
 blue_terracotta:
   shop: colored__p2
-  item: A
+  item: h
   amount: 1
 purple_terracotta:
   shop: colored__p2
-  item: B
+  item: i
   amount: 1
 magenta_terracotta:
   shop: colored__p2
-  item: C
+  item: j
   amount: 1
 pink_terracotta:
   shop: colored__p2
-  item: D
+  item: k
   amount: 1
 white_concrete:
   shop: colored__p2
-  item: E
+  item: l
   amount: 1
 light_gray_concrete:
   shop: colored__p2
-  item: F
+  item: m
   amount: 1
 gray_concrete:
   shop: colored__p2
-  item: G
+  item: 'n'
   amount: 1
 black_concrete:
   shop: colored__p2
-  item: H
+  item: o
   amount: 1
 brown_concrete:
   shop: colored__p2
-  item: I
+  item: p
   amount: 1
 red_concrete:
   shop: colored__p2
-  item: J
+  item: q
   amount: 1
 orange_concrete:
   shop: colored__p2
-  item: K
+  item: r
   amount: 1
 yellow_concrete:
   shop: colored__p2
-  item: L
+  item: t
   amount: 1
 lime_concrete:
   shop: colored__p2
-  item: M
+  item: u
   amount: 1
 green_concrete:
-  shop: colored__p2
-  item: 'N'
+  shop: colored__p3
+  item: A
   amount: 1
 cyan_concrete:
-  shop: colored__p2
-  item: O
+  shop: colored__p3
+  item: B
   amount: 1
 light_blue_concrete:
-  shop: colored__p2
-  item: P
+  shop: colored__p3
+  item: C
   amount: 1
 blue_concrete:
-  shop: colored__p2
-  item: Q
+  shop: colored__p3
+  item: D
   amount: 1
 purple_concrete:
-  shop: colored__p2
-  item: R
+  shop: colored__p3
+  item: E
   amount: 1
 magenta_concrete:
-  shop: colored__p2
-  item: S
+  shop: colored__p3
+  item: F
   amount: 1
 pink_concrete:
-  shop: colored__p2
+  shop: colored__p3
+  item: G
+  amount: 1
+white_concrete_stairs:
+  shop: colored__p3
+  item: H
+  amount: 1
+light_gray_concrete_stairs:
+  shop: colored__p3
+  item: I
+  amount: 1
+gray_concrete_stairs:
+  shop: colored__p3
+  item: J
+  amount: 1
+black_concrete_stairs:
+  shop: colored__p3
+  item: K
+  amount: 1
+brown_concrete_stairs:
+  shop: colored__p3
+  item: L
+  amount: 1
+red_concrete_stairs:
+  shop: colored__p3
+  item: M
+  amount: 1
+orange_concrete_stairs:
+  shop: colored__p3
+  item: 'N'
+  amount: 1
+yellow_concrete_stairs:
+  shop: colored__p3
+  item: O
+  amount: 1
+lime_concrete_stairs:
+  shop: colored__p3
+  item: P
+  amount: 1
+green_concrete_stairs:
+  shop: colored__p3
+  item: Q
+  amount: 1
+cyan_concrete_stairs:
+  shop: colored__p3
+  item: R
+  amount: 1
+light_blue_concrete_stairs:
+  shop: colored__p3
+  item: S
+  amount: 1
+blue_concrete_stairs:
+  shop: colored__p3
   item: T
+  amount: 1
+purple_concrete_stairs:
+  shop: colored__p3
+  item: U
+  amount: 1
+magenta_concrete_stairs:
+  shop: colored__p3
+  item: V
+  amount: 1
+pink_concrete_stairs:
+  shop: colored__p3
+  item: W
+  amount: 1
+white_concrete_slab:
+  shop: colored__p3
+  item: X
+  amount: 1
+light_gray_concrete_slab:
+  shop: colored__p3
+  item: 'Y'
+  amount: 1
+gray_concrete_slab:
+  shop: colored__p3
+  item: Z
+  amount: 1
+black_concrete_slab:
+  shop: colored__p3
+  item: a
+  amount: 1
+brown_concrete_slab:
+  shop: colored__p3
+  item: b
+  amount: 1
+red_concrete_slab:
+  shop: colored__p3
+  item: c
+  amount: 1
+orange_concrete_slab:
+  shop: colored__p3
+  item: d
+  amount: 1
+yellow_concrete_slab:
+  shop: colored__p3
+  item: e
+  amount: 1
+lime_concrete_slab:
+  shop: colored__p3
+  item: g
+  amount: 1
+green_concrete_slab:
+  shop: colored__p3
+  item: h
+  amount: 1
+cyan_concrete_slab:
+  shop: colored__p3
+  item: i
+  amount: 1
+light_blue_concrete_slab:
+  shop: colored__p3
+  item: j
+  amount: 1
+blue_concrete_slab:
+  shop: colored__p3
+  item: k
+  amount: 1
+purple_concrete_slab:
+  shop: colored__p3
+  item: l
+  amount: 1
+magenta_concrete_slab:
+  shop: colored__p3
+  item: m
+  amount: 1
+pink_concrete_slab:
+  shop: colored__p3
+  item: 'n'
   amount: 1
 white_concrete_powder:
-  shop: colored__p2
-  item: U
+  shop: colored__p3
+  item: o
   amount: 1
 light_gray_concrete_powder:
-  shop: colored__p2
-  item: V
+  shop: colored__p3
+  item: p
   amount: 1
 gray_concrete_powder:
-  shop: colored__p2
-  item: W
+  shop: colored__p3
+  item: q
   amount: 1
 black_concrete_powder:
-  shop: colored__p2
-  item: X
+  shop: colored__p3
+  item: r
   amount: 1
 brown_concrete_powder:
-  shop: colored__p2
-  item: 'Y'
+  shop: colored__p3
+  item: t
   amount: 1
 red_concrete_powder:
-  shop: colored__p2
-  item: Z
+  shop: colored__p3
+  item: u
   amount: 1
 orange_concrete_powder:
-  shop: colored__p2
-  item: a
+  shop: colored__p4
+  item: A
   amount: 1
 yellow_concrete_powder:
-  shop: colored__p2
-  item: b
+  shop: colored__p4
+  item: B
   amount: 1
 lime_concrete_powder:
-  shop: colored__p2
-  item: c
+  shop: colored__p4
+  item: C
   amount: 1
 green_concrete_powder:
-  shop: colored__p2
-  item: d
+  shop: colored__p4
+  item: D
   amount: 1
 cyan_concrete_powder:
-  shop: colored__p2
-  item: e
+  shop: colored__p4
+  item: E
   amount: 1
 light_blue_concrete_powder:
-  shop: colored__p2
-  item: g
+  shop: colored__p4
+  item: F
   amount: 1
 blue_concrete_powder:
-  shop: colored__p2
-  item: h
+  shop: colored__p4
+  item: G
   amount: 1
 purple_concrete_powder:
-  shop: colored__p2
-  item: i
+  shop: colored__p4
+  item: H
   amount: 1
 magenta_concrete_powder:
-  shop: colored__p2
-  item: j
+  shop: colored__p4
+  item: I
   amount: 1
 pink_concrete_powder:
-  shop: colored__p2
-  item: k
+  shop: colored__p4
+  item: J
   amount: 1
 white_glazed_terracotta:
-  shop: colored__p2
-  item: l
+  shop: colored__p4
+  item: K
   amount: 1
 light_gray_glazed_terracotta:
-  shop: colored__p2
-  item: m
+  shop: colored__p4
+  item: L
   amount: 1
 gray_glazed_terracotta:
-  shop: colored__p2
-  item: 'n'
+  shop: colored__p4
+  item: M
   amount: 1
 black_glazed_terracotta:
-  shop: colored__p2
-  item: o
+  shop: colored__p4
+  item: 'N'
   amount: 1
 brown_glazed_terracotta:
-  shop: colored__p2
-  item: p
+  shop: colored__p4
+  item: O
   amount: 1
 red_glazed_terracotta:
-  shop: colored__p2
-  item: q
+  shop: colored__p4
+  item: P
   amount: 1
 orange_glazed_terracotta:
-  shop: colored__p2
-  item: r
+  shop: colored__p4
+  item: Q
   amount: 1
 yellow_glazed_terracotta:
-  shop: colored__p2
-  item: t
+  shop: colored__p4
+  item: R
   amount: 1
 lime_glazed_terracotta:
-  shop: colored__p2
-  item: u
+  shop: colored__p4
+  item: S
   amount: 1
 green_glazed_terracotta:
-  shop: colored__p3
-  item: A
+  shop: colored__p4
+  item: T
   amount: 1
 cyan_glazed_terracotta:
-  shop: colored__p3
-  item: B
+  shop: colored__p4
+  item: U
   amount: 1
 light_blue_glazed_terracotta:
-  shop: colored__p3
-  item: C
+  shop: colored__p4
+  item: V
   amount: 1
 blue_glazed_terracotta:
-  shop: colored__p3
-  item: D
+  shop: colored__p4
+  item: W
   amount: 1
 purple_glazed_terracotta:
-  shop: colored__p3
-  item: E
+  shop: colored__p4
+  item: X
   amount: 1
 magenta_glazed_terracotta:
-  shop: colored__p3
-  item: F
+  shop: colored__p4
+  item: 'Y'
   amount: 1
 pink_glazed_terracotta:
-  shop: colored__p3
-  item: G
+  shop: colored__p4
+  item: Z
   amount: 1
 glass:
-  shop: colored__p3
-  item: H
+  shop: colored__p4
+  item: a
   amount: 1
 tinted_glass:
-  shop: colored__p3
-  item: I
+  shop: colored__p4
+  item: b
   amount: 1
 white_stained_glass:
-  shop: colored__p3
-  item: J
+  shop: colored__p4
+  item: c
   amount: 1
 light_gray_stained_glass:
-  shop: colored__p3
-  item: K
+  shop: colored__p4
+  item: d
   amount: 1
 gray_stained_glass:
-  shop: colored__p3
-  item: L
+  shop: colored__p4
+  item: e
   amount: 1
 black_stained_glass:
-  shop: colored__p3
-  item: M
+  shop: colored__p4
+  item: g
   amount: 1
 brown_stained_glass:
-  shop: colored__p3
-  item: 'N'
+  shop: colored__p4
+  item: h
   amount: 1
 red_stained_glass:
-  shop: colored__p3
-  item: O
+  shop: colored__p4
+  item: i
   amount: 1
 orange_stained_glass:
-  shop: colored__p3
-  item: P
+  shop: colored__p4
+  item: j
   amount: 1
 yellow_stained_glass:
-  shop: colored__p3
-  item: Q
+  shop: colored__p4
+  item: k
   amount: 1
 lime_stained_glass:
-  shop: colored__p3
-  item: R
+  shop: colored__p4
+  item: l
   amount: 1
 green_stained_glass:
-  shop: colored__p3
-  item: S
+  shop: colored__p4
+  item: m
   amount: 1
 cyan_stained_glass:
-  shop: colored__p3
-  item: T
+  shop: colored__p4
+  item: 'n'
   amount: 1
 light_blue_stained_glass:
-  shop: colored__p3
-  item: U
+  shop: colored__p4
+  item: o
   amount: 1
 blue_stained_glass:
-  shop: colored__p3
-  item: V
+  shop: colored__p4
+  item: p
   amount: 1
 purple_stained_glass:
-  shop: colored__p3
-  item: W
+  shop: colored__p4
+  item: q
   amount: 1
 magenta_stained_glass:
-  shop: colored__p3
-  item: X
+  shop: colored__p4
+  item: r
   amount: 1
 pink_stained_glass:
-  shop: colored__p3
-  item: 'Y'
+  shop: colored__p4
+  item: t
   amount: 1
 glass_pane:
-  shop: colored__p3
-  item: Z
+  shop: colored__p4
+  item: u
   amount: 1
 white_stained_glass_pane:
-  shop: colored__p3
-  item: a
+  shop: colored__p5
+  item: A
   amount: 1
 light_gray_stained_glass_pane:
-  shop: colored__p3
-  item: b
+  shop: colored__p5
+  item: B
   amount: 1
 gray_stained_glass_pane:
-  shop: colored__p3
-  item: c
+  shop: colored__p5
+  item: C
   amount: 1
 black_stained_glass_pane:
-  shop: colored__p3
-  item: d
+  shop: colored__p5
+  item: D
   amount: 1
 brown_stained_glass_pane:
-  shop: colored__p3
-  item: e
+  shop: colored__p5
+  item: E
   amount: 1
 red_stained_glass_pane:
-  shop: colored__p3
-  item: g
+  shop: colored__p5
+  item: F
   amount: 1
 orange_stained_glass_pane:
-  shop: colored__p3
-  item: h
+  shop: colored__p5
+  item: G
   amount: 1
 yellow_stained_glass_pane:
-  shop: colored__p3
-  item: i
+  shop: colored__p5
+  item: H
   amount: 1
 lime_stained_glass_pane:
-  shop: colored__p3
-  item: j
+  shop: colored__p5
+  item: I
   amount: 1
 green_stained_glass_pane:
-  shop: colored__p3
-  item: k
+  shop: colored__p5
+  item: J
   amount: 1
 cyan_stained_glass_pane:
-  shop: colored__p3
-  item: l
+  shop: colored__p5
+  item: K
   amount: 1
 light_blue_stained_glass_pane:
-  shop: colored__p3
-  item: m
+  shop: colored__p5
+  item: L
   amount: 1
 blue_stained_glass_pane:
-  shop: colored__p3
-  item: 'n'
+  shop: colored__p5
+  item: M
   amount: 1
 purple_stained_glass_pane:
-  shop: colored__p3
-  item: o
+  shop: colored__p5
+  item: 'N'
   amount: 1
 magenta_stained_glass_pane:
-  shop: colored__p3
-  item: p
+  shop: colored__p5
+  item: O
   amount: 1
 pink_stained_glass_pane:
-  shop: colored__p3
-  item: q
+  shop: colored__p5
+  item: P
   amount: 1
 shulker_box:
-  shop: colored__p3
-  item: r
+  shop: colored__p5
+  item: Q
   amount: 1
 white_shulker_box:
-  shop: colored__p3
-  item: t
+  shop: colored__p5
+  item: R
   amount: 1
 light_gray_shulker_box:
-  shop: colored__p3
-  item: u
-  amount: 1
-gray_shulker_box:
-  shop: colored__p4
-  item: A
-  amount: 1
-black_shulker_box:
-  shop: colored__p4
-  item: B
-  amount: 1
-brown_shulker_box:
-  shop: colored__p4
-  item: C
-  amount: 1
-red_shulker_box:
-  shop: colored__p4
-  item: D
-  amount: 1
-orange_shulker_box:
-  shop: colored__p4
-  item: E
-  amount: 1
-yellow_shulker_box:
-  shop: colored__p4
-  item: F
-  amount: 1
-lime_shulker_box:
-  shop: colored__p4
-  item: G
-  amount: 1
-green_shulker_box:
-  shop: colored__p4
-  item: H
-  amount: 1
-cyan_shulker_box:
-  shop: colored__p4
-  item: I
-  amount: 1
-light_blue_shulker_box:
-  shop: colored__p4
-  item: J
-  amount: 1
-blue_shulker_box:
-  shop: colored__p4
-  item: K
-  amount: 1
-purple_shulker_box:
-  shop: colored__p4
-  item: L
-  amount: 1
-magenta_shulker_box:
-  shop: colored__p4
-  item: M
-  amount: 1
-pink_shulker_box:
-  shop: colored__p4
-  item: 'N'
-  amount: 1
-white_bed:
-  shop: colored__p4
-  item: O
-  amount: 1
-light_gray_bed:
-  shop: colored__p4
-  item: P
-  amount: 1
-gray_bed:
-  shop: colored__p4
-  item: Q
-  amount: 1
-black_bed:
-  shop: colored__p4
-  item: R
-  amount: 1
-brown_bed:
-  shop: colored__p4
+  shop: colored__p5
   item: S
   amount: 1
-red_bed:
-  shop: colored__p4
+gray_shulker_box:
+  shop: colored__p5
   item: T
   amount: 1
-orange_bed:
-  shop: colored__p4
+black_shulker_box:
+  shop: colored__p5
   item: U
   amount: 1
-yellow_bed:
-  shop: colored__p4
+brown_shulker_box:
+  shop: colored__p5
   item: V
   amount: 1
-lime_bed:
-  shop: colored__p4
+red_shulker_box:
+  shop: colored__p5
   item: W
   amount: 1
-green_bed:
-  shop: colored__p4
+orange_shulker_box:
+  shop: colored__p5
   item: X
   amount: 1
-cyan_bed:
-  shop: colored__p4
+yellow_shulker_box:
+  shop: colored__p5
   item: 'Y'
   amount: 1
-light_blue_bed:
-  shop: colored__p4
+lime_shulker_box:
+  shop: colored__p5
   item: Z
   amount: 1
-blue_bed:
-  shop: colored__p4
+green_shulker_box:
+  shop: colored__p5
   item: a
   amount: 1
-purple_bed:
-  shop: colored__p4
+cyan_shulker_box:
+  shop: colored__p5
   item: b
   amount: 1
-magenta_bed:
-  shop: colored__p4
+light_blue_shulker_box:
+  shop: colored__p5
   item: c
   amount: 1
-pink_bed:
-  shop: colored__p4
+blue_shulker_box:
+  shop: colored__p5
   item: d
   amount: 1
-candle:
-  shop: colored__p4
+purple_shulker_box:
+  shop: colored__p5
   item: e
   amount: 1
-white_candle:
-  shop: colored__p4
+magenta_shulker_box:
+  shop: colored__p5
   item: g
   amount: 1
-light_gray_candle:
-  shop: colored__p4
+pink_shulker_box:
+  shop: colored__p5
   item: h
   amount: 1
-gray_candle:
-  shop: colored__p4
+white_bed:
+  shop: colored__p5
   item: i
   amount: 1
-black_candle:
-  shop: colored__p4
+light_gray_bed:
+  shop: colored__p5
   item: j
   amount: 1
-brown_candle:
-  shop: colored__p4
+gray_bed:
+  shop: colored__p5
   item: k
   amount: 1
-red_candle:
-  shop: colored__p4
+black_bed:
+  shop: colored__p5
   item: l
   amount: 1
-orange_candle:
-  shop: colored__p4
+brown_bed:
+  shop: colored__p5
   item: m
   amount: 1
-yellow_candle:
-  shop: colored__p4
+red_bed:
+  shop: colored__p5
   item: 'n'
   amount: 1
-lime_candle:
-  shop: colored__p4
+orange_bed:
+  shop: colored__p5
   item: o
   amount: 1
-green_candle:
-  shop: colored__p4
+yellow_bed:
+  shop: colored__p5
   item: p
   amount: 1
-cyan_candle:
-  shop: colored__p4
+lime_bed:
+  shop: colored__p5
   item: q
   amount: 1
-light_blue_candle:
-  shop: colored__p4
+green_bed:
+  shop: colored__p5
   item: r
   amount: 1
-blue_candle:
-  shop: colored__p4
+cyan_bed:
+  shop: colored__p5
   item: t
   amount: 1
-purple_candle:
-  shop: colored__p4
+light_blue_bed:
+  shop: colored__p5
   item: u
   amount: 1
-magenta_candle:
-  shop: colored__p5
+blue_bed:
+  shop: colored__p6
   item: A
   amount: 1
-pink_candle:
-  shop: colored__p5
+purple_bed:
+  shop: colored__p6
   item: B
   amount: 1
-white_banner:
-  shop: colored__p5
+magenta_bed:
+  shop: colored__p6
   item: C
   amount: 1
-light_gray_banner:
-  shop: colored__p5
+pink_bed:
+  shop: colored__p6
   item: D
   amount: 1
-gray_banner:
-  shop: colored__p5
+white_cushion:
+  shop: colored__p6
   item: E
   amount: 1
-black_banner:
-  shop: colored__p5
+light_gray_cushion:
+  shop: colored__p6
   item: F
   amount: 1
-brown_banner:
-  shop: colored__p5
+gray_cushion:
+  shop: colored__p6
   item: G
   amount: 1
-red_banner:
-  shop: colored__p5
+black_cushion:
+  shop: colored__p6
   item: H
   amount: 1
-orange_banner:
-  shop: colored__p5
+brown_cushion:
+  shop: colored__p6
   item: I
   amount: 1
-yellow_banner:
-  shop: colored__p5
+red_cushion:
+  shop: colored__p6
   item: J
   amount: 1
-lime_banner:
-  shop: colored__p5
+orange_cushion:
+  shop: colored__p6
   item: K
   amount: 1
-green_banner:
-  shop: colored__p5
+yellow_cushion:
+  shop: colored__p6
   item: L
   amount: 1
-cyan_banner:
-  shop: colored__p5
+lime_cushion:
+  shop: colored__p6
   item: M
   amount: 1
-light_blue_banner:
-  shop: colored__p5
+green_cushion:
+  shop: colored__p6
   item: 'N'
   amount: 1
-blue_banner:
-  shop: colored__p5
+cyan_cushion:
+  shop: colored__p6
   item: O
   amount: 1
-purple_banner:
-  shop: colored__p5
+light_blue_cushion:
+  shop: colored__p6
   item: P
   amount: 1
-magenta_banner:
-  shop: colored__p5
+blue_cushion:
+  shop: colored__p6
   item: Q
   amount: 1
-pink_banner:
-  shop: colored__p5
+purple_cushion:
+  shop: colored__p6
   item: R
+  amount: 1
+magenta_cushion:
+  shop: colored__p6
+  item: S
+  amount: 1
+pink_cushion:
+  shop: colored__p6
+  item: T
+  amount: 1
+candle:
+  shop: colored__p6
+  item: U
+  amount: 1
+white_candle:
+  shop: colored__p6
+  item: V
+  amount: 1
+light_gray_candle:
+  shop: colored__p6
+  item: W
+  amount: 1
+gray_candle:
+  shop: colored__p6
+  item: X
+  amount: 1
+black_candle:
+  shop: colored__p6
+  item: 'Y'
+  amount: 1
+brown_candle:
+  shop: colored__p6
+  item: Z
+  amount: 1
+red_candle:
+  shop: colored__p6
+  item: a
+  amount: 1
+orange_candle:
+  shop: colored__p6
+  item: b
+  amount: 1
+yellow_candle:
+  shop: colored__p6
+  item: c
+  amount: 1
+lime_candle:
+  shop: colored__p6
+  item: d
+  amount: 1
+green_candle:
+  shop: colored__p6
+  item: e
+  amount: 1
+cyan_candle:
+  shop: colored__p6
+  item: g
+  amount: 1
+light_blue_candle:
+  shop: colored__p6
+  item: h
+  amount: 1
+blue_candle:
+  shop: colored__p6
+  item: i
+  amount: 1
+purple_candle:
+  shop: colored__p6
+  item: j
+  amount: 1
+magenta_candle:
+  shop: colored__p6
+  item: k
+  amount: 1
+pink_candle:
+  shop: colored__p6
+  item: l
+  amount: 1
+white_banner:
+  shop: colored__p6
+  item: m
+  amount: 1
+light_gray_banner:
+  shop: colored__p6
+  item: 'n'
+  amount: 1
+gray_banner:
+  shop: colored__p6
+  item: o
+  amount: 1
+black_banner:
+  shop: colored__p6
+  item: p
+  amount: 1
+brown_banner:
+  shop: colored__p6
+  item: q
+  amount: 1
+red_banner:
+  shop: colored__p6
+  item: r
+  amount: 1
+orange_banner:
+  shop: colored__p6
+  item: t
+  amount: 1
+yellow_banner:
+  shop: colored__p6
+  item: u
+  amount: 1
+lime_banner:
+  shop: colored__p7
+  item: A
+  amount: 1
+green_banner:
+  shop: colored__p7
+  item: B
+  amount: 1
+cyan_banner:
+  shop: colored__p7
+  item: C
+  amount: 1
+light_blue_banner:
+  shop: colored__p7
+  item: D
+  amount: 1
+blue_banner:
+  shop: colored__p7
+  item: E
+  amount: 1
+purple_banner:
+  shop: colored__p7
+  item: F
+  amount: 1
+magenta_banner:
+  shop: colored__p7
+  item: G
+  amount: 1
+pink_banner:
+  shop: colored__p7
+  item: H
   amount: 1
 wooden_sword:
   shop: combat
@@ -3632,34 +4005,6 @@ arrow:
 spectral_arrow:
   shop: combat__p2
   item: g
-  amount: 1
-redstone:
-  shop: ingredients__p2
-  item: k
-  amount: 1
-iron_ingot:
-  shop: ingredients
-  item: P
-  amount: 1
-gold_ingot:
-  shop: ingredients
-  item: Q
-  amount: 1
-copper_ingot:
-  shop: ingredients
-  item: O
-  amount: 1
-diamond:
-  shop: ingredients
-  item: H
-  amount: 1
-lapis_lazuli:
-  shop: ingredients
-  item: G
-  amount: 1
-emerald:
-  shop: ingredients
-  item: F
   amount: 1
 enchanted_book_aqua_affinity_1:
   shop: enchantments
@@ -4145,53 +4490,9 @@ enchanted_book_unbreaking_3:
   shop: enchantments__p3
   item: e
   amount: 1
-potion:
-  shop: example
-  item: A
-  amount: 1
-bundle:
-  shop: example
-  item: B
-  amount: 1
-suspicious_sand:
-  shop: example
-  item: C
-  amount: 1
-enchanted_book:
-  shop: example
-  item: E
-  amount: 1
-potato:
-  shop: example
-  item: F
-  amount: 1
-axolotl_bucket:
-  shop: example
-  item: H
-  amount: 1
-tropical_fish_bucket:
-  shop: example
-  item: I
-  amount: 1
-player_head:
-  shop: example
-  item: J
-  amount: 1
-firework_rocket:
-  shop: example
-  item: L
-  amount: 1
-spawner:
-  shop: example
-  item: 'N'
-  amount: 1
 apple:
-  shop: example
-  item: P
-  amount: 1
-echo_shard:
-  shop: example
-  item: S
+  shop: food
+  item: A
   amount: 1
 golden_apple:
   shop: food
@@ -4224,6 +4525,10 @@ carrot:
 golden_carrot:
   shop: food
   item: I
+  amount: 1
+potato:
+  shop: food
+  item: J
   amount: 1
 baked_potato:
   shop: food
@@ -4669,233 +4974,249 @@ pale_oak_shelf:
   shop: functional__p3
   item: G
   amount: 1
-bamboo_shelf:
+poplar_shelf:
   shop: functional__p3
   item: H
   amount: 1
-crimson_shelf:
+bamboo_shelf:
   shop: functional__p3
   item: I
   amount: 1
-warped_shelf:
+crimson_shelf:
   shop: functional__p3
   item: J
   amount: 1
-lectern:
+warped_shelf:
   shop: functional__p3
   item: K
   amount: 1
-oak_sign:
+lectern:
   shop: functional__p3
-  item: M
+  item: L
   amount: 1
-oak_hanging_sign:
+oak_sign:
   shop: functional__p3
   item: 'N'
   amount: 1
-spruce_sign:
+oak_hanging_sign:
   shop: functional__p3
   item: O
   amount: 1
-spruce_hanging_sign:
+spruce_sign:
   shop: functional__p3
   item: P
   amount: 1
-birch_sign:
+spruce_hanging_sign:
   shop: functional__p3
   item: Q
   amount: 1
-birch_hanging_sign:
+birch_sign:
   shop: functional__p3
   item: R
   amount: 1
-jungle_sign:
+birch_hanging_sign:
   shop: functional__p3
   item: S
   amount: 1
-jungle_hanging_sign:
+jungle_sign:
   shop: functional__p3
   item: T
   amount: 1
-acacia_sign:
+jungle_hanging_sign:
   shop: functional__p3
   item: U
   amount: 1
-acacia_hanging_sign:
+acacia_sign:
   shop: functional__p3
   item: V
   amount: 1
-dark_oak_sign:
+acacia_hanging_sign:
   shop: functional__p3
   item: W
   amount: 1
-dark_oak_hanging_sign:
+dark_oak_sign:
   shop: functional__p3
   item: X
   amount: 1
-mangrove_sign:
+dark_oak_hanging_sign:
   shop: functional__p3
   item: 'Y'
+  amount: 1
+mangrove_sign:
+  shop: functional__p3
+  item: Z
   amount: 1
 mangrove_hanging_sign:
   shop: functional__p3
-  item: Z
+  item: a
   amount: 1
 cherry_sign:
   shop: functional__p3
-  item: a
+  item: b
   amount: 1
 cherry_hanging_sign:
   shop: functional__p3
-  item: b
+  item: c
   amount: 1
 pale_oak_sign:
   shop: functional__p3
-  item: c
+  item: d
   amount: 1
 pale_oak_hanging_sign:
   shop: functional__p3
-  item: d
+  item: e
+  amount: 1
+poplar_sign:
+  shop: functional__p3
+  item: g
+  amount: 1
+poplar_hanging_sign:
+  shop: functional__p3
+  item: h
   amount: 1
 bamboo_sign:
   shop: functional__p3
-  item: e
+  item: i
   amount: 1
 bamboo_hanging_sign:
   shop: functional__p3
-  item: g
+  item: j
   amount: 1
 crimson_sign:
   shop: functional__p3
-  item: h
+  item: k
   amount: 1
 crimson_hanging_sign:
   shop: functional__p3
-  item: i
+  item: l
   amount: 1
 warped_sign:
   shop: functional__p3
-  item: j
+  item: m
   amount: 1
 warped_hanging_sign:
   shop: functional__p3
-  item: k
+  item: 'n'
   amount: 1
 chest:
   shop: functional__p3
-  item: l
+  item: o
   amount: 1
 copper_chest:
   shop: functional__p3
-  item: m
+  item: p
   amount: 1
 exposed_copper_chest:
   shop: functional__p3
-  item: 'n'
+  item: q
   amount: 1
 weathered_copper_chest:
   shop: functional__p3
-  item: o
+  item: r
   amount: 1
 oxidized_copper_chest:
   shop: functional__p3
-  item: p
+  item: t
   amount: 1
 waxed_copper_chest:
   shop: functional__p3
-  item: q
-  amount: 1
-waxed_exposed_copper_chest:
-  shop: functional__p3
-  item: r
-  amount: 1
-waxed_weathered_copper_chest:
-  shop: functional__p3
-  item: t
-  amount: 1
-waxed_oxidized_copper_chest:
-  shop: functional__p3
   item: u
   amount: 1
-barrel:
+waxed_exposed_copper_chest:
   shop: functional__p4
   item: A
   amount: 1
-ender_chest:
+waxed_weathered_copper_chest:
   shop: functional__p4
   item: B
   amount: 1
+waxed_oxidized_copper_chest:
+  shop: functional__p4
+  item: C
+  amount: 1
+barrel:
+  shop: functional__p4
+  item: D
+  amount: 1
+ender_chest:
+  shop: functional__p4
+  item: E
+  amount: 1
 respawn_anchor:
   shop: functional__p4
-  item: T
+  item: W
+  amount: 1
+straw_bed:
+  shop: functional__p4
+  item: o
   amount: 1
 skeleton_skull:
   shop: functional__p5
-  item: 'Y'
+  item: c
   amount: 1
 wither_skeleton_skull:
   shop: functional__p5
-  item: Z
+  item: d
   amount: 1
 zombie_head:
   shop: functional__p5
-  item: a
+  item: e
   amount: 1
 creeper_head:
   shop: functional__p5
-  item: b
+  item: g
   amount: 1
 piglin_head:
   shop: functional__p5
-  item: c
+  item: h
   amount: 1
 dragon_head:
   shop: functional__p5
-  item: d
+  item: i
   amount: 1
 dragon_egg:
   shop: functional__p5
-  item: e
+  item: j
   amount: 1
 ender_eye:
   shop: functional__p5
-  item: g
+  item: k
   amount: 1
 copper_golem_statue:
   shop: functional__p5
-  item: h
+  item: l
   amount: 1
 exposed_copper_golem_statue:
   shop: functional__p5
-  item: i
+  item: m
   amount: 1
 weathered_copper_golem_statue:
   shop: functional__p5
-  item: j
+  item: 'n'
   amount: 1
 oxidized_copper_golem_statue:
   shop: functional__p5
-  item: k
+  item: o
   amount: 1
 waxed_copper_golem_statue:
   shop: functional__p5
-  item: l
+  item: p
   amount: 1
 waxed_exposed_copper_golem_statue:
   shop: functional__p5
-  item: m
+  item: q
   amount: 1
 waxed_weathered_copper_golem_statue:
   shop: functional__p5
-  item: 'n'
+  item: r
   amount: 1
 waxed_oxidized_copper_golem_statue:
   shop: functional__p5
-  item: o
+  item: t
   amount: 1
 creaking_heart:
   shop: functional__p5
-  item: p
+  item: u
   amount: 1
 coal:
   shop: ingredients
@@ -4905,27 +5226,39 @@ charcoal:
   shop: ingredients
   item: B
   amount: 1
-raw_copper:
+emerald:
   shop: ingredients
   item: C
   amount: 1
-raw_iron:
+lapis_lazuli:
   shop: ingredients
   item: D
   amount: 1
-raw_gold:
+amethyst_shard:
   shop: ingredients
   item: E
   amount: 1
-ancient_debris:
+quartz:
+  shop: ingredients
+  item: F
+  amount: 1
+raw_copper:
+  shop: ingredients
+  item: G
+  amount: 1
+raw_iron:
+  shop: ingredients
+  item: H
+  amount: 1
+raw_gold:
   shop: ingredients
   item: I
   amount: 1
-quartz:
+diamond:
   shop: ingredients
   item: J
   amount: 1
-amethyst_shard:
+ancient_debris:
   shop: ingredients
   item: K
   amount: 1
@@ -4940,6 +5273,18 @@ iron_nugget:
 gold_nugget:
   shop: ingredients
   item: 'N'
+  amount: 1
+copper_ingot:
+  shop: ingredients
+  item: O
+  amount: 1
+iron_ingot:
+  shop: ingredients
+  item: P
+  amount: 1
+gold_ingot:
+  shop: ingredients
+  item: Q
   amount: 1
 netherite_scrap:
   shop: ingredients
@@ -5065,6 +5410,10 @@ popped_chorus_fruit:
   shop: ingredients__p2
   item: H
   amount: 1
+echo_shard:
+  shop: ingredients__p2
+  item: I
+  amount: 1
 disc_fragment_5:
   shop: ingredients__p2
   item: J
@@ -5168,6 +5517,10 @@ glass_bottle:
 nether_wart:
   shop: ingredients__p2
   item: j
+  amount: 1
+redstone:
+  shop: ingredients__p2
+  item: k
   amount: 1
 glowstone_dust:
   shop: ingredients__p2
@@ -5581,51 +5934,51 @@ deepslate_coal_ore:
   shop: natural__p2
   item: G
   amount: 1
-iron_ore:
+emerald_ore:
   shop: natural__p2
   item: H
   amount: 1
-deepslate_iron_ore:
+deepslate_emerald_ore:
   shop: natural__p2
   item: I
   amount: 1
-copper_ore:
+lapis_ore:
   shop: natural__p2
   item: J
   amount: 1
-deepslate_copper_ore:
+deepslate_lapis_ore:
   shop: natural__p2
   item: K
   amount: 1
-gold_ore:
+redstone_ore:
   shop: natural__p2
   item: L
   amount: 1
-deepslate_gold_ore:
+deepslate_redstone_ore:
   shop: natural__p2
   item: M
   amount: 1
-redstone_ore:
+iron_ore:
   shop: natural__p2
   item: 'N'
   amount: 1
-deepslate_redstone_ore:
+deepslate_iron_ore:
   shop: natural__p2
   item: O
   amount: 1
-emerald_ore:
+copper_ore:
   shop: natural__p2
   item: P
   amount: 1
-deepslate_emerald_ore:
+deepslate_copper_ore:
   shop: natural__p2
   item: Q
   amount: 1
-lapis_ore:
+gold_ore:
   shop: natural__p2
   item: R
   amount: 1
-deepslate_lapis_ore:
+deepslate_gold_ore:
   shop: natural__p2
   item: S
   amount: 1
@@ -5671,563 +6024,587 @@ muddy_mangrove_roots:
   amount: 1
 mushroom_stem:
   shop: natural__p2
-  item: q
+  item: r
   amount: 1
 oak_leaves:
-  shop: natural__p2
-  item: u
+  shop: natural__p3
+  item: A
   amount: 1
 spruce_leaves:
   shop: natural__p3
-  item: A
+  item: B
   amount: 1
 birch_leaves:
   shop: natural__p3
-  item: B
+  item: C
   amount: 1
 jungle_leaves:
   shop: natural__p3
-  item: C
+  item: D
   amount: 1
 acacia_leaves:
   shop: natural__p3
-  item: D
+  item: E
   amount: 1
 dark_oak_leaves:
   shop: natural__p3
-  item: E
+  item: F
   amount: 1
 mangrove_leaves:
   shop: natural__p3
-  item: F
+  item: G
   amount: 1
 cherry_leaves:
   shop: natural__p3
-  item: G
+  item: H
   amount: 1
 pale_oak_leaves:
   shop: natural__p3
-  item: H
+  item: I
+  amount: 1
+red_poplar_leaves:
+  shop: natural__p3
+  item: J
+  amount: 1
+orange_poplar_leaves:
+  shop: natural__p3
+  item: K
+  amount: 1
+yellow_poplar_leaves:
+  shop: natural__p3
+  item: L
   amount: 1
 azalea_leaves:
   shop: natural__p3
-  item: I
+  item: M
   amount: 1
 flowering_azalea_leaves:
   shop: natural__p3
-  item: J
+  item: 'N'
   amount: 1
 brown_mushroom_block:
   shop: natural__p3
-  item: K
+  item: O
   amount: 1
 red_mushroom_block:
   shop: natural__p3
-  item: L
+  item: P
   amount: 1
 nether_wart_block:
   shop: natural__p3
-  item: M
+  item: Q
   amount: 1
 warped_wart_block:
   shop: natural__p3
-  item: 'N'
+  item: R
   amount: 1
 oak_sapling:
   shop: natural__p3
-  item: P
+  item: T
   amount: 1
 spruce_sapling:
   shop: natural__p3
-  item: Q
+  item: U
   amount: 1
 birch_sapling:
   shop: natural__p3
-  item: R
+  item: V
   amount: 1
 jungle_sapling:
   shop: natural__p3
-  item: S
+  item: W
   amount: 1
 acacia_sapling:
   shop: natural__p3
-  item: T
+  item: X
   amount: 1
 dark_oak_sapling:
   shop: natural__p3
-  item: U
+  item: 'Y'
   amount: 1
 mangrove_propagule:
   shop: natural__p3
-  item: V
+  item: Z
   amount: 1
 cherry_sapling:
   shop: natural__p3
-  item: W
+  item: a
   amount: 1
 pale_oak_sapling:
   shop: natural__p3
-  item: X
+  item: b
+  amount: 1
+poplar_sapling:
+  shop: natural__p3
+  item: c
   amount: 1
 azalea:
   shop: natural__p3
-  item: 'Y'
+  item: d
   amount: 1
 flowering_azalea:
   shop: natural__p3
-  item: Z
+  item: e
   amount: 1
 brown_mushroom:
   shop: natural__p3
-  item: a
+  item: g
   amount: 1
 red_mushroom:
   shop: natural__p3
-  item: b
+  item: h
+  amount: 1
+shelf_mushroom:
+  shop: natural__p3
+  item: i
   amount: 1
 crimson_fungus:
   shop: natural__p3
-  item: c
+  item: j
   amount: 1
 warped_fungus:
   shop: natural__p3
-  item: d
+  item: k
   amount: 1
 short_grass:
   shop: natural__p3
-  item: e
+  item: l
   amount: 1
 fern:
   shop: natural__p3
-  item: g
+  item: m
   amount: 1
 short_dry_grass:
   shop: natural__p3
-  item: h
+  item: 'n'
   amount: 1
 bush:
   shop: natural__p3
-  item: i
+  item: o
+  amount: 1
+red_shrub:
+  shop: natural__p3
+  item: p
   amount: 1
 dead_bush:
   shop: natural__p3
-  item: j
+  item: q
   amount: 1
 dandelion:
   shop: natural__p3
-  item: k
+  item: r
   amount: 1
 poppy:
   shop: natural__p3
-  item: l
+  item: t
   amount: 1
 blue_orchid:
   shop: natural__p3
-  item: m
+  item: u
   amount: 1
 allium:
-  shop: natural__p3
-  item: 'n'
+  shop: natural__p4
+  item: A
   amount: 1
 azure_bluet:
-  shop: natural__p3
-  item: o
+  shop: natural__p4
+  item: B
   amount: 1
 red_tulip:
-  shop: natural__p3
-  item: p
+  shop: natural__p4
+  item: C
   amount: 1
 orange_tulip:
-  shop: natural__p3
-  item: q
+  shop: natural__p4
+  item: D
   amount: 1
 white_tulip:
-  shop: natural__p3
-  item: r
+  shop: natural__p4
+  item: E
   amount: 1
 pink_tulip:
-  shop: natural__p3
-  item: t
+  shop: natural__p4
+  item: F
   amount: 1
 oxeye_daisy:
-  shop: natural__p3
-  item: u
+  shop: natural__p4
+  item: G
   amount: 1
 cornflower:
   shop: natural__p4
-  item: A
+  item: H
   amount: 1
 lily_of_the_valley:
   shop: natural__p4
-  item: B
+  item: I
   amount: 1
 torchflower:
   shop: natural__p4
-  item: C
+  item: J
   amount: 1
 cactus_flower:
   shop: natural__p4
-  item: D
+  item: K
   amount: 1
 closed_eyeblossom:
   shop: natural__p4
-  item: E
+  item: L
   amount: 1
 open_eyeblossom:
   shop: natural__p4
-  item: F
+  item: M
   amount: 1
 wither_rose:
   shop: natural__p4
-  item: G
+  item: 'N'
   amount: 1
 pink_petals:
   shop: natural__p4
-  item: H
+  item: O
   amount: 1
 wildflowers:
   shop: natural__p4
-  item: I
+  item: P
   amount: 1
 leaf_litter:
   shop: natural__p4
-  item: J
+  item: Q
   amount: 1
 spore_blossom:
   shop: natural__p4
-  item: K
+  item: R
   amount: 1
 firefly_bush:
   shop: natural__p4
-  item: L
+  item: S
   amount: 1
 bamboo:
   shop: natural__p4
-  item: M
+  item: T
   amount: 1
 sugar_cane:
   shop: natural__p4
-  item: 'N'
+  item: U
   amount: 1
 cactus:
   shop: natural__p4
-  item: O
-  amount: 1
-crimson_roots:
-  shop: natural__p4
-  item: P
-  amount: 1
-warped_roots:
-  shop: natural__p4
-  item: Q
-  amount: 1
-nether_sprouts:
-  shop: natural__p4
-  item: R
-  amount: 1
-weeping_vines:
-  shop: natural__p4
-  item: S
-  amount: 1
-twisting_vines:
-  shop: natural__p4
-  item: T
+  item: V
   amount: 1
 vine:
   shop: natural__p4
-  item: U
-  amount: 1
-large_fern:
-  shop: natural__p4
-  item: V
-  amount: 1
-tall_dry_grass:
-  shop: natural__p4
   item: W
-  amount: 1
-sunflower:
-  shop: natural__p4
-  item: X
-  amount: 1
-lilac:
-  shop: natural__p4
-  item: 'Y'
-  amount: 1
-rose_bush:
-  shop: natural__p4
-  item: Z
-  amount: 1
-peony:
-  shop: natural__p4
-  item: a
-  amount: 1
-pitcher_plant:
-  shop: natural__p4
-  item: b
-  amount: 1
-big_dripleaf:
-  shop: natural__p4
-  item: c
-  amount: 1
-small_dripleaf:
-  shop: natural__p4
-  item: d
-  amount: 1
-chorus_flower:
-  shop: natural__p4
-  item: e
   amount: 1
 hanging_roots:
   shop: natural__p4
+  item: 'Y'
+  amount: 1
+large_fern:
+  shop: natural__p4
+  item: Z
+  amount: 1
+tall_dry_grass:
+  shop: natural__p4
+  item: a
+  amount: 1
+sunflower:
+  shop: natural__p4
+  item: b
+  amount: 1
+lilac:
+  shop: natural__p4
+  item: c
+  amount: 1
+rose_bush:
+  shop: natural__p4
+  item: d
+  amount: 1
+peony:
+  shop: natural__p4
+  item: e
+  amount: 1
+pitcher_plant:
+  shop: natural__p4
+  item: g
+  amount: 1
+big_dripleaf:
+  shop: natural__p4
   item: h
+  amount: 1
+small_dripleaf:
+  shop: natural__p4
+  item: i
+  amount: 1
+crimson_roots:
+  shop: natural__p4
+  item: j
+  amount: 1
+warped_roots:
+  shop: natural__p4
+  item: k
+  amount: 1
+nether_sprouts:
+  shop: natural__p4
+  item: l
+  amount: 1
+weeping_vines:
+  shop: natural__p4
+  item: m
+  amount: 1
+twisting_vines:
+  shop: natural__p4
+  item: 'n'
+  amount: 1
+chorus_flower:
+  shop: natural__p4
+  item: o
   amount: 1
 turtle_egg:
   shop: natural__p4
-  item: i
+  item: p
   amount: 1
 sniffer_egg:
   shop: natural__p4
-  item: j
+  item: q
   amount: 1
 dried_ghast:
   shop: natural__p4
-  item: k
+  item: r
   amount: 1
 wheat_seeds:
   shop: natural__p4
-  item: l
+  item: t
   amount: 1
 cocoa_beans:
   shop: natural__p4
-  item: m
+  item: u
   amount: 1
 pumpkin_seeds:
-  shop: natural__p4
-  item: 'n'
+  shop: natural__p5
+  item: A
   amount: 1
 melon_seeds:
-  shop: natural__p4
-  item: o
-  amount: 1
-beetroot_seeds:
-  shop: natural__p4
-  item: p
-  amount: 1
-torchflower_seeds:
-  shop: natural__p4
-  item: q
-  amount: 1
-pitcher_pod:
-  shop: natural__p4
-  item: r
-  amount: 1
-lily_pad:
   shop: natural__p5
   item: B
   amount: 1
-seagrass:
+beetroot_seeds:
   shop: natural__p5
   item: C
   amount: 1
-sea_pickle:
+torchflower_seeds:
   shop: natural__p5
   item: D
   amount: 1
-kelp:
+pitcher_pod:
   shop: natural__p5
   item: E
   amount: 1
-dried_kelp_block:
-  shop: natural__p5
-  item: F
-  amount: 1
-tube_coral_block:
-  shop: natural__p5
-  item: G
-  amount: 1
-brain_coral_block:
-  shop: natural__p5
-  item: H
-  amount: 1
-bubble_coral_block:
+lily_pad:
   shop: natural__p5
   item: I
   amount: 1
-fire_coral_block:
+seagrass:
   shop: natural__p5
   item: J
   amount: 1
-horn_coral_block:
+sea_pickle:
   shop: natural__p5
   item: K
   amount: 1
-dead_tube_coral_block:
+kelp:
   shop: natural__p5
   item: L
   amount: 1
-dead_brain_coral_block:
+dried_kelp_block:
   shop: natural__p5
   item: M
   amount: 1
-dead_bubble_coral_block:
+tube_coral_block:
   shop: natural__p5
   item: 'N'
   amount: 1
-dead_fire_coral_block:
+brain_coral_block:
   shop: natural__p5
   item: O
   amount: 1
-dead_horn_coral_block:
+bubble_coral_block:
   shop: natural__p5
   item: P
   amount: 1
-tube_coral:
+fire_coral_block:
   shop: natural__p5
   item: Q
   amount: 1
-brain_coral:
+horn_coral_block:
   shop: natural__p5
   item: R
   amount: 1
-bubble_coral:
+dead_tube_coral_block:
   shop: natural__p5
   item: S
   amount: 1
-fire_coral:
+dead_brain_coral_block:
   shop: natural__p5
   item: T
   amount: 1
-horn_coral:
+dead_bubble_coral_block:
   shop: natural__p5
   item: U
   amount: 1
-dead_tube_coral:
+dead_fire_coral_block:
   shop: natural__p5
   item: V
   amount: 1
-dead_brain_coral:
+dead_horn_coral_block:
   shop: natural__p5
   item: W
   amount: 1
-dead_bubble_coral:
+tube_coral:
   shop: natural__p5
   item: X
   amount: 1
-dead_fire_coral:
+brain_coral:
   shop: natural__p5
   item: 'Y'
   amount: 1
-dead_horn_coral:
+bubble_coral:
   shop: natural__p5
   item: Z
   amount: 1
-tube_coral_fan:
+fire_coral:
   shop: natural__p5
   item: a
   amount: 1
-brain_coral_fan:
+horn_coral:
   shop: natural__p5
   item: b
   amount: 1
-bubble_coral_fan:
+dead_tube_coral:
   shop: natural__p5
   item: c
   amount: 1
-fire_coral_fan:
+dead_brain_coral:
   shop: natural__p5
   item: d
   amount: 1
-horn_coral_fan:
+dead_bubble_coral:
   shop: natural__p5
   item: e
   amount: 1
-dead_tube_coral_fan:
+dead_fire_coral:
   shop: natural__p5
   item: g
   amount: 1
-dead_brain_coral_fan:
+dead_horn_coral:
   shop: natural__p5
   item: h
   amount: 1
-dead_bubble_coral_fan:
+tube_coral_fan:
   shop: natural__p5
   item: i
   amount: 1
-dead_fire_coral_fan:
+brain_coral_fan:
   shop: natural__p5
   item: j
   amount: 1
-dead_horn_coral_fan:
+bubble_coral_fan:
   shop: natural__p5
   item: k
   amount: 1
-sponge:
+fire_coral_fan:
   shop: natural__p5
   item: l
   amount: 1
-wet_sponge:
+horn_coral_fan:
   shop: natural__p5
   item: m
   amount: 1
-melon:
+dead_tube_coral_fan:
   shop: natural__p5
   item: 'n'
   amount: 1
-pumpkin:
+dead_brain_coral_fan:
   shop: natural__p5
   item: o
   amount: 1
-carved_pumpkin:
+dead_bubble_coral_fan:
   shop: natural__p5
   item: p
   amount: 1
-jack_o_lantern:
+dead_fire_coral_fan:
   shop: natural__p5
   item: q
   amount: 1
-hay_block:
+dead_horn_coral_fan:
   shop: natural__p5
   item: r
   amount: 1
-honeycomb_block:
+sponge:
+  shop: natural__p5
+  item: t
+  amount: 1
+wet_sponge:
   shop: natural__p5
   item: u
   amount: 1
-slime_block:
+melon:
   shop: natural__p6
   item: A
   amount: 1
-honey_block:
+pumpkin:
   shop: natural__p6
   item: B
   amount: 1
-resin_block:
+carved_pumpkin:
   shop: natural__p6
   item: C
   amount: 1
-sculk:
+jack_o_lantern:
+  shop: natural__p6
+  item: D
+  amount: 1
+hay_block:
+  shop: natural__p6
+  item: E
+  amount: 1
+honeycomb_block:
   shop: natural__p6
   item: G
   amount: 1
-sculk_vein:
+slime_block:
   shop: natural__p6
   item: H
   amount: 1
-sculk_catalyst:
+honey_block:
   shop: natural__p6
   item: I
   amount: 1
-sculk_shrieker:
+resin_block:
   shop: natural__p6
   item: J
   amount: 1
+sculk:
+  shop: natural__p6
+  item: 'N'
+  amount: 1
+sculk_vein:
+  shop: natural__p6
+  item: O
+  amount: 1
+sculk_catalyst:
+  shop: natural__p6
+  item: P
+  amount: 1
+sculk_shrieker:
+  shop: natural__p6
+  item: Q
+  amount: 1
 sculk_sensor:
   shop: natural__p6
-  item: K
+  item: R
   amount: 1
 cobweb:
   shop: natural__p6
-  item: L
+  item: S
   amount: 1
 repeater:
   shop: redstone
@@ -6433,9 +6810,17 @@ salmon_bucket:
   shop: tools
   item: g
   amount: 1
+tropical_fish_bucket:
+  shop: tools
+  item: h
+  amount: 1
 pufferfish_bucket:
   shop: tools
   item: i
+  amount: 1
+axolotl_bucket:
+  shop: tools
+  item: j
   amount: 1
 tadpole_bucket:
   shop: tools
@@ -6476,6 +6861,10 @@ name_tag:
 lead:
   shop: tools__p2
   item: C
+  amount: 1
+bundle:
+  shop: tools__p2
+  item: D
   amount: 1
 white_bundle:
   shop: tools__p2
@@ -6713,95 +7102,171 @@ pale_oak_chest_boat:
   shop: tools__p3
   item: V
   amount: 1
-bamboo_raft:
+poplar_boat:
   shop: tools__p3
   item: W
   amount: 1
+poplar_chest_boat:
+  shop: tools__p3
+  item: X
+  amount: 1
+bamboo_raft:
+  shop: tools__p3
+  item: 'Y'
+  amount: 1
 music_disc_13:
-  shop: tools__p3
-  item: i
-  amount: 1
-music_disc_cat:
-  shop: tools__p3
-  item: j
-  amount: 1
-music_disc_blocks:
   shop: tools__p3
   item: k
   amount: 1
-music_disc_chirp:
+music_disc_cat:
   shop: tools__p3
   item: l
   amount: 1
-music_disc_far:
+music_disc_blocks:
   shop: tools__p3
   item: m
   amount: 1
-music_disc_mall:
+music_disc_chirp:
   shop: tools__p3
   item: 'n'
   amount: 1
-music_disc_mellohi:
+music_disc_far:
   shop: tools__p3
   item: o
   amount: 1
-music_disc_stal:
+music_disc_mall:
   shop: tools__p3
   item: p
   amount: 1
-music_disc_strad:
+music_disc_mellohi:
   shop: tools__p3
   item: q
   amount: 1
-music_disc_ward:
+music_disc_stal:
   shop: tools__p3
   item: r
   amount: 1
-music_disc_11:
+music_disc_strad:
   shop: tools__p3
   item: t
   amount: 1
-music_disc_creator_music_box:
+music_disc_ward:
   shop: tools__p3
   item: u
   amount: 1
-music_disc_wait:
+music_disc_11:
   shop: tools__p4
   item: A
   amount: 1
-music_disc_creator:
+music_disc_creator_music_box:
   shop: tools__p4
   item: B
   amount: 1
-music_disc_precipice:
+music_disc_wait:
   shop: tools__p4
   item: C
   amount: 1
-music_disc_otherside:
+music_disc_creator:
   shop: tools__p4
   item: D
   amount: 1
-music_disc_relic:
+music_disc_precipice:
   shop: tools__p4
   item: E
   amount: 1
-music_disc_5:
+music_disc_otherside:
   shop: tools__p4
   item: F
   amount: 1
-music_disc_pigstep:
+music_disc_relic:
   shop: tools__p4
   item: G
   amount: 1
-music_disc_tears:
+music_disc_5:
   shop: tools__p4
   item: H
   amount: 1
-music_disc_lava_chicken:
+music_disc_pigstep:
   shop: tools__p4
   item: I
   amount: 1
-music_disc_bounce:
+music_disc_tears:
   shop: tools__p4
   item: J
+  amount: 1
+music_disc_lava_chicken:
+  shop: tools__p4
+  item: K
+  amount: 1
+music_disc_bounce:
+  shop: tools__p4
+  item: L
+  amount: 1
+abandoned_camp_map:
+  shop: tools__p4
+  item: M
+  amount: 1
+buried_ancient_city_map:
+  shop: tools__p4
+  item: 'N'
+  amount: 1
+buried_mineshaft_map:
+  shop: tools__p4
+  item: O
+  amount: 1
+buried_treasure_map:
+  shop: tools__p4
+  item: P
+  amount: 1
+buried_trial_chambers_map:
+  shop: tools__p4
+  item: Q
+  amount: 1
+desert_pyramid_map:
+  shop: tools__p4
+  item: R
+  amount: 1
+desert_village_map:
+  shop: tools__p4
+  item: S
+  amount: 1
+firework_rocket:
+  shop: tools__p4
+  item: T
+  amount: 1
+jungle_pyramid_map:
+  shop: tools__p4
+  item: U
+  amount: 1
+ocean_monument_map:
+  shop: tools__p4
+  item: V
+  amount: 1
+plains_village_map:
+  shop: tools__p4
+  item: W
+  amount: 1
+savanna_village_map:
+  shop: tools__p4
+  item: X
+  amount: 1
+snowy_village_map:
+  shop: tools__p4
+  item: 'Y'
+  amount: 1
+swamp_hut_map:
+  shop: tools__p4
+  item: Z
+  amount: 1
+taiga_village_map:
+  shop: tools__p4
+  item: a
+  amount: 1
+warm_ocean_ruins_map:
+  shop: tools__p4
+  item: b
+  amount: 1
+woodland_mansion_map:
+  shop: tools__p4
+  item: c
   amount: 1

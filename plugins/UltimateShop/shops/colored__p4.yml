@@ -1,7 +1,7 @@
 settings:
   menu: example-shop-menu
   buy-more: true
-  shop-name: '{lang:colored-shop-name} (4/5)'
+  shop-name: '{lang:colored-shop-name} (4/7)'
   hide-message: false
   secret-shop-items: false
   allow-favourite: true
@@ -31,18 +31,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: GRAY_SHULKER_BOX
+        material: ORANGE_CONCRETE_POWDER
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_gray_shulker_box%'
+        amount: '%mcwws.price_buy_orange_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_gray_shulker_box%'
+        amount: '%mcwws.price_sell_orange_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
   B:
@@ -50,18 +50,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: BLACK_SHULKER_BOX
+        material: YELLOW_CONCRETE_POWDER
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_black_shulker_box%'
+        amount: '%mcwws.price_buy_yellow_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_black_shulker_box%'
+        amount: '%mcwws.price_sell_yellow_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
   C:
@@ -69,18 +69,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: BROWN_SHULKER_BOX
+        material: LIME_CONCRETE_POWDER
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_brown_shulker_box%'
+        amount: '%mcwws.price_buy_lime_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_brown_shulker_box%'
+        amount: '%mcwws.price_sell_lime_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
   D:
@@ -88,18 +88,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: RED_SHULKER_BOX
+        material: GREEN_CONCRETE_POWDER
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_red_shulker_box%'
+        amount: '%mcwws.price_buy_green_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_red_shulker_box%'
+        amount: '%mcwws.price_sell_green_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
   E:
@@ -107,18 +107,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: ORANGE_SHULKER_BOX
+        material: CYAN_CONCRETE_POWDER
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_orange_shulker_box%'
+        amount: '%mcwws.price_buy_cyan_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_orange_shulker_box%'
+        amount: '%mcwws.price_sell_cyan_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
   F:
@@ -126,18 +126,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: YELLOW_SHULKER_BOX
+        material: LIGHT_BLUE_CONCRETE_POWDER
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_yellow_shulker_box%'
+        amount: '%mcwws.price_buy_light_blue_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_yellow_shulker_box%'
+        amount: '%mcwws.price_sell_light_blue_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
   G:
@@ -145,18 +145,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: LIME_SHULKER_BOX
+        material: BLUE_CONCRETE_POWDER
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_lime_shulker_box%'
+        amount: '%mcwws.price_buy_blue_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_lime_shulker_box%'
+        amount: '%mcwws.price_sell_blue_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
   H:
@@ -164,18 +164,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: GREEN_SHULKER_BOX
+        material: PURPLE_CONCRETE_POWDER
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_green_shulker_box%'
+        amount: '%mcwws.price_buy_purple_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_green_shulker_box%'
+        amount: '%mcwws.price_sell_purple_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
   I:
@@ -183,18 +183,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: CYAN_SHULKER_BOX
+        material: MAGENTA_CONCRETE_POWDER
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_cyan_shulker_box%'
+        amount: '%mcwws.price_buy_magenta_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_cyan_shulker_box%'
+        amount: '%mcwws.price_sell_magenta_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
   J:
@@ -202,18 +202,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: LIGHT_BLUE_SHULKER_BOX
+        material: PINK_CONCRETE_POWDER
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_light_blue_shulker_box%'
+        amount: '%mcwws.price_buy_pink_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_light_blue_shulker_box%'
+        amount: '%mcwws.price_sell_pink_concrete_powder%'
         placeholder: '{amount}$'
         start-apply: 0
   K:
@@ -221,18 +221,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: BLUE_SHULKER_BOX
+        material: WHITE_GLAZED_TERRACOTTA
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_blue_shulker_box%'
+        amount: '%mcwws.price_buy_white_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_blue_shulker_box%'
+        amount: '%mcwws.price_sell_white_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
   L:
@@ -240,18 +240,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: PURPLE_SHULKER_BOX
+        material: LIGHT_GRAY_GLAZED_TERRACOTTA
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_purple_shulker_box%'
+        amount: '%mcwws.price_buy_light_gray_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_purple_shulker_box%'
+        amount: '%mcwws.price_sell_light_gray_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
   M:
@@ -259,18 +259,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: MAGENTA_SHULKER_BOX
+        material: GRAY_GLAZED_TERRACOTTA
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_magenta_shulker_box%'
+        amount: '%mcwws.price_buy_gray_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_magenta_shulker_box%'
+        amount: '%mcwws.price_sell_gray_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
   'N':
@@ -278,18 +278,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: PINK_SHULKER_BOX
+        material: BLACK_GLAZED_TERRACOTTA
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_pink_shulker_box%'
+        amount: '%mcwws.price_buy_black_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_pink_shulker_box%'
+        amount: '%mcwws.price_sell_black_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
   O:
@@ -297,18 +297,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: WHITE_BED
+        material: BROWN_GLAZED_TERRACOTTA
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_white_bed%'
+        amount: '%mcwws.price_buy_brown_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_white_bed%'
+        amount: '%mcwws.price_sell_brown_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
   P:
@@ -316,18 +316,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: LIGHT_GRAY_BED
+        material: RED_GLAZED_TERRACOTTA
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_light_gray_bed%'
+        amount: '%mcwws.price_buy_red_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_light_gray_bed%'
+        amount: '%mcwws.price_sell_red_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
   Q:
@@ -335,18 +335,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: GRAY_BED
+        material: ORANGE_GLAZED_TERRACOTTA
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_gray_bed%'
+        amount: '%mcwws.price_buy_orange_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_gray_bed%'
+        amount: '%mcwws.price_sell_orange_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
   R:
@@ -354,18 +354,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: BLACK_BED
+        material: YELLOW_GLAZED_TERRACOTTA
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_black_bed%'
+        amount: '%mcwws.price_buy_yellow_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_black_bed%'
+        amount: '%mcwws.price_sell_yellow_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
   S:
@@ -373,18 +373,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: BROWN_BED
+        material: LIME_GLAZED_TERRACOTTA
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_brown_bed%'
+        amount: '%mcwws.price_buy_lime_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_brown_bed%'
+        amount: '%mcwws.price_sell_lime_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
   T:
@@ -392,18 +392,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: RED_BED
+        material: GREEN_GLAZED_TERRACOTTA
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_red_bed%'
+        amount: '%mcwws.price_buy_green_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_red_bed%'
+        amount: '%mcwws.price_sell_green_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
   U:
@@ -411,18 +411,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: ORANGE_BED
+        material: CYAN_GLAZED_TERRACOTTA
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_orange_bed%'
+        amount: '%mcwws.price_buy_cyan_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_orange_bed%'
+        amount: '%mcwws.price_sell_cyan_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
   V:
@@ -430,18 +430,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: YELLOW_BED
+        material: LIGHT_BLUE_GLAZED_TERRACOTTA
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_yellow_bed%'
+        amount: '%mcwws.price_buy_light_blue_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_yellow_bed%'
+        amount: '%mcwws.price_sell_light_blue_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
   W:
@@ -449,18 +449,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: LIME_BED
+        material: BLUE_GLAZED_TERRACOTTA
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_lime_bed%'
+        amount: '%mcwws.price_buy_blue_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_lime_bed%'
+        amount: '%mcwws.price_sell_blue_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
   X:
@@ -468,18 +468,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: GREEN_BED
+        material: PURPLE_GLAZED_TERRACOTTA
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_green_bed%'
+        amount: '%mcwws.price_buy_purple_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_green_bed%'
+        amount: '%mcwws.price_sell_purple_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
   'Y':
@@ -487,18 +487,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: CYAN_BED
+        material: MAGENTA_GLAZED_TERRACOTTA
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_cyan_bed%'
+        amount: '%mcwws.price_buy_magenta_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_cyan_bed%'
+        amount: '%mcwws.price_sell_magenta_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
   Z:
@@ -506,18 +506,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: LIGHT_BLUE_BED
+        material: PINK_GLAZED_TERRACOTTA
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_light_blue_bed%'
+        amount: '%mcwws.price_buy_pink_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_light_blue_bed%'
+        amount: '%mcwws.price_sell_pink_glazed_terracotta%'
         placeholder: '{amount}$'
         start-apply: 0
   a:
@@ -525,18 +525,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: BLUE_BED
+        material: GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_blue_bed%'
+        amount: '%mcwws.price_buy_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_blue_bed%'
+        amount: '%mcwws.price_sell_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   b:
@@ -544,18 +544,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: PURPLE_BED
+        material: TINTED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_purple_bed%'
+        amount: '%mcwws.price_buy_tinted_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_purple_bed%'
+        amount: '%mcwws.price_sell_tinted_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   c:
@@ -563,18 +563,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: MAGENTA_BED
+        material: WHITE_STAINED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_magenta_bed%'
+        amount: '%mcwws.price_buy_white_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_magenta_bed%'
+        amount: '%mcwws.price_sell_white_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   d:
@@ -582,18 +582,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: PINK_BED
+        material: LIGHT_GRAY_STAINED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_pink_bed%'
+        amount: '%mcwws.price_buy_light_gray_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_pink_bed%'
+        amount: '%mcwws.price_sell_light_gray_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   e:
@@ -601,18 +601,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: CANDLE
+        material: GRAY_STAINED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_candle%'
+        amount: '%mcwws.price_buy_gray_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_candle%'
+        amount: '%mcwws.price_sell_gray_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   g:
@@ -620,18 +620,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: WHITE_CANDLE
+        material: BLACK_STAINED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_white_candle%'
+        amount: '%mcwws.price_buy_black_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_white_candle%'
+        amount: '%mcwws.price_sell_black_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   h:
@@ -639,18 +639,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: LIGHT_GRAY_CANDLE
+        material: BROWN_STAINED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_light_gray_candle%'
+        amount: '%mcwws.price_buy_brown_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_light_gray_candle%'
+        amount: '%mcwws.price_sell_brown_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   i:
@@ -658,18 +658,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: GRAY_CANDLE
+        material: RED_STAINED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_gray_candle%'
+        amount: '%mcwws.price_buy_red_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_gray_candle%'
+        amount: '%mcwws.price_sell_red_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   j:
@@ -677,18 +677,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: BLACK_CANDLE
+        material: ORANGE_STAINED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_black_candle%'
+        amount: '%mcwws.price_buy_orange_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_black_candle%'
+        amount: '%mcwws.price_sell_orange_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   k:
@@ -696,18 +696,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: BROWN_CANDLE
+        material: YELLOW_STAINED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_brown_candle%'
+        amount: '%mcwws.price_buy_yellow_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_brown_candle%'
+        amount: '%mcwws.price_sell_yellow_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   l:
@@ -715,18 +715,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: RED_CANDLE
+        material: LIME_STAINED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_red_candle%'
+        amount: '%mcwws.price_buy_lime_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_red_candle%'
+        amount: '%mcwws.price_sell_lime_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   m:
@@ -734,18 +734,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: ORANGE_CANDLE
+        material: GREEN_STAINED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_orange_candle%'
+        amount: '%mcwws.price_buy_green_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_orange_candle%'
+        amount: '%mcwws.price_sell_green_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   'n':
@@ -753,18 +753,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: YELLOW_CANDLE
+        material: CYAN_STAINED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_yellow_candle%'
+        amount: '%mcwws.price_buy_cyan_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_yellow_candle%'
+        amount: '%mcwws.price_sell_cyan_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   o:
@@ -772,18 +772,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: LIME_CANDLE
+        material: LIGHT_BLUE_STAINED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_lime_candle%'
+        amount: '%mcwws.price_buy_light_blue_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_lime_candle%'
+        amount: '%mcwws.price_sell_light_blue_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   p:
@@ -791,18 +791,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: GREEN_CANDLE
+        material: BLUE_STAINED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_green_candle%'
+        amount: '%mcwws.price_buy_blue_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_green_candle%'
+        amount: '%mcwws.price_sell_blue_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   q:
@@ -810,18 +810,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: CYAN_CANDLE
+        material: PURPLE_STAINED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_cyan_candle%'
+        amount: '%mcwws.price_buy_purple_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_cyan_candle%'
+        amount: '%mcwws.price_sell_purple_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   r:
@@ -829,18 +829,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: LIGHT_BLUE_CANDLE
+        material: MAGENTA_STAINED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_light_blue_candle%'
+        amount: '%mcwws.price_buy_magenta_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_light_blue_candle%'
+        amount: '%mcwws.price_sell_magenta_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   t:
@@ -848,18 +848,18 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: BLUE_CANDLE
+        material: PINK_STAINED_GLASS
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_blue_candle%'
+        amount: '%mcwws.price_buy_pink_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_blue_candle%'
+        amount: '%mcwws.price_sell_pink_stained_glass%'
         placeholder: '{amount}$'
         start-apply: 0
   u:
@@ -867,17 +867,17 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
-        material: PURPLE_CANDLE
+        material: GLASS_PANE
         amount: 1
     buy-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_buy_purple_candle%'
+        amount: '%mcwws.price_buy_glass_pane%'
         placeholder: '{amount}$'
         start-apply: 0
     sell-prices:
       '1':
         economy-plugin: Vault
-        amount: '%mcwws.price_sell_purple_candle%'
+        amount: '%mcwws.price_sell_glass_pane%'
         placeholder: '{amount}$'
         start-apply: 0

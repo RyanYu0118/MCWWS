@@ -31,6 +31,253 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
+        material: CUT_COPPER_SLAB
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_cut_copper_slab%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_cut_copper_slab%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  B:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: EXPOSED_CUT_COPPER_SLAB
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_exposed_cut_copper_slab%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_exposed_cut_copper_slab%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  C:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: WEATHERED_CUT_COPPER_SLAB
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_weathered_cut_copper_slab%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_weathered_cut_copper_slab%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  D:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: OXIDIZED_CUT_COPPER_SLAB
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_oxidized_cut_copper_slab%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_oxidized_cut_copper_slab%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  E:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: COPPER_BARS
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_copper_bars%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_copper_bars%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  F:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: EXPOSED_COPPER_BARS
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_exposed_copper_bars%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_exposed_copper_bars%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  G:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: WEATHERED_COPPER_BARS
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_weathered_copper_bars%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_weathered_copper_bars%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  H:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: OXIDIZED_COPPER_BARS
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_oxidized_copper_bars%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_oxidized_copper_bars%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  I:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: COPPER_DOOR
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_copper_door%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_copper_door%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  J:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: EXPOSED_COPPER_DOOR
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_exposed_copper_door%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_exposed_copper_door%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  K:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: WEATHERED_COPPER_DOOR
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_weathered_copper_door%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_weathered_copper_door%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  L:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: OXIDIZED_COPPER_DOOR
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_oxidized_copper_door%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_oxidized_copper_door%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  M:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: COPPER_TRAPDOOR
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_copper_trapdoor%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_copper_trapdoor%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  'N':
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
         material: EXPOSED_COPPER_TRAPDOOR
         amount: 1
     buy-prices:
@@ -45,7 +292,7 @@ items:
         amount: '%mcwws.price_sell_exposed_copper_trapdoor%'
         placeholder: '{amount}$'
         start-apply: 0
-  B:
+  O:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -64,7 +311,7 @@ items:
         amount: '%mcwws.price_sell_weathered_copper_trapdoor%'
         placeholder: '{amount}$'
         start-apply: 0
-  C:
+  P:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -83,7 +330,7 @@ items:
         amount: '%mcwws.price_sell_oxidized_copper_trapdoor%'
         placeholder: '{amount}$'
         start-apply: 0
-  D:
+  Q:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -102,7 +349,7 @@ items:
         amount: '%mcwws.price_sell_copper_bulb%'
         placeholder: '{amount}$'
         start-apply: 0
-  E:
+  R:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -121,7 +368,7 @@ items:
         amount: '%mcwws.price_sell_exposed_copper_bulb%'
         placeholder: '{amount}$'
         start-apply: 0
-  F:
+  S:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -140,7 +387,7 @@ items:
         amount: '%mcwws.price_sell_weathered_copper_bulb%'
         placeholder: '{amount}$'
         start-apply: 0
-  G:
+  T:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -159,7 +406,7 @@ items:
         amount: '%mcwws.price_sell_oxidized_copper_bulb%'
         placeholder: '{amount}$'
         start-apply: 0
-  H:
+  U:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -178,7 +425,7 @@ items:
         amount: '%mcwws.price_sell_copper_chain%'
         placeholder: '{amount}$'
         start-apply: 0
-  I:
+  V:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -197,7 +444,7 @@ items:
         amount: '%mcwws.price_sell_exposed_copper_chain%'
         placeholder: '{amount}$'
         start-apply: 0
-  J:
+  W:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -216,7 +463,7 @@ items:
         amount: '%mcwws.price_sell_weathered_copper_chain%'
         placeholder: '{amount}$'
         start-apply: 0
-  K:
+  X:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -235,7 +482,7 @@ items:
         amount: '%mcwws.price_sell_oxidized_copper_chain%'
         placeholder: '{amount}$'
         start-apply: 0
-  L:
+  'Y':
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -254,7 +501,7 @@ items:
         amount: '%mcwws.price_sell_waxed_copper_block%'
         placeholder: '{amount}$'
         start-apply: 0
-  M:
+  Z:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -273,7 +520,7 @@ items:
         amount: '%mcwws.price_sell_waxed_exposed_copper%'
         placeholder: '{amount}$'
         start-apply: 0
-  'N':
+  a:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -292,7 +539,7 @@ items:
         amount: '%mcwws.price_sell_waxed_weathered_copper%'
         placeholder: '{amount}$'
         start-apply: 0
-  O:
+  b:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -311,7 +558,7 @@ items:
         amount: '%mcwws.price_sell_waxed_oxidized_copper%'
         placeholder: '{amount}$'
         start-apply: 0
-  P:
+  c:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -330,7 +577,7 @@ items:
         amount: '%mcwws.price_sell_waxed_chiseled_copper%'
         placeholder: '{amount}$'
         start-apply: 0
-  Q:
+  d:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -349,7 +596,7 @@ items:
         amount: '%mcwws.price_sell_waxed_exposed_chiseled_copper%'
         placeholder: '{amount}$'
         start-apply: 0
-  R:
+  e:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -368,7 +615,7 @@ items:
         amount: '%mcwws.price_sell_waxed_weathered_chiseled_copper%'
         placeholder: '{amount}$'
         start-apply: 0
-  S:
+  g:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -387,7 +634,7 @@ items:
         amount: '%mcwws.price_sell_waxed_oxidized_chiseled_copper%'
         placeholder: '{amount}$'
         start-apply: 0
-  T:
+  h:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -406,7 +653,7 @@ items:
         amount: '%mcwws.price_sell_waxed_copper_grate%'
         placeholder: '{amount}$'
         start-apply: 0
-  U:
+  i:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -425,7 +672,7 @@ items:
         amount: '%mcwws.price_sell_waxed_exposed_copper_grate%'
         placeholder: '{amount}$'
         start-apply: 0
-  V:
+  j:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -444,7 +691,7 @@ items:
         amount: '%mcwws.price_sell_waxed_weathered_copper_grate%'
         placeholder: '{amount}$'
         start-apply: 0
-  W:
+  k:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -463,7 +710,7 @@ items:
         amount: '%mcwws.price_sell_waxed_oxidized_copper_grate%'
         placeholder: '{amount}$'
         start-apply: 0
-  X:
+  l:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -482,7 +729,7 @@ items:
         amount: '%mcwws.price_sell_waxed_cut_copper%'
         placeholder: '{amount}$'
         start-apply: 0
-  'Y':
+  m:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -501,7 +748,7 @@ items:
         amount: '%mcwws.price_sell_waxed_exposed_cut_copper%'
         placeholder: '{amount}$'
         start-apply: 0
-  Z:
+  'n':
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -520,7 +767,7 @@ items:
         amount: '%mcwws.price_sell_waxed_weathered_cut_copper%'
         placeholder: '{amount}$'
         start-apply: 0
-  a:
+  o:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -539,7 +786,7 @@ items:
         amount: '%mcwws.price_sell_waxed_oxidized_cut_copper%'
         placeholder: '{amount}$'
         start-apply: 0
-  b:
+  p:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -558,7 +805,7 @@ items:
         amount: '%mcwws.price_sell_waxed_cut_copper_stairs%'
         placeholder: '{amount}$'
         start-apply: 0
-  c:
+  q:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -577,7 +824,7 @@ items:
         amount: '%mcwws.price_sell_waxed_exposed_cut_copper_stairs%'
         placeholder: '{amount}$'
         start-apply: 0
-  d:
+  r:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -596,7 +843,7 @@ items:
         amount: '%mcwws.price_sell_waxed_weathered_cut_copper_stairs%'
         placeholder: '{amount}$'
         start-apply: 0
-  e:
+  t:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -615,7 +862,7 @@ items:
         amount: '%mcwws.price_sell_waxed_oxidized_cut_copper_stairs%'
         placeholder: '{amount}$'
         start-apply: 0
-  g:
+  u:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -632,252 +879,5 @@ items:
       '1':
         economy-plugin: Vault
         amount: '%mcwws.price_sell_waxed_cut_copper_slab%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  h:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: WAXED_EXPOSED_CUT_COPPER_SLAB
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_waxed_exposed_cut_copper_slab%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_waxed_exposed_cut_copper_slab%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  i:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: WAXED_WEATHERED_CUT_COPPER_SLAB
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_waxed_weathered_cut_copper_slab%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_waxed_weathered_cut_copper_slab%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  j:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: WAXED_OXIDIZED_CUT_COPPER_SLAB
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_waxed_oxidized_cut_copper_slab%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_waxed_oxidized_cut_copper_slab%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  k:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: WAXED_COPPER_BARS
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_waxed_copper_bars%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_waxed_copper_bars%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  l:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: WAXED_EXPOSED_COPPER_BARS
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_waxed_exposed_copper_bars%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_waxed_exposed_copper_bars%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  m:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: WAXED_WEATHERED_COPPER_BARS
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_waxed_weathered_copper_bars%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_waxed_weathered_copper_bars%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  'n':
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: WAXED_OXIDIZED_COPPER_BARS
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_waxed_oxidized_copper_bars%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_waxed_oxidized_copper_bars%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  o:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: WAXED_COPPER_DOOR
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_waxed_copper_door%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_waxed_copper_door%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  p:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: WAXED_EXPOSED_COPPER_DOOR
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_waxed_exposed_copper_door%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_waxed_exposed_copper_door%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  q:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: WAXED_WEATHERED_COPPER_DOOR
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_waxed_weathered_copper_door%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_waxed_weathered_copper_door%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  r:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: WAXED_OXIDIZED_COPPER_DOOR
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_waxed_oxidized_copper_door%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_waxed_oxidized_copper_door%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  t:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: WAXED_COPPER_TRAPDOOR
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_waxed_copper_trapdoor%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_waxed_copper_trapdoor%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  u:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: WAXED_EXPOSED_COPPER_TRAPDOOR
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_waxed_exposed_copper_trapdoor%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_waxed_exposed_copper_trapdoor%'
         placeholder: '{amount}$'
         start-apply: 0

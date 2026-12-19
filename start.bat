@@ -24,5 +24,5 @@ if not defined PAPER_JAR (
 
 echo Using jar: %PAPER_JAR%
 set "ENGINE_AGENT="
-if exist "tools/mcwws-engine-view/build/MCWWS_EngineTicks-1.0.0.jar" set "ENGINE_AGENT=-javaagent:tools/mcwws-engine-view/build/MCWWS_EngineTicks-1.0.0.jar"
+if exist "tools/mcwws-engine-view/build/MCWWS_EngineTicks-1.1.0.jar" set "ENGINE_AGENT=-javaagent:tools/mcwws-engine-view/build/MCWWS_EngineTicks-1.1.0.jar"
 start "" javaw %ENGINE_AGENT% -Xms1G -Xmx16G -Dorg.bukkit.plugin.java.LibraryLoader.centralURL=https://maven.aliyun.com/repository/central -jar "%PAPER_JAR%"

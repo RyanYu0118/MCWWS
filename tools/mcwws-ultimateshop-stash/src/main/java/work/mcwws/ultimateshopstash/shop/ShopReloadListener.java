@@ -6,6 +6,7 @@ import org.bukkit.event.Listener;
 import org.bukkit.event.player.PlayerCommandPreprocessEvent;
 import org.bukkit.event.server.ServerCommandEvent;
 import work.mcwws.ultimateshopstash.McwwsUltimateShopStashPlugin;
+import work.mcwws.ultimateshopstash.util.ChineseItemNames;
 
 import java.util.Locale;
 
@@ -20,15 +21,22 @@ public final class ShopReloadListener implements Listener {
     @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
     public void onPlayerCommand(PlayerCommandPreprocessEvent event) {
         if (isShopReload(event.getMessage())) {
-            plugin.getServer().getScheduler().runTaskLater(plugin, () -> plugin.catalog().reload(), 20L);
+            scheduleRefresh();
         }
     }
 
     @EventHandler(priority = EventPriority.MONITOR, ignoreCancelled = true)
     public void onServerCommand(ServerCommandEvent event) {
         if (isShopReload(event.getCommand())) {
-            plugin.getServer().getScheduler().runTaskLater(plugin, () -> plugin.catalog().reload(), 20L);
+            scheduleRefresh();
         }
+    }
+
+    private void scheduleRefresh() {
+        plugin.getServer().getScheduler().runTaskLater(plugin, () -> {
+            ChineseItemNames.reload(plugin);
+            plugin.catalog().reload();
+        }, 20L);
     }
 
     private static boolean isShopReload(String raw) {

@@ -1,6 +1,6 @@
 /**
  * 根据 mcwws/economy/database/items.yml 批量生成 UltimateShop 商店商品。
- * 分类与页内顺序对齐 Java 26.2 原版创造物品栏（见 creative_tabs_26.2.json）。
+ * 按 Java 26.3 原版创造物品栏生成分类和顺序。
  * 用法: node plugins/Skript/scripts/web/scripts/sync-ultimateshop-from-items.js
  */
 const fs = require('fs');
@@ -13,7 +13,7 @@ const SHOPS_DIR = path.join(ROOT, 'plugins', 'UltimateShop', 'shops');
 const MENUS_DIR = path.join(ROOT, 'plugins', 'UltimateShop', 'menus');
 const EXAMPLE_MENU_FILE = path.join(MENUS_DIR, 'example-shop-menu.yml');
 const MAPPING_PATH = path.join(__dirname, '..', 'mcwws', 'ultimateshop_mappings.yml');
-const TABS_JSON = path.join(__dirname, '..', 'mcwws', 'creative_tabs_26.2.json');
+const TABS_JSON = path.join(__dirname, '..', 'mcwws', 'creative_tabs_26.3.json');
 
 const VANILLA_TAB_ORDER = [
     'building',
@@ -87,6 +87,7 @@ function leftoverShopForItem(itemId, category) {
     if (cat === 'enchantments') return 'enchantments';
     if (cat === 'brewing') return 'brewing';
     if (cat === 'mcwws') return 'mcwws';
+    if (id.endsWith('_map')) return 'tools';
     return LEFTOVER_TAB[id] || 'ingredients';
 }
 

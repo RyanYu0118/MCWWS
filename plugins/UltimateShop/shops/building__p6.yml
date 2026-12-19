@@ -31,6 +31,253 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
+        material: POLISHED_DEEPSLATE_WALL
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_polished_deepslate_wall%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_polished_deepslate_wall%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  B:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: DEEPSLATE_BRICKS
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_deepslate_bricks%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_deepslate_bricks%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  C:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: CRACKED_DEEPSLATE_BRICKS
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_cracked_deepslate_bricks%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_cracked_deepslate_bricks%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  D:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: DEEPSLATE_BRICK_STAIRS
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_deepslate_brick_stairs%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_deepslate_brick_stairs%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  E:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: DEEPSLATE_BRICK_SLAB
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_deepslate_brick_slab%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_deepslate_brick_slab%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  F:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: DEEPSLATE_BRICK_WALL
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_deepslate_brick_wall%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_deepslate_brick_wall%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  G:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: DEEPSLATE_TILES
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_deepslate_tiles%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_deepslate_tiles%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  H:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: CRACKED_DEEPSLATE_TILES
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_cracked_deepslate_tiles%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_cracked_deepslate_tiles%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  I:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: DEEPSLATE_TILE_STAIRS
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_deepslate_tile_stairs%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_deepslate_tile_stairs%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  J:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: DEEPSLATE_TILE_SLAB
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_deepslate_tile_slab%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_deepslate_tile_slab%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  K:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: DEEPSLATE_TILE_WALL
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_deepslate_tile_wall%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_deepslate_tile_wall%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  L:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: TUFF
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_tuff%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_tuff%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  M:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: TUFF_STAIRS
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_tuff_stairs%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_tuff_stairs%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  'N':
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
         material: TUFF_SLAB
         amount: 1
     buy-prices:
@@ -45,7 +292,7 @@ items:
         amount: '%mcwws.price_sell_tuff_slab%'
         placeholder: '{amount}$'
         start-apply: 0
-  B:
+  O:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -64,7 +311,7 @@ items:
         amount: '%mcwws.price_sell_tuff_wall%'
         placeholder: '{amount}$'
         start-apply: 0
-  C:
+  P:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -83,7 +330,7 @@ items:
         amount: '%mcwws.price_sell_chiseled_tuff%'
         placeholder: '{amount}$'
         start-apply: 0
-  D:
+  Q:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -102,7 +349,7 @@ items:
         amount: '%mcwws.price_sell_polished_tuff%'
         placeholder: '{amount}$'
         start-apply: 0
-  E:
+  R:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -121,7 +368,7 @@ items:
         amount: '%mcwws.price_sell_polished_tuff_stairs%'
         placeholder: '{amount}$'
         start-apply: 0
-  F:
+  S:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -140,7 +387,7 @@ items:
         amount: '%mcwws.price_sell_polished_tuff_slab%'
         placeholder: '{amount}$'
         start-apply: 0
-  G:
+  T:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -159,7 +406,7 @@ items:
         amount: '%mcwws.price_sell_polished_tuff_wall%'
         placeholder: '{amount}$'
         start-apply: 0
-  H:
+  U:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -178,7 +425,7 @@ items:
         amount: '%mcwws.price_sell_tuff_bricks%'
         placeholder: '{amount}$'
         start-apply: 0
-  I:
+  V:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -197,7 +444,7 @@ items:
         amount: '%mcwws.price_sell_tuff_brick_stairs%'
         placeholder: '{amount}$'
         start-apply: 0
-  J:
+  W:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -216,7 +463,7 @@ items:
         amount: '%mcwws.price_sell_tuff_brick_slab%'
         placeholder: '{amount}$'
         start-apply: 0
-  K:
+  X:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -235,7 +482,7 @@ items:
         amount: '%mcwws.price_sell_tuff_brick_wall%'
         placeholder: '{amount}$'
         start-apply: 0
-  L:
+  'Y':
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -254,7 +501,7 @@ items:
         amount: '%mcwws.price_sell_chiseled_tuff_bricks%'
         placeholder: '{amount}$'
         start-apply: 0
-  M:
+  Z:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -273,7 +520,7 @@ items:
         amount: '%mcwws.price_sell_bricks%'
         placeholder: '{amount}$'
         start-apply: 0
-  'N':
+  a:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -292,7 +539,7 @@ items:
         amount: '%mcwws.price_sell_brick_stairs%'
         placeholder: '{amount}$'
         start-apply: 0
-  O:
+  b:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -311,7 +558,7 @@ items:
         amount: '%mcwws.price_sell_brick_slab%'
         placeholder: '{amount}$'
         start-apply: 0
-  P:
+  c:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -330,7 +577,7 @@ items:
         amount: '%mcwws.price_sell_brick_wall%'
         placeholder: '{amount}$'
         start-apply: 0
-  Q:
+  d:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -349,7 +596,7 @@ items:
         amount: '%mcwws.price_sell_packed_mud%'
         placeholder: '{amount}$'
         start-apply: 0
-  R:
+  e:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -368,7 +615,7 @@ items:
         amount: '%mcwws.price_sell_mud_bricks%'
         placeholder: '{amount}$'
         start-apply: 0
-  S:
+  g:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -387,7 +634,7 @@ items:
         amount: '%mcwws.price_sell_mud_brick_stairs%'
         placeholder: '{amount}$'
         start-apply: 0
-  T:
+  h:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -406,7 +653,7 @@ items:
         amount: '%mcwws.price_sell_mud_brick_slab%'
         placeholder: '{amount}$'
         start-apply: 0
-  U:
+  i:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -425,7 +672,7 @@ items:
         amount: '%mcwws.price_sell_mud_brick_wall%'
         placeholder: '{amount}$'
         start-apply: 0
-  V:
+  j:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -444,7 +691,7 @@ items:
         amount: '%mcwws.price_sell_resin_bricks%'
         placeholder: '{amount}$'
         start-apply: 0
-  W:
+  k:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -463,7 +710,7 @@ items:
         amount: '%mcwws.price_sell_resin_brick_stairs%'
         placeholder: '{amount}$'
         start-apply: 0
-  X:
+  l:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -482,7 +729,7 @@ items:
         amount: '%mcwws.price_sell_resin_brick_slab%'
         placeholder: '{amount}$'
         start-apply: 0
-  'Y':
+  m:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -501,7 +748,7 @@ items:
         amount: '%mcwws.price_sell_resin_brick_wall%'
         placeholder: '{amount}$'
         start-apply: 0
-  Z:
+  'n':
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -520,7 +767,7 @@ items:
         amount: '%mcwws.price_sell_chiseled_resin_bricks%'
         placeholder: '{amount}$'
         start-apply: 0
-  a:
+  o:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -539,7 +786,7 @@ items:
         amount: '%mcwws.price_sell_sandstone%'
         placeholder: '{amount}$'
         start-apply: 0
-  b:
+  p:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -558,7 +805,7 @@ items:
         amount: '%mcwws.price_sell_sandstone_stairs%'
         placeholder: '{amount}$'
         start-apply: 0
-  c:
+  q:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -577,7 +824,7 @@ items:
         amount: '%mcwws.price_sell_sandstone_slab%'
         placeholder: '{amount}$'
         start-apply: 0
-  d:
+  r:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -596,7 +843,7 @@ items:
         amount: '%mcwws.price_sell_sandstone_wall%'
         placeholder: '{amount}$'
         start-apply: 0
-  e:
+  t:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -615,7 +862,7 @@ items:
         amount: '%mcwws.price_sell_chiseled_sandstone%'
         placeholder: '{amount}$'
         start-apply: 0
-  g:
+  u:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -632,252 +879,5 @@ items:
       '1':
         economy-plugin: Vault
         amount: '%mcwws.price_sell_smooth_sandstone%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  h:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: SMOOTH_SANDSTONE_STAIRS
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_smooth_sandstone_stairs%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_smooth_sandstone_stairs%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  i:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: SMOOTH_SANDSTONE_SLAB
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_smooth_sandstone_slab%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_smooth_sandstone_slab%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  j:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: CUT_SANDSTONE
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_cut_sandstone%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_cut_sandstone%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  k:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: RED_SANDSTONE
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_red_sandstone%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_red_sandstone%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  l:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: RED_SANDSTONE_STAIRS
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_red_sandstone_stairs%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_red_sandstone_stairs%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  m:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: RED_SANDSTONE_SLAB
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_red_sandstone_slab%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_red_sandstone_slab%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  'n':
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: RED_SANDSTONE_WALL
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_red_sandstone_wall%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_red_sandstone_wall%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  o:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: CHISELED_RED_SANDSTONE
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_chiseled_red_sandstone%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_chiseled_red_sandstone%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  p:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: SMOOTH_RED_SANDSTONE
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_smooth_red_sandstone%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_smooth_red_sandstone%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  q:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: SMOOTH_RED_SANDSTONE_STAIRS
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_smooth_red_sandstone_stairs%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_smooth_red_sandstone_stairs%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  r:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: SMOOTH_RED_SANDSTONE_SLAB
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_smooth_red_sandstone_slab%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_smooth_red_sandstone_slab%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  t:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: CUT_RED_SANDSTONE
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_cut_red_sandstone%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_cut_red_sandstone%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  u:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: CUT_RED_SANDSTONE_SLAB
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_cut_red_sandstone_slab%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_cut_red_sandstone_slab%'
         placeholder: '{amount}$'
         start-apply: 0

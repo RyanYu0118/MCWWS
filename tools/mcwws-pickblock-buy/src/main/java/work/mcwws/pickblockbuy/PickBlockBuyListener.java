@@ -1,5 +1,6 @@
 package work.mcwws.pickblockbuy;
 
+import cn.superiormc.ultimateshop.managers.ConfigManager;
 import io.papermc.paper.event.player.PlayerPickBlockEvent;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.NamedTextColor;
@@ -87,21 +88,29 @@ public final class PickBlockBuyListener implements Listener {
     }
 
     private void executePurchase(Player player, ShopOffer offer) {
-        MainHandPreparer.Outcome prep = handPreparer.prepare(player);
-        if (prep == MainHandPreparer.Outcome.FAILED_NO_SPACE) {
-            sendConfigured(player, "messages.no-space", NamedTextColor.RED);
-            return;
-        }
-        if (prep == MainHandPreparer.Outcome.MOVED_TO_BAGS) {
-            sendConfigured(player, "messages.moved-to-bags", NamedTextColor.YELLOW);
-        }
-
         int amount = Math.max(1, plugin.getConfig().getInt("buy-amount", 64));
         String command = "shop quickbuy " + offer.shopId() + " " + offer.slot() + " " + amount;
         Bukkit.getScheduler().runTask(plugin, () -> {
             if (!player.isOnline()) {
                 return;
             }
+            if (!slotMatches(offer)) {
+                plugin.getLogger().warning("选块购买已拦截错误槽位: " + offer.material()
+                        + " → " + offer.shopId() + "/" + offer.slot());
+                player.sendMessage(plugin.prefixComponent().append(
+                        Component.text("商店商品位置已变化，本次购买已取消。", NamedTextColor.RED)));
+                return;
+            }
+
+            MainHandPreparer.Outcome prep = handPreparer.prepare(player);
+            if (prep == MainHandPreparer.Outcome.FAILED_NO_SPACE) {
+                sendConfigured(player, "messages.no-space", NamedTextColor.RED);
+                return;
+            }
+            if (prep == MainHandPreparer.Outcome.MOVED_TO_BAGS) {
+                sendConfigured(player, "messages.moved-to-bags", NamedTextColor.YELLOW);
+            }
+
             // 购买瞬间禁止仓库把这批货吸走，否则 equipPurchased 找不到物品、主手仍空。
             handPreparer.suppressStashCollect(player, offer.material());
             try {
@@ -127,6 +136,20 @@ public final class PickBlockBuyListener implements Listener {
             player.sendMessage(plugin.prefixComponent().append(
                     LegacyComponentSerializer.legacySection().deserialize(purchased)));
         });
+    }
+
+    private static boolean slotMatches(ShopOffer offer) {
+        var manager = ConfigManager.configManager;
+        var shop = manager == null ? null : manager.getShop(offer.shopId());
+        var item = shop == null ? null : shop.getProduct(offer.slot());
+        var config = item == null ? null : item.getItemConfig();
+        var products = config == null ? null : config.getConfigurationSection("products");
+        if (products == null || products.getKeys(false).size() != 1) {
+            return false;
+        }
+        var product = products.getConfigurationSection(products.getKeys(false).iterator().next());
+        String material = product == null ? null : product.getString("material");
+        return material != null && Material.matchMaterial(material) == offer.material();
     }
 
     private void sendPrompt(Player player, ShopOffer offer) {

@@ -1,17 +1,16 @@
 /**
- * 从 Paper 26.2 映射 jar 反汇编的 CreativeModeTabs 中抽出创造栏物品顺序。
+ * 从 Paper 26.3 映射 jar 反汇编的 CreativeModeTabs 中抽出创造栏物品顺序。
  * 用法: node plugins/Skript/scripts/web/scripts/extract-creative-tabs.js
  *
- * 需要先生成 javap 文本（脚本会在缺失时自动调用 javap）。
+ * 直接反汇编当前版本的 Paper 映射 JAR。
  */
 const fs = require('fs');
 const path = require('path');
 const { spawnSync } = require('child_process');
 
 const ROOT = path.join(__dirname, '..', '..', '..', '..', '..');
-const JAVAP_TXT = path.join(ROOT, 'tools', 'mcwws-ultimateshop-fix', 'creative-tabs-javap.txt');
-const OUT_JSON = path.join(__dirname, '..', 'mcwws', 'creative_tabs_26.2.json');
-const PAPER_JAR = path.join(ROOT, 'versions', '26.2', 'paper-26.2.jar');
+const OUT_JSON = path.join(__dirname, '..', 'mcwws', 'creative_tabs_26.3.json');
+const PAPER_JAR = path.join(ROOT, 'versions', '26.3', 'paper-26.3.jar');
 
 const DYE_GRADIENT = [
     'white', 'light_gray', 'gray', 'black', 'brown', 'red', 'orange', 'yellow',
@@ -25,6 +24,11 @@ const DYE_WOOL_ORDER = [
 
 const COLOR_SUFFIX = {
     WOOL: 'wool',
+    WOOL_STAIRS: 'wool_stairs',
+    WOOL_SLAB: 'wool_slab',
+    CONCRETE_STAIRS: 'concrete_stairs',
+    CONCRETE_SLAB: 'concrete_slab',
+    CUSHION: 'cushion',
     CARPET: 'carpet',
     DYED_TERRACOTTA: 'terracotta',
     CONCRETE: 'concrete',
@@ -69,17 +73,13 @@ const TAB_LAMBDAS = {
     'lambda$bootstrap$33': 'op_blocks'
 };
 
-function ensureJavapDump() {
-    if (fs.existsSync(JAVAP_TXT) && fs.statSync(JAVAP_TXT).size > 10000) {
-        return;
-    }
+function readCreativeTabsBytecode() {
     if (!fs.existsSync(PAPER_JAR)) {
         throw new Error(`找不到 Paper 映射 jar: ${PAPER_JAR}`);
     }
     const javap = process.env.JAVA_HOME
         ? path.join(process.env.JAVA_HOME, 'bin', 'javap.exe')
         : 'javap';
-    fs.mkdirSync(path.dirname(JAVAP_TXT), { recursive: true });
     const result = spawnSync(
         javap,
         ['-c', '-p', '-classpath', PAPER_JAR, 'net.minecraft.world.item.CreativeModeTabs'],
@@ -88,7 +88,7 @@ function ensureJavapDump() {
     if (result.status !== 0) {
         throw new Error(`javap 失败: ${result.stderr || result.stdout}`);
     }
-    fs.writeFileSync(JAVAP_TXT, result.stdout, 'utf8');
+    return result.stdout;
 }
 
 function copperIds(field) {
@@ -120,7 +120,6 @@ function parseMethods(text) {
     const methods = {};
     let current = null;
     let buf = [];
-    const startRe = /^  (?:private|public|static|protected).+ (\S+)\(/;
     for (const line of text.split(/\r?\n/)) {
         const start = line.match(/^  (private|public) static .+ (lambda\$bootstrap\$\d+)\(/);
         if (start) {
@@ -266,8 +265,7 @@ function uniqueKeepOrder(ids) {
 }
 
 function main() {
-    ensureJavapDump();
-    const text = fs.readFileSync(JAVAP_TXT, 'utf8');
+    const text = readCreativeTabsBytecode();
     const methods = parseMethods(text);
     const tabs = {};
     Object.keys(TAB_LAMBDAS).forEach((lambda) => {
@@ -280,7 +278,7 @@ function main() {
     });
 
     const doc = {
-        version: '26.2',
+        version: '26.3',
         source: 'net.minecraft.world.item.CreativeModeTabs (Paper mapped jar)',
         dyeGradient: DYE_GRADIENT,
         tabs

@@ -1,4 +1,6 @@
-package work.mcwws.engine;
+package work.mcwws.engine.mixin;
+
+import work.mcwws.engine.EngineView;
 
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -12,3 +14,4 @@ abstract class SectionMixin {
         if (y >= 20 && EngineView.hideHighSections()) ci.cancel();
     }
 }
+

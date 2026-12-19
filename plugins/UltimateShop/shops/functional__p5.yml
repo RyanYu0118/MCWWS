@@ -1,5 +1,5 @@
 settings:
-  menu: shop-menu-functional__p5
+  menu: example-shop-menu
   buy-more: true
   shop-name: '{lang:functional-shop-name} (5/5)'
   hide-message: false
@@ -27,6 +27,82 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
+        material: BROWN_CANDLE
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_brown_candle%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_brown_candle%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  B:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: RED_CANDLE
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_red_candle%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_red_candle%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  C:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: ORANGE_CANDLE
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_orange_candle%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_orange_candle%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  D:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: YELLOW_CANDLE
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_yellow_candle%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_yellow_candle%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  E:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
         material: LIME_CANDLE
         amount: 1
     buy-prices:
@@ -41,7 +117,7 @@ items:
         amount: '%mcwws.price_sell_lime_candle%'
         placeholder: '{amount}$'
         start-apply: 0
-  B:
+  F:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -60,7 +136,7 @@ items:
         amount: '%mcwws.price_sell_green_candle%'
         placeholder: '{amount}$'
         start-apply: 0
-  C:
+  G:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -79,7 +155,7 @@ items:
         amount: '%mcwws.price_sell_cyan_candle%'
         placeholder: '{amount}$'
         start-apply: 0
-  D:
+  H:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -98,7 +174,7 @@ items:
         amount: '%mcwws.price_sell_light_blue_candle%'
         placeholder: '{amount}$'
         start-apply: 0
-  E:
+  I:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -117,7 +193,7 @@ items:
         amount: '%mcwws.price_sell_blue_candle%'
         placeholder: '{amount}$'
         start-apply: 0
-  F:
+  J:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -136,7 +212,7 @@ items:
         amount: '%mcwws.price_sell_purple_candle%'
         placeholder: '{amount}$'
         start-apply: 0
-  G:
+  K:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -155,7 +231,7 @@ items:
         amount: '%mcwws.price_sell_magenta_candle%'
         placeholder: '{amount}$'
         start-apply: 0
-  H:
+  L:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -174,7 +250,7 @@ items:
         amount: '%mcwws.price_sell_pink_candle%'
         placeholder: '{amount}$'
         start-apply: 0
-  I:
+  M:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -193,7 +269,7 @@ items:
         amount: '%mcwws.price_sell_white_banner%'
         placeholder: '{amount}$'
         start-apply: 0
-  J:
+  'N':
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -212,7 +288,7 @@ items:
         amount: '%mcwws.price_sell_light_gray_banner%'
         placeholder: '{amount}$'
         start-apply: 0
-  K:
+  O:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -231,7 +307,7 @@ items:
         amount: '%mcwws.price_sell_gray_banner%'
         placeholder: '{amount}$'
         start-apply: 0
-  L:
+  P:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -250,7 +326,7 @@ items:
         amount: '%mcwws.price_sell_black_banner%'
         placeholder: '{amount}$'
         start-apply: 0
-  M:
+  Q:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -269,7 +345,7 @@ items:
         amount: '%mcwws.price_sell_brown_banner%'
         placeholder: '{amount}$'
         start-apply: 0
-  'N':
+  R:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -288,7 +364,7 @@ items:
         amount: '%mcwws.price_sell_red_banner%'
         placeholder: '{amount}$'
         start-apply: 0
-  O:
+  S:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -307,7 +383,7 @@ items:
         amount: '%mcwws.price_sell_orange_banner%'
         placeholder: '{amount}$'
         start-apply: 0
-  P:
+  T:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -326,7 +402,7 @@ items:
         amount: '%mcwws.price_sell_yellow_banner%'
         placeholder: '{amount}$'
         start-apply: 0
-  Q:
+  U:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -345,7 +421,7 @@ items:
         amount: '%mcwws.price_sell_lime_banner%'
         placeholder: '{amount}$'
         start-apply: 0
-  R:
+  V:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -364,7 +440,7 @@ items:
         amount: '%mcwws.price_sell_green_banner%'
         placeholder: '{amount}$'
         start-apply: 0
-  S:
+  W:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -383,7 +459,7 @@ items:
         amount: '%mcwws.price_sell_cyan_banner%'
         placeholder: '{amount}$'
         start-apply: 0
-  T:
+  X:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -402,7 +478,7 @@ items:
         amount: '%mcwws.price_sell_light_blue_banner%'
         placeholder: '{amount}$'
         start-apply: 0
-  U:
+  'Y':
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -421,7 +497,7 @@ items:
         amount: '%mcwws.price_sell_blue_banner%'
         placeholder: '{amount}$'
         start-apply: 0
-  V:
+  Z:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -440,7 +516,7 @@ items:
         amount: '%mcwws.price_sell_purple_banner%'
         placeholder: '{amount}$'
         start-apply: 0
-  W:
+  a:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -459,7 +535,7 @@ items:
         amount: '%mcwws.price_sell_magenta_banner%'
         placeholder: '{amount}$'
         start-apply: 0
-  X:
+  b:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -478,7 +554,7 @@ items:
         amount: '%mcwws.price_sell_pink_banner%'
         placeholder: '{amount}$'
         start-apply: 0
-  'Y':
+  c:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -497,7 +573,7 @@ items:
         amount: '%mcwws.price_sell_skeleton_skull%'
         placeholder: '{amount}$'
         start-apply: 0
-  Z:
+  d:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -516,7 +592,7 @@ items:
         amount: '%mcwws.price_sell_wither_skeleton_skull%'
         placeholder: '{amount}$'
         start-apply: 0
-  a:
+  e:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -535,7 +611,7 @@ items:
         amount: '%mcwws.price_sell_zombie_head%'
         placeholder: '{amount}$'
         start-apply: 0
-  b:
+  g:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -554,7 +630,7 @@ items:
         amount: '%mcwws.price_sell_creeper_head%'
         placeholder: '{amount}$'
         start-apply: 0
-  c:
+  h:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -573,7 +649,7 @@ items:
         amount: '%mcwws.price_sell_piglin_head%'
         placeholder: '{amount}$'
         start-apply: 0
-  d:
+  i:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -592,7 +668,7 @@ items:
         amount: '%mcwws.price_sell_dragon_head%'
         placeholder: '{amount}$'
         start-apply: 0
-  e:
+  j:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -611,7 +687,7 @@ items:
         amount: '%mcwws.price_sell_dragon_egg%'
         placeholder: '{amount}$'
         start-apply: 0
-  g:
+  k:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -630,7 +706,7 @@ items:
         amount: '%mcwws.price_sell_ender_eye%'
         placeholder: '{amount}$'
         start-apply: 0
-  h:
+  l:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -649,7 +725,7 @@ items:
         amount: '%mcwws.price_sell_copper_golem_statue%'
         placeholder: '{amount}$'
         start-apply: 0
-  i:
+  m:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -668,7 +744,7 @@ items:
         amount: '%mcwws.price_sell_exposed_copper_golem_statue%'
         placeholder: '{amount}$'
         start-apply: 0
-  j:
+  'n':
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -687,7 +763,7 @@ items:
         amount: '%mcwws.price_sell_weathered_copper_golem_statue%'
         placeholder: '{amount}$'
         start-apply: 0
-  k:
+  o:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -706,7 +782,7 @@ items:
         amount: '%mcwws.price_sell_oxidized_copper_golem_statue%'
         placeholder: '{amount}$'
         start-apply: 0
-  l:
+  p:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -725,7 +801,7 @@ items:
         amount: '%mcwws.price_sell_waxed_copper_golem_statue%'
         placeholder: '{amount}$'
         start-apply: 0
-  m:
+  q:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -744,7 +820,7 @@ items:
         amount: '%mcwws.price_sell_waxed_exposed_copper_golem_statue%'
         placeholder: '{amount}$'
         start-apply: 0
-  'n':
+  r:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -763,7 +839,7 @@ items:
         amount: '%mcwws.price_sell_waxed_weathered_copper_golem_statue%'
         placeholder: '{amount}$'
         start-apply: 0
-  o:
+  t:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -782,7 +858,7 @@ items:
         amount: '%mcwws.price_sell_waxed_oxidized_copper_golem_statue%'
         placeholder: '{amount}$'
         start-apply: 0
-  p:
+  u:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:

@@ -24,15 +24,17 @@ public final class ChineseItemNames {
     public static void reload(McwwsUltimateShopStashPlugin plugin) {
         File file = new File(plugin.getDataFolder().getParentFile(), "UltimateShop/zh_cn.json");
         if (!file.isFile()) {
-            names = Map.of();
             plugin.getLogger().warning("未找到 UltimateShop/zh_cn.json，仓库消息无法显示中文物品名。");
             return;
         }
         try {
-            names = parseFlatJson(Files.readString(file.toPath(), StandardCharsets.UTF_8));
+            Map<String, String> loaded = parseFlatJson(Files.readString(file.toPath(), StandardCharsets.UTF_8));
+            if (loaded.isEmpty()) {
+                throw new IllegalArgumentException("物品名称表为空");
+            }
+            names = Map.copyOf(loaded);
             plugin.getLogger().info("已加载 " + names.size() + " 条中文物品名称。");
-        } catch (Throwable throwable) {
-            names = Map.of();
+        } catch (Exception throwable) {
             plugin.getLogger().log(Level.WARNING, "读取中文物品名称失败。", throwable);
         }
     }
@@ -63,7 +65,7 @@ public final class ChineseItemNames {
                 return translated;
             }
         }
-        return "未知物品";
+        return normalized.isEmpty() ? "未知物品" : normalized;
     }
 
     private static Map<String, String> parseFlatJson(String text) {

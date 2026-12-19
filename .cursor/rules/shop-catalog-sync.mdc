@@ -1,0 +1,15 @@
+---
+description: 新增、删除、重排商店商品时校验材质与槽位并同步交易索引
+globs: ["plugins/UltimateShop/shops/**", "plugins/UltimateShop/menus/**", "plugins/Skript/scripts/web/**", "plugins/Skript/scripts/mcwws/economy/**", "tools/mcwws-pickblock-buy/**", "tools/mcwws-immersive-creative/**", "tools/mcwws-ultimateshop-stash/**", "plugins/UltimateShop/zh_cn.json"]
+alwaysApply: false
+---
+
+# 商店商品变更
+
+- 商品身份用物品 ID。商店页和按钮槽是可变位置，重排后不能复用先前生成的快捷购买指令或缓存。
+- 同步基准价、动态价、选块与网页映射、翻页、中文名称和模型贴图。逐项验证映射所指商品、价格占位符和物品 ID 一致，检查旧槽位会不会指向新商品。
+- 更新服内时先载入经济价表，再重载 UltimateShop、沉浸式创造和生存中键选块。检查三个插件的日志，尤其是选块购买的独立索引。网站下单若保存了槽位，也须核对；已开菜单应重新打开。
+- 重排后抽查至少一个换槽的旧商品和一个新商品，覆盖普通商店买卖、沉浸式创造和中键快捷购买。未实测的部分应明确告知。
+- 重排前检查 UltimateShop 收藏、限购和历史次数是否按商店页与槽位保存。若采用槽位键，先保留旧映射与备份，安排安全迁移，避免旧记录指向新商品。
+- 新商品还要同步 UltimateShop 的 zh_cn.json。重载后确认仓库插件同时加载了新商品目录和新译名表，抽查自动收集提示和聊天取回提示。缺少译名时保留物品 ID，方便排查。
+- 回归案例：安山岩从 building__p5 的 Q 移到 d 后，旧 Q 指向花岗岩楼梯。旧映射应被拒绝，重载后应获得安山岩。

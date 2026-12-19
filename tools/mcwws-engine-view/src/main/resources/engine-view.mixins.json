@@ -1,1 +1,13 @@
-{"required":true,"package":"work.mcwws.engine","client":["SectionMixin"],"injectors":{"defaultRequire":1}}
+{
+  "required": true,
+  "package": "work.mcwws.engine.mixin",
+  "client": [
+    "SectionMixin",
+    "DhTerrainMixin",
+    "BeaconBeamMixin",
+    "DhBeaconBeamMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

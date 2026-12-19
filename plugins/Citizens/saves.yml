@@ -72,8 +72,6 @@ npc:
         textureRaw: ewogICJ0aW1lc3RhbXAiIDogMTY5MTM0Mzk2MTgyMSwKICAicHJvZmlsZUlkIiA6ICI1N2I0MTZlNjJjZGE0MTAzOTRiNzZkNmNkNDA3MjFiOSIsCiAgInByb2ZpbGVOYW1lIiA6ICJSME1CSUVTIiwKICAic2lnbmF0dXJlUmVxdWlyZWQiIDogdHJ1ZSwKICAidGV4dHVyZXMiIDogewogICAgIlNLSU4iIDogewogICAgICAidXJsIiA6ICJodHRwOi8vdGV4dHVyZXMubWluZWNyYWZ0Lm5ldC90ZXh0dXJlL2FmYjcwZTc1YmUyYjBmMDY5NTRmNGUzZDA1YzM1ZDBjNzEwOWI0NzNlNWNkNzNiYzc4MWUyZDk4NjNmNmZjZGMiLAogICAgICAibWV0YWRhdGEiIDogewogICAgICAgICJtb2RlbCIgOiAic2xpbSIKICAgICAgfQogICAgfQogIH0KfQ==
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       owner:
         uuid: d006ba70-4ddc-4b37-b13c-76f190815116
       gravity: {
@@ -94,27 +92,19 @@ npc:
           command: deluxemenu open npc_lore %player_name%
           hand: RIGHT
           player: true
-          npc: false
         - globalcooldown: 120
           command: npc speak &r您好呀~请问需要什么帮助吗？
           hand: RIGHT
-          player: false
-          op: false
-          npc: false
         - delay: 50
           globalcooldown: 120
           command: npc speak &r墙上的信息或许能帮到你哦~
           hand: RIGHT
-          player: false
-          op: false
-          npc: false
         - op: true
           delay: 50
           globalcooldown: 120
           command: gamerule sendCommandFeedback false
           hand: RIGHT
           player: true
-          npc: false
         - op: true
           delay: 50
           globalcooldown: 120
@@ -122,14 +112,10 @@ npc:
             ~ ~ ~ 1 1.2 1
           hand: RIGHT
           player: true
-          npc: false
         - delay: 50
           globalcooldown: 120
           command: npc speak &r与商品/道具类的物品命名时务必遵循文本规范哦~
           hand: RIGHT
-          player: false
-          op: false
-          npc: false
       location:
         bodyYaw: -166.709
         x: -465.6697
@@ -222,27 +208,19 @@ npc:
           command: deluxemenu open npc_miner_stone %player_name%
           hand: RIGHT
           player: true
-          npc: false
         - globalcooldown: 120
           command: npc speak &r您好！请问需要采购物资吗？
           hand: RIGHT
-          player: false
-          op: false
-          npc: false
         - delay: 50
           globalcooldown: 120
           command: npc speak &r我这里有各种各样的石材和石制品！
           hand: RIGHT
-          player: false
-          op: false
-          npc: false
         - op: true
           delay: 50
           globalcooldown: 120
           command: gamerule sendCommandFeedback false
           hand: RIGHT
           player: true
-          npc: false
         - op: true
           delay: 50
           globalcooldown: 120
@@ -250,14 +228,10 @@ npc:
             ~ ~ ~ 1 0.8 1
           hand: RIGHT
           player: true
-          npc: false
         - delay: 50
           globalcooldown: 120
           command: npc speak &r需求量大的话建议放在背包里面！
           hand: RIGHT
-          player: false
-          op: false
-          npc: false
       text:
         text:
         - Hi, I'm <npc>!
@@ -321,13 +295,11 @@ npc:
           command: gamerule sendCommandFeedback false
           hand: RIGHT
           player: true
-          npc: false
         - op: true
           command: playsound minecraft:entity.villager.trade player @a[name=%player_name%]
             ~ ~ ~ 1 0.8 1
           hand: RIGHT
           player: true
-          npc: false
       skinlayers: {
         }
       scoreboardtrait:
@@ -371,8 +343,6 @@ npc:
         world: world
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       skintrait: {
         }
       owner:
@@ -424,11 +394,8 @@ npc:
             edited: false
             lore: §x§D§9§A§2§E§2- 它能将任意物品获得无限耐久！<br>§e消耗性道具
           meta: rO0ABXNyABpvcmcuYnVra2l0LnV0aWwuaW8uV3JhcHBlcvJQR+zxEm8FAgABTAADbWFwdAAPTGphdmEvdXRpbC9NYXA7eHBzcgA1Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVNYXAkU2VyaWFsaXplZEZvcm0AAAAAAAAAAAIAAkwABGtleXN0ABJMamF2YS9sYW5nL09iamVjdDtMAAZ2YWx1ZXNxAH4ABHhwdXIAE1tMamF2YS5sYW5nLk9iamVjdDuQzlifEHMpbAIAAHhwAAAABnQAAj09dAAJbWV0YS10eXBldAAMZGlzcGxheS1uYW1ldAAEbG9yZXQACGVuY2hhbnRzdAAJSXRlbUZsYWdzdXEAfgAGAAAABnQACEl0ZW1NZXRhdAAKVU5TUEVDSUZJQ3QAOHsidGV4dCI6IuawuOaBkueijueJhyIsImNvbG9yIjoiI0NBNEJFMCIsIml0YWxpYyI6ZmFsc2V9c3IAE2phdmEudXRpbC5BcnJheUxpc3R4gdIdmcdhnQMAAUkABHNpemV4cAAAAAJ3BAAAAAJ0AEl7InRleHQiOiItIOWug+iDveWwhuS7u+aEj+eJqeWTgeiOt+W+l+aXoOmZkOiAkOS5he+8gSIsImNvbG9yIjoiI0Q5QTJFMiJ9dAA6eyJ0ZXh0Ijoi5raI6ICX5oCn6YGT5YW3IiwiY29sb3IiOiJ5ZWxsb3ciLCJpdGFsaWMiOmZhbHNlfXhzcgA3Y29tLmdvb2dsZS5jb21tb24uY29sbGVjdC5JbW11dGFibGVCaU1hcCRTZXJpYWxpemVkRm9ybQAAAAAAAAAAAgAAeHEAfgADdXEAfgAGAAAAAXQAF21pbmVjcmFmdDphcXVhX2FmZmluaXR5dXEAfgAGAAAAAXNyABFqYXZhLmxhbmcuSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHAAAAABc3EAfgASAAAAAncEAAAAAnQADUhJREVfRU5DSEFOVFN0ABdISURFX0FERElUSU9OQUxfVE9PTFRJUHg=
-      horsemodifiers:
-        armor:
-          type: ''
-        saddle:
-          type: ''
+      horsemodifiers: {
+        }
       beetrait: {
         }
       scoreboardtrait:
@@ -464,16 +431,14 @@ npc:
         - 360.0
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       woolcolor: BROWN
       location:
-        bodyYaw: 159.37363
+        bodyYaw: -162.3767
         x: -445.5222
         y: 99.0
         z: -486.5301
-        yaw: 159.3736
-        pitch: 11.9324
+        yaw: -162.3767
+        pitch: -7.9079
         worldid: 407ccbed-2f74-4524-be27-8b4371eedfa8
         world: world
       sheeptrait:
@@ -484,7 +449,6 @@ npc:
           command: dm open sheep_brown
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_1
@@ -528,16 +492,14 @@ npc:
         - 360.0
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       woolcolor: GREEN
       location:
-        bodyYaw: 135.16142
+        bodyYaw: 157.57411
         x: -441.3451
         y: 99.0
         z: -486.9891
-        yaw: 135.1614
-        pitch: 17.8283
+        yaw: 157.5741
+        pitch: -8.6193
         worldid: 407ccbed-2f74-4524-be27-8b4371eedfa8
         world: world
       sheeptrait:
@@ -548,7 +510,6 @@ npc:
           command: dm open sheep_green
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_1
@@ -591,8 +552,6 @@ npc:
         - 360.0
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       woolcolor: BLUE
       location:
         bodyYaw: -157.44144
@@ -611,7 +570,6 @@ npc:
           command: dm open sheep_blue
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_0
@@ -657,8 +615,6 @@ npc:
         - 360.0
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       woolcolor: CYAN
       location:
         bodyYaw: -167.70291
@@ -677,7 +633,6 @@ npc:
           command: dm open sheep_cyan
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_0
@@ -723,16 +678,14 @@ npc:
         - 360.0
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       woolcolor: MAGENTA
       location:
-        bodyYaw: 71.73479
+        bodyYaw: -134.01338
         x: -425.5029
         y: 99.0
         z: -486.4966
-        yaw: 71.7348
-        pitch: -1.9674
+        yaw: -134.0134
+        pitch: 20.8285
         worldid: 407ccbed-2f74-4524-be27-8b4371eedfa8
         world: world
       sheeptrait:
@@ -743,7 +696,6 @@ npc:
           command: dm open sheep_magenta
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_1
@@ -788,16 +740,14 @@ npc:
         - 360.0
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       woolcolor: PURPLE
       location:
-        bodyYaw: -156.94432
+        bodyYaw: -155.92653
         x: -421.5488
         y: 99.0
         z: -487.6352
-        yaw: -156.9443
-        pitch: 5.8029
+        yaw: -155.9265
+        pitch: 18.3422
         worldid: 407ccbed-2f74-4524-be27-8b4371eedfa8
         world: world
       sheeptrait:
@@ -808,7 +758,6 @@ npc:
           command: dm open sheep_purple
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_0
@@ -852,16 +801,14 @@ npc:
         - 360.0
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       woolcolor: LIGHT_GRAY
       location:
-        bodyYaw: 153.21011
+        bodyYaw: -34.267693
         x: -417.5152
         y: 99.0
         z: -486.5659
-        yaw: 153.2101
-        pitch: 7.1101
+        yaw: -34.2677
+        pitch: 9.3563
         worldid: 407ccbed-2f74-4524-be27-8b4371eedfa8
         world: world
       sheeptrait:
@@ -872,7 +819,6 @@ npc:
           command: dm open sheep_light_gray
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_0
@@ -917,16 +863,14 @@ npc:
         - 360.0
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       woolcolor: GRAY
       location:
-        bodyYaw: -169.923
+        bodyYaw: 11.373276
         x: -413.4942
         y: 99.0
         z: -486.4422
-        yaw: -169.923
-        pitch: 19.7253
+        yaw: 11.3733
+        pitch: -5.262
         worldid: 407ccbed-2f74-4524-be27-8b4371eedfa8
         world: world
       sheeptrait:
@@ -937,7 +881,6 @@ npc:
           command: dm open sheep_gray
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_0
@@ -981,16 +924,14 @@ npc:
         - 360.0
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       woolcolor: BLACK
       location:
-        bodyYaw: 157.87085
+        bodyYaw: -13.125694
         x: -413.476
         y: 95.0
         z: -488.469
-        yaw: 157.8708
-        pitch: -15.5955
+        yaw: -13.1257
+        pitch: -9.3162
         worldid: 407ccbed-2f74-4524-be27-8b4371eedfa8
         world: world
       sheeptrait:
@@ -1001,7 +942,6 @@ npc:
           command: dm open sheep_black
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_0
@@ -1044,16 +984,14 @@ npc:
         - 360.0
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       woolcolor: RED
       location:
-        bodyYaw: -168.34581
+        bodyYaw: -29.493187
         x: -417.5124
         y: 95.0
         z: -488.6074
-        yaw: -168.3458
-        pitch: -20.735
+        yaw: -29.4932
+        pitch: -8.2467
         worldid: 407ccbed-2f74-4524-be27-8b4371eedfa8
         world: world
       sheeptrait:
@@ -1064,7 +1002,6 @@ npc:
           command: dm open sheep_red
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_0
@@ -1109,16 +1046,14 @@ npc:
         - 360.0
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       woolcolor: LIGHT_BLUE
       location:
-        bodyYaw: -155.52931
+        bodyYaw: -152.76863
         x: -421.5153
         y: 95.0
         z: -488.4551
-        yaw: -155.5293
-        pitch: -13.0648
+        yaw: -152.7686
+        pitch: -2.1314
         worldid: 407ccbed-2f74-4524-be27-8b4371eedfa8
         world: world
       sheeptrait:
@@ -1129,7 +1064,6 @@ npc:
           command: dm open sheep_light_blue
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_1
@@ -1174,16 +1108,14 @@ npc:
         - 360.0
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       woolcolor: LIME
       location:
-        bodyYaw: 137.37561
+        bodyYaw: -136.62575
         x: -425.4958
         y: 95.0
         z: -488.4561
-        yaw: 137.3756
-        pitch: -6.5223
+        yaw: -136.6257
+        pitch: -0.1914
         worldid: 407ccbed-2f74-4524-be27-8b4371eedfa8
         world: world
       sheeptrait:
@@ -1194,7 +1126,6 @@ npc:
           command: dm open sheep_lime
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_1
@@ -1239,16 +1170,14 @@ npc:
         - 360.0
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       woolcolor: PINK
       location:
-        bodyYaw: -172.30698
+        bodyYaw: -156.31488
         x: -445.4528
         y: 95.0
         z: -488.6174
-        yaw: -172.307
-        pitch: -5.7477
+        yaw: -156.3149
+        pitch: -28.2891
         worldid: 407ccbed-2f74-4524-be27-8b4371eedfa8
         world: world
       sheeptrait:
@@ -1259,7 +1188,6 @@ npc:
           command: dm open sheep_pink
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_0
@@ -1305,16 +1233,14 @@ npc:
         - 360.0
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       woolcolor: YELLOW
       location:
-        bodyYaw: 138.2666
+        bodyYaw: -176.7513
         x: -441.4878
         y: 95.0
         z: -488.4374
-        yaw: 138.2666
-        pitch: -7.0187
+        yaw: -176.7513
+        pitch: -29.9757
         worldid: 407ccbed-2f74-4524-be27-8b4371eedfa8
         world: world
       sheeptrait:
@@ -1325,7 +1251,6 @@ npc:
           command: dm open sheep_yellow
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_1
@@ -1368,8 +1293,6 @@ npc:
         - 360.0
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       woolcolor: WHITE
       location:
         bodyYaw: -160.58633
@@ -1388,7 +1311,6 @@ npc:
           command: dm open sheep_white
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_0
@@ -1432,8 +1354,6 @@ npc:
         }
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       woolcolor: ORANGE
       location:
         bodyYaw: 130.48752
@@ -1452,7 +1372,6 @@ npc:
           command: dm open sheep_orange
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_0
@@ -1514,17 +1433,15 @@ npc:
             bottom: 0.0
           text: '&c[&#fe5d3eN&#fe7b3fP&#fe993fC&#feb73f]&#fed53fR&#fef33fa&#e9fe3fi&#cbfe3fn&#adfe3fb&#8ffe3fo&#71fe3fw
             &#53fe3fS&#3ff349h&#3fd567e&#3fb785e&#3f99a3p &#3f7bc1彩&#3f5ddf虹&9羊'
-        default_renderer:
-          type: ''
       gravity: {
         }
       location:
-        bodyYaw: 90.00008
-        x: -429.2253
+        bodyYaw: 90.004395
+        x: -444.0678
         y: 95.0
         z: -496.5
-        yaw: 90.0002
-        pitch: 1.2527
+        yaw: 90.0036
+        pitch: -6.0717
         worldid: 407ccbed-2f74-4524-be27-8b4371eedfa8
         world: world
       sheeptrait: {
@@ -1557,45 +1474,26 @@ npc:
         - command: execute as @e[type=sheep,sort=nearest,limit=1,name=jeb_] at @s
             run tp @s ~ ~5 ~
           hand: LEFT
-          player: false
-          op: false
-          npc: false
         - command: execute as @e[type=sheep,sort=nearest,limit=1,name=jeb_] at @s
             run particle minecraft:firework ~ ~ ~ 0.01 0.01 0.01 0.1 10 force
           hand: LEFT
-          player: false
-          op: false
-          npc: false
         - command: execute as @e[type=sheep,sort=nearest,limit=1,name=jeb_] at @s
             run particle minecraft:firework ~ ~ ~ 0.01 0.01 0.01 0.1 10
           hand: LEFT
-          player: false
-          op: false
-          npc: false
         - command: execute as @e[type=sheep,sort=nearest,limit=1,name=jeb_] at @s
             run effect give @s minecraft:slow_falling infinite
           hand: LEFT
-          player: false
-          op: false
-          npc: false
         - delay: 10
           command: execute as @e[type=sheep,sort=nearest,limit=1,name=jeb_] at @s
             run particle minecraft:firework ~ ~ ~ 0.01 0.01 0.01 0.1 10 force
           hand: LEFT
-          player: false
-          op: false
-          npc: false
         - command: execute as @e[type=sheep,sort=nearest,limit=1,name=jeb_] at @s
             run playsound minecraft:item.firecharge.use ambient @p ~ ~ ~ 1 1 1
           hand: LEFT
-          player: false
-          op: false
-          npc: false
         - op: true
           command: dm open sheep_rainbow
           hand: RIGHT
           player: true
-          npc: false
       scoreboardtrait:
         tags:
         - in.eid_0
@@ -1619,11 +1517,11 @@ npc:
     uuid: e380b167-fc09-4ab0-a45b-654507838b98
     traits:
       location:
-        bodyYaw: -37.649944
+        bodyYaw: -37.151855
         x: -494.3407
         y: 92.0
         z: -482.0284
-        yaw: -37.6499
+        yaw: -37.1519
         pitch: 0.0
         worldid: 407ccbed-2f74-4524-be27-8b4371eedfa8
         world: world
@@ -1740,8 +1638,6 @@ npc:
     traits:
       hologramtrait:
         direction: BOTTOM_UP
-        default_renderer:
-          type: ''
       lookclose:
         enabled: true
         randomPitchRange:

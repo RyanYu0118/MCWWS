@@ -164,6 +164,25 @@ items:
     product-mode: CLASSIC_ALL
     products:
       '1':
+        material: POPLAR_SHELF
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_poplar_shelf%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_poplar_shelf%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  I:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
         material: BAMBOO_SHELF
         amount: 1
     buy-prices:
@@ -178,7 +197,7 @@ items:
         amount: '%mcwws.price_sell_bamboo_shelf%'
         placeholder: '{amount}$'
         start-apply: 0
-  I:
+  J:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -197,7 +216,7 @@ items:
         amount: '%mcwws.price_sell_crimson_shelf%'
         placeholder: '{amount}$'
         start-apply: 0
-  J:
+  K:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -216,7 +235,7 @@ items:
         amount: '%mcwws.price_sell_warped_shelf%'
         placeholder: '{amount}$'
         start-apply: 0
-  K:
+  L:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -235,7 +254,7 @@ items:
         amount: '%mcwws.price_sell_lectern%'
         placeholder: '{amount}$'
         start-apply: 0
-  L:
+  M:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -254,7 +273,7 @@ items:
         amount: '%mcwws.price_sell_tinted_glass%'
         placeholder: '{amount}$'
         start-apply: 0
-  M:
+  'N':
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -273,7 +292,7 @@ items:
         amount: '%mcwws.price_sell_oak_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  'N':
+  O:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -292,7 +311,7 @@ items:
         amount: '%mcwws.price_sell_oak_hanging_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  O:
+  P:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -311,7 +330,7 @@ items:
         amount: '%mcwws.price_sell_spruce_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  P:
+  Q:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -330,7 +349,7 @@ items:
         amount: '%mcwws.price_sell_spruce_hanging_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  Q:
+  R:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -349,7 +368,7 @@ items:
         amount: '%mcwws.price_sell_birch_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  R:
+  S:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -368,7 +387,7 @@ items:
         amount: '%mcwws.price_sell_birch_hanging_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  S:
+  T:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -387,7 +406,7 @@ items:
         amount: '%mcwws.price_sell_jungle_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  T:
+  U:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -406,7 +425,7 @@ items:
         amount: '%mcwws.price_sell_jungle_hanging_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  U:
+  V:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -425,7 +444,7 @@ items:
         amount: '%mcwws.price_sell_acacia_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  V:
+  W:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -444,7 +463,7 @@ items:
         amount: '%mcwws.price_sell_acacia_hanging_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  W:
+  X:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -463,7 +482,7 @@ items:
         amount: '%mcwws.price_sell_dark_oak_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  X:
+  'Y':
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -482,7 +501,7 @@ items:
         amount: '%mcwws.price_sell_dark_oak_hanging_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  'Y':
+  Z:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -501,7 +520,7 @@ items:
         amount: '%mcwws.price_sell_mangrove_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  Z:
+  a:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -520,7 +539,7 @@ items:
         amount: '%mcwws.price_sell_mangrove_hanging_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  a:
+  b:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -539,7 +558,7 @@ items:
         amount: '%mcwws.price_sell_cherry_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  b:
+  c:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -558,7 +577,7 @@ items:
         amount: '%mcwws.price_sell_cherry_hanging_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  c:
+  d:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -577,7 +596,7 @@ items:
         amount: '%mcwws.price_sell_pale_oak_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  d:
+  e:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -596,7 +615,45 @@ items:
         amount: '%mcwws.price_sell_pale_oak_hanging_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  e:
+  g:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: POPLAR_SIGN
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_poplar_sign%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_poplar_sign%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  h:
+    price-mode: CLASSIC_ALL
+    product-mode: CLASSIC_ALL
+    products:
+      '1':
+        material: POPLAR_HANGING_SIGN
+        amount: 1
+    buy-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_buy_poplar_hanging_sign%'
+        placeholder: '{amount}$'
+        start-apply: 0
+    sell-prices:
+      '1':
+        economy-plugin: Vault
+        amount: '%mcwws.price_sell_poplar_hanging_sign%'
+        placeholder: '{amount}$'
+        start-apply: 0
+  i:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -615,7 +672,7 @@ items:
         amount: '%mcwws.price_sell_bamboo_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  g:
+  j:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -634,7 +691,7 @@ items:
         amount: '%mcwws.price_sell_bamboo_hanging_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  h:
+  k:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -653,7 +710,7 @@ items:
         amount: '%mcwws.price_sell_crimson_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  i:
+  l:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -672,7 +729,7 @@ items:
         amount: '%mcwws.price_sell_crimson_hanging_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  j:
+  m:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -691,7 +748,7 @@ items:
         amount: '%mcwws.price_sell_warped_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  k:
+  'n':
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -710,7 +767,7 @@ items:
         amount: '%mcwws.price_sell_warped_hanging_sign%'
         placeholder: '{amount}$'
         start-apply: 0
-  l:
+  o:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -729,7 +786,7 @@ items:
         amount: '%mcwws.price_sell_chest%'
         placeholder: '{amount}$'
         start-apply: 0
-  m:
+  p:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -748,7 +805,7 @@ items:
         amount: '%mcwws.price_sell_copper_chest%'
         placeholder: '{amount}$'
         start-apply: 0
-  'n':
+  q:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -767,7 +824,7 @@ items:
         amount: '%mcwws.price_sell_exposed_copper_chest%'
         placeholder: '{amount}$'
         start-apply: 0
-  o:
+  r:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -786,7 +843,7 @@ items:
         amount: '%mcwws.price_sell_weathered_copper_chest%'
         placeholder: '{amount}$'
         start-apply: 0
-  p:
+  t:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -805,7 +862,7 @@ items:
         amount: '%mcwws.price_sell_oxidized_copper_chest%'
         placeholder: '{amount}$'
         start-apply: 0
-  q:
+  u:
     price-mode: CLASSIC_ALL
     product-mode: CLASSIC_ALL
     products:
@@ -822,62 +879,5 @@ items:
       '1':
         economy-plugin: Vault
         amount: '%mcwws.price_sell_waxed_copper_chest%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  r:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: WAXED_EXPOSED_COPPER_CHEST
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_waxed_exposed_copper_chest%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_waxed_exposed_copper_chest%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  t:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: WAXED_WEATHERED_COPPER_CHEST
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_waxed_weathered_copper_chest%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_waxed_weathered_copper_chest%'
-        placeholder: '{amount}$'
-        start-apply: 0
-  u:
-    price-mode: CLASSIC_ALL
-    product-mode: CLASSIC_ALL
-    products:
-      '1':
-        material: WAXED_OXIDIZED_COPPER_CHEST
-        amount: 1
-    buy-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_buy_waxed_oxidized_copper_chest%'
-        placeholder: '{amount}$'
-        start-apply: 0
-    sell-prices:
-      '1':
-        economy-plugin: Vault
-        amount: '%mcwws.price_sell_waxed_oxidized_copper_chest%'
         placeholder: '{amount}$'
         start-apply: 0

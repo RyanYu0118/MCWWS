@@ -8,7 +8,7 @@ Get-CimInstance Win32_Process -Filter "Name = 'javaw.exe'" | ForEach-Object {
   }
 }
 $argList = @()
-if (Test-Path 'tools/mcwws-engine-view/build/MCWWS_EngineTicks-1.0.0.jar') { $argList += '-javaagent:tools/mcwws-engine-view/build/MCWWS_EngineTicks-1.0.0.jar' }
+if (Test-Path 'tools/mcwws-engine-view/build/MCWWS_EngineTicks-1.1.0.jar') { $argList += '-javaagent:tools/mcwws-engine-view/build/MCWWS_EngineTicks-1.1.0.jar' }
 $argList += @(
   '-Xms1G',
   '-Xmx16G',

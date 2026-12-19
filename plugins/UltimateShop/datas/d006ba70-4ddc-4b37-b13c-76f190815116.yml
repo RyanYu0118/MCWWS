@@ -4,6 +4,11 @@ useTimes:
       sellUseTimes: 1
       totalSellUseTimes: 1
       lastSellTime: '2026-08-30 20:06:03'
+  functional__p3:
+    M:
+      sellUseTimes: 2
+      totalSellUseTimes: 2
+      lastSellTime: '2026-08-14 23:41:00'
   blocks2:
     N:
       buyUseTimes: 1
@@ -18,11 +23,6 @@ useTimes:
       sellUseTimes: 5
       lastBuyTime: '2026-06-26 21:44:32'
       lastSellTime: '2026-07-24 02:25:56'
-  functional__p3:
-    M:
-      sellUseTimes: 2
-      totalSellUseTimes: 2
-      lastSellTime: '2026-08-14 23:41:00'
   building__p7:
     N:
       buyUseTimes: 1
@@ -61,6 +61,14 @@ useTimes:
       sellUseTimes: 1
       totalSellUseTimes: 1
       lastSellTime: '2026-08-20 20:05:55'
+  natural__p6:
+    N:
+      buyUseTimes: 1
+      totalBuyUseTimes: 1
+      sellUseTimes: 2
+      totalSellUseTimes: 2
+      lastBuyTime: '2026-12-19 16:32:02'
+      lastSellTime: '2026-12-19 16:32:07'
   drops__p2:
     N:
       sellUseTimes: 44
@@ -124,6 +132,10 @@ useTimes:
       sellUseTimes: 23
       totalSellUseTimes: 23
       lastSellTime: '2026-08-18 20:00:00'
+    i:
+      buyUseTimes: 64
+      totalBuyUseTimes: 64
+      lastBuyTime: '2026-12-19 17:02:30'
     u:
       buyUseTimes: 1
       totalBuyUseTimes: 1
@@ -166,16 +178,24 @@ useTimes:
       totalBuyUseTimes: 192
       lastBuyTime: '2026-08-17 22:25:26'
     Q:
-      buyUseTimes: 448
-      totalBuyUseTimes: 448
-      lastBuyTime: '2026-12-12 22:30:15'
+      buyUseTimes: 512
+      totalBuyUseTimes: 512
+      lastBuyTime: '2026-12-19 16:37:31'
     S:
-      buyUseTimes: 64
-      totalBuyUseTimes: 64
+      buyUseTimes: 128
+      totalBuyUseTimes: 128
       sellUseTimes: 2
       totalSellUseTimes: 2
-      lastBuyTime: '2026-11-08 23:12:58'
+      lastBuyTime: '2026-12-19 16:37:26'
       lastSellTime: '2026-08-30 20:06:03'
+    V:
+      buyUseTimes: 64
+      totalBuyUseTimes: 64
+      lastBuyTime: '2026-12-19 16:24:34'
+    U:
+      buyUseTimes: 64
+      totalBuyUseTimes: 64
+      lastBuyTime: '2026-12-19 16:24:09'
     i:
       buyUseTimes: 64
       totalBuyUseTimes: 64
@@ -184,6 +204,10 @@ useTimes:
       buyUseTimes: 64
       totalBuyUseTimes: 64
       lastBuyTime: '2026-10-02 00:41:01'
+    d:
+      buyUseTimes: 64
+      totalBuyUseTimes: 64
+      lastBuyTime: '2026-12-19 16:42:28'
     h:
       buyUseTimes: 576
       totalBuyUseTimes: 576
@@ -747,6 +771,10 @@ useTimes:
       totalSellUseTimes: 63
       lastBuyTime: '2026-08-30 22:11:29'
       lastSellTime: '2026-08-30 20:06:03'
+    m:
+      buyUseTimes: 64
+      totalBuyUseTimes: 64
+      lastBuyTime: '2026-12-19 16:59:45'
     W:
       buyUseTimes: 2
       totalBuyUseTimes: 2
@@ -793,11 +821,11 @@ useTimes:
       lastBuyTime: '2026-06-26 22:15:19'
   natural:
     A:
-      buyUseTimes: 384
-      totalBuyUseTimes: 384
+      buyUseTimes: 448
+      totalBuyUseTimes: 448
       sellUseTimes: 10
       totalSellUseTimes: 10
-      lastBuyTime: '2026-10-04 14:30:49'
+      lastBuyTime: '2026-12-19 16:37:16'
       lastSellTime: '2026-08-20 22:42:22'
     D:
       sellUseTimes: 19

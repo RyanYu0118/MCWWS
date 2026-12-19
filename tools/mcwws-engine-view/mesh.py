@@ -1,5 +1,6 @@
 import json
 import struct
+import sys
 from pathlib import Path
 import numpy as np
 
@@ -49,5 +50,5 @@ for axis in range(3):
                     p[axis],p[u],p[v] = edges[axis][h+int(sign>0)],edges[u][i],edges[v][j]
                     faces.extend(struct.pack(">hhh",*p))
 assert 0 < len(faces) < 2000000
-Path("build/classes/engine.bin").write_bytes(faces)
+(Path(sys.argv[1]) / "engine.bin").write_bytes(faces)
 print(len(faces)//28, "quads", len(faces), "bytes")
