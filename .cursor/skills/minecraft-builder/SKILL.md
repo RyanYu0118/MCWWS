@@ -20,6 +20,15 @@ description: >-
 
 细节构图见同目录 `reference-patterns.md`。
 
+## 地形预览与投影验收
+
+需要贴合实测坡度、检查复杂动线或交付可预览的投影时，用 [Minecraft Build Design 2.0.0](https://github.com/yimeng-YM/minecraft-build-design) 的 mcbuild 工具。Windows 本机路径为 `%LOCALAPPDATA%\MCWWS\open-source\minecraft-build-design`，上游提交为 `e6b2b65d83ba28e67d49406579f3bc68749d0db4`。复现本机安装时，对该提交应用同目录的 `mcbuild-anvil-26.3.patch`，让 Anvil 读取器识别本服 26.3 的方块调色板格式。
+
+1. 从服务器存档复制所需区块到独立目录，或用实服只读采样和现有投影采集场地。只在离线副本设计、导出和预览。先核对拟建体积、Residence 和周边道路、河道、建筑等保护对象。
+2. 通过 `python <上游目录>/scripts/mcb.py -p <离线项目目录> <子命令>` 运行 `site`、`analyze`、`design`、`export`、`verify`。为门口、台阶和目的地指定通行检查点，必要时用 `preview` 与 `materials` 生成预览和材料清单。
+3. 上游方块数据库是 Java 1.21.11。原始调色板中工具无法识别的方块，以及未采样的单元，都要按占用未知处理。实际施工前以 BuildBridge 读回的 26.3 方块状态和已确认的保护范围为准。
+4. 默认导出 `portable` 试样，避免把地表快照当成写入清单。实服施工继续走下方已有的开工清单和 BuildBridge／FAWE，保留对应撤销和验收流程。概念图和预览按 `.cursor/rules/concept-art-location.mdc` 存放。
+
 ## 写块通道（唯一默认）
 
 MCP 命名空间：`mcwws-build-bridge`（本机 HTTP `127.0.0.1:8765`）。

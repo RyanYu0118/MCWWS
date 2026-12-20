@@ -1,0 +1,22 @@
+diff --git a/scripts/mcbuild/vendor/atlas/anvil.py b/scripts/mcbuild/vendor/atlas/anvil.py
+index 03b93da..2aaec86 100644
+--- a/scripts/mcbuild/vendor/atlas/anvil.py
++++ b/scripts/mcbuild/vendor/atlas/anvil.py
+@@ -75,7 +75,16 @@ def decode_chunk(nbt) -> Chunk:
+         palette=state.get('palette',sec.get('Palette',[]))
+         table=[]
+         for entry in palette:
+-            name=str(entry['Name']); props={str(k):str(v) for k,v in entry.get('Properties',{}).items()}
++            if isinstance(entry, str):
++                name, properties = entry, {}
++            else:
++                name = entry.get('Name', entry.get('id', entry.get('name', entry.get(''))))
++                properties = entry.get('Properties', entry.get('properties', {}))
++            if not isinstance(name, str) or not name:
++                raise ValueError(f'Unsupported block palette entry: {entry!r}')
++            if ':' not in name:
++                name = f'minecraft:{name}'
++            props = {str(k): str(v) for k, v in properties.items()}
+             key=name+str(sorted(props.items()))
+             if name in AIR: table.append(0); continue
+             if key not in ids:
