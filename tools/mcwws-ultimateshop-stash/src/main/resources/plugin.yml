@@ -9,7 +9,7 @@ description: UltimateShop 本地仓库（替代 UltraDepository），自动吸�
 commands:
   mcwwsstash:
     description: 仓库豁免 / 管理
-    usage: /mcwwsstash return <收集单> | exempt <物品> | migrate
+    usage: /mcwwsstash return <收集单> | exempt <物品> | paintings [样式] | migrate
     aliases: [mstash]
 
 permissions:

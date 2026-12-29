@@ -339,12 +339,13 @@ public final class CreativeSlotListener {
         private BukkitTask task;
     }
 
-    private record Snapshot(ItemStack[] storage, ItemStack[] extra, ItemStack cursor) {
+    private record Snapshot(ItemStack[] storage, ItemStack[] armor, ItemStack[] extra, ItemStack cursor) {
 
         static Snapshot capture(Player player) {
             PlayerInventory inv = player.getInventory();
             return new Snapshot(
                     cloneArray(inv.getStorageContents()),
+                    cloneArray(inv.getArmorContents()),
                     cloneArray(inv.getExtraContents()),
                     cloneOrEmpty(player.getItemOnCursor())
             );
@@ -353,6 +354,7 @@ public final class CreativeSlotListener {
         void restore(Player player) {
             PlayerInventory inv = player.getInventory();
             inv.setStorageContents(cloneArray(storage));
+            inv.setArmorContents(cloneArray(armor));
             inv.setExtraContents(cloneArray(extra));
             player.setItemOnCursor(cloneOrEmpty(cursor));
         }
@@ -360,6 +362,7 @@ public final class CreativeSlotListener {
         Map<Material, Integer> counts() {
             Map<Material, Integer> map = new EnumMap<>(Material.class);
             add(map, storage);
+            add(map, armor);
             add(map, extra);
             add(map, new ItemStack[] { cursor });
             return map;
@@ -381,6 +384,7 @@ public final class CreativeSlotListener {
         private Map<String, Integer> customDataCounts() {
             Map<String, Integer> map = new java.util.HashMap<>();
             tallyCustom(map, storage);
+            tallyCustom(map, armor);
             tallyCustom(map, extra);
             tallyCustom(map, new ItemStack[] { cursor });
             return map;

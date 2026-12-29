@@ -41,6 +41,10 @@ public final class ChineseItemNames {
 
     public static String lookup(String itemKey) {
         String normalized = Messages.normalizeKey(itemKey);
+        if (PaintingVariant.isKey(normalized)) {
+            String style = PaintingVariant.style(normalized);
+            return "画（" + names.getOrDefault("painting.minecraft." + style + ".title", style) + "）";
+        }
         PotionVariant potion = PotionVariant.lookup(normalized);
         if (potion != null) {
             String effect = potion.type().getKey().getKey();

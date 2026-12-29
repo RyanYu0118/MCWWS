@@ -75,6 +75,10 @@ public final class StashStorage {
         return skipped;
     }
 
+    public Map<String, Long> snapshot(UUID uuid) {
+        return getStash(uuid).snapshot();
+    }
+
     private PlayerStash getStash(UUID uuid) {
         return cache.computeIfAbsent(uuid, this::load);
     }

@@ -185,6 +185,13 @@ public final class ItemKeys {
             String key = variant.key();
             return catalog.contains(key) && stack.isSimilar(variant.stack()) ? key : null;
         }
+        if (material == Material.PAINTING) {
+            if (!catalog.contains("painting")) return null;
+            var art = stack.getData(io.papermc.paper.datacomponent.DataComponentTypes.PAINTING_VARIANT);
+            if (art == null) return isVanillaPlain(stack) ? "painting" : null;
+            String key = PaintingVariant.key(art);
+            return key != null && stack.isSimilar(PaintingVariant.stack(key)) ? key : null;
+        }
         if (!isVanillaPlain(stack)) return null;
         String enumName = material.name();
         if (catalog.contains(enumName)) {
@@ -202,6 +209,7 @@ public final class ItemKeys {
         if (stack == null) return true;
         switch (stack.getType()) {
             case POTION, SPLASH_POTION, LINGERING_POTION -> { return false; }
+            case PAINTING -> { return stack.isSimilar(new ItemStack(Material.PAINTING)); }
             case OMINOUS_BOTTLE -> { return stack.isSimilar(new ItemStack(Material.OMINOUS_BOTTLE)); }
             default -> { }
         }

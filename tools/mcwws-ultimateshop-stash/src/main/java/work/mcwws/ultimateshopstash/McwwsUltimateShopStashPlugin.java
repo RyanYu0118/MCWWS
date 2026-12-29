@@ -163,7 +163,9 @@ public final class McwwsUltimateShopStashPlugin extends JavaPlugin {
         if (!hasAutoCollect(player)) {
             return false;
         }
-        if (storage != null && storage.isSkipCollect(player.getUniqueId(), itemKey)) {
+        if (storage != null && (storage.isSkipCollect(player.getUniqueId(), itemKey)
+                || (work.mcwws.ultimateshopstash.util.PaintingVariant.isKey(itemKey)
+                && storage.isSkipCollect(player.getUniqueId(), "painting")))) {
             return false;
         }
         return exemptManager == null || !exemptManager.isExempt(player, itemKey);

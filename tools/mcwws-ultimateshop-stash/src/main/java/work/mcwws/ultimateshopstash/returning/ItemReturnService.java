@@ -3,6 +3,7 @@ package work.mcwws.ultimateshopstash.returning;
 import cat.necko.bags.bag.data.PlayerData;
 import org.bukkit.Material;
 import work.mcwws.ultimateshopstash.util.PotionVariant;
+import work.mcwws.ultimateshopstash.util.PaintingVariant;
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
 import org.bukkit.inventory.PlayerInventory;
@@ -25,7 +26,9 @@ final class ItemReturnService {
 
     ReturnResult returnItems(Player player, String itemKey, long amount) {
         PotionVariant potion = PotionVariant.lookup(itemKey);
-        Material material = potion != null ? potion.bottle() : Material.matchMaterial(itemKey.toUpperCase(Locale.ROOT));
+        boolean styledPainting = PaintingVariant.isKey(itemKey);
+        Material material = styledPainting ? Material.PAINTING
+                : potion != null ? potion.bottle() : Material.matchMaterial(itemKey.toUpperCase(Locale.ROOT));
         if (material == null || amount <= 0) {
             return ReturnResult.failed();
         }
@@ -33,7 +36,10 @@ final class ItemReturnService {
         // Reconstruct a full UltimateShop item (skull texture / Slimefun PDC / lore) when possible.
         ItemStack prototype;
         var objectItem = plugin.catalog().findObjectItem(itemKey);
-        if (potion != null) {
+        if (styledPainting) {
+            prototype = PaintingVariant.stack(itemKey);
+            if (prototype == null) return ReturnResult.failed();
+        } else if (potion != null) {
             prototype = potion.stack();
         } else if (objectItem != null) {
             prototype = ItemKeys.unitStack(objectItem, player);

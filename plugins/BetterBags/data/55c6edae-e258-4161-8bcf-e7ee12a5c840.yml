@@ -123,13 +123,6 @@ items:
     minecraft:damage: '23'
   schema_version: 1
 - DataVersion: 5023
-  id: minecraft:bow
-  count: 1
-  components:
-    minecraft:enchantments: '{"minecraft:power":2}'
-    minecraft:custom_name: '{italic:0b,text:"Bow"}'
-  schema_version: 1
-- DataVersion: 5023
   id: minecraft:tide_armor_trim_smithing_template
   count: 1
   schema_version: 1
@@ -145,12 +138,6 @@ items:
   components:
     minecraft:custom_name: '{extra:[{bold:0b,color:"gold",italic:0b,obfuscated:0b,strikethrough:0b,text:"蜂蜜蜂蜡",underlined:0b}],text:""}'
     minecraft:custom_data: '{PublicBukkitValues:{"slimefun:slimefun_item":"HONEY_COMB"}}'
-  schema_version: 1
-- DataVersion: 5023
-  id: minecraft:tipped_arrow
-  count: 6
-  components:
-    minecraft:potion_contents: '{potion:"minecraft:weakness"}'
   schema_version: 1
 - DataVersion: 5023
   id: minecraft:golden_helmet
@@ -1533,7 +1520,7 @@ items:
   schema_version: 1
 - DataVersion: 5023
   id: minecraft:crafting_table
-  count: 2
+  count: 1
   schema_version: 1
 - DataVersion: 5023
   id: minecraft:spruce_sapling

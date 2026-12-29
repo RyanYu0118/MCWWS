@@ -69,13 +69,21 @@ public final class PendingReturnManager {
             total = receipt.amount();
         }
 
+        if (returnStored(player, itemKey, total)) {
+            for (String matched : matchedTokens) {
+                pending.remove(matched);
+            }
+        }
+    }
+
+    public boolean returnStored(Player player, String itemKey, long total) {
         long stored = plugin.storage().getAmount(player.getUniqueId(), itemKey);
         if (stored < total) {
             if (stored <= 0) {
                 Chat.send(player, plugin.messages(), "return-missing", Map.of(
                         "item", Messages.displayMaterial(itemKey)
                 ));
-                return;
+                return false;
             }
             total = stored;
         }
@@ -83,18 +91,15 @@ public final class PendingReturnManager {
         ItemReturnService.ReturnResult result = returnService.returnItems(player, itemKey, total);
         if (!result.success()) {
             Chat.send(player, plugin.messages(), "return-full", null);
-            return;
+            return false;
         }
 
         if (!plugin.storage().tryRemove(player.getUniqueId(), itemKey, total)) {
             plugin.getLogger().severe("物品已放回玩家容器，但仓库扣除失败: "
                     + player.getName() + " " + itemKey + " x" + total);
-            return;
+            return false;
         }
 
-        for (String matched : matchedTokens) {
-            pending.remove(matched);
-        }
         plugin.exemptManager().grant(player, itemKey);
         Chat.send(player, plugin.messages(), "return-success", Map.of(
                 "item", Messages.displayMaterial(itemKey),
@@ -104,6 +109,7 @@ public final class PendingReturnManager {
                 "betterbags", String.valueOf(result.betterBagsAmount()),
                 "seconds", String.valueOf(plugin.exemptDurationSeconds())
         ));
+        return true;
     }
 
     private void pruneExpired() {

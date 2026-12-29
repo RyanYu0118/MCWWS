@@ -556,6 +556,11 @@ Skript `portable_crafter_place.sk` 在服务端强制拦截违规放置。
 
 工具概要：`list_players` / `get_player_pos` / `get_block`；`set_block` / `fill` / `set_blocks`；`write_undo` / `write_redo` / `write_history`（直写内存历史，与 `//undo` 独立，默认保留约 20 步）；`fawe_pos` / `fawe_set` / `fawe_replace` / `fawe_copy` / `fawe_paste` / `fawe_undo` / `fawe_redo`；`fawe_schem_list` / `fawe_schem_load` / `fawe_schem_paste`；`schem_search` / `schem_info` / `schem_index_status` / `schem_reindex`（本地 Litematica 参考库检索，默认扫 `游戏主体/.minecraft/schematics`，先 `npm run schem:index`）。建造可感知建筑前应先 `schem_search` 找参考再动手。
 
+### 8.1.2 单人世界 AI 建造（测试版）
+
+Java 26.3 玩家可安装 Fabric 模组 **MCWWS_SingleplayerBuilder**。进入未共享的单人世界后，在本机桌面 AI 添加 Streamable HTTP MCP，地址为 `http://127.0.0.1:8766/mcp`。0.2.0 支持 AI 按笔记生成逐格方案，预览坐标范围、材料和覆盖清单，确认后施工。每份通用方案最多 2048 格，玩家可以选择强制覆盖，并撤销当前世界会话的最后一笔施工。旧版 12×3 万圣节石路入口仍可使用。[下载模组](https://github.com/RyanYu0118/MCWWS/releases/download/singleplayer-builder-v0.2.0/MCWWS_SingleplayerBuilder-0.2.0.jar)。构建与连接说明见 [单人建造模组](tools/mcwws-singleplayer-builder/README.md)。
+
+
 ### 8.2 曲线与曲面
 
 **CurveBuilding** 提供曲线/曲面选区与放置辅助，适合道路、拱券、穹顶等自由形态；与 WorldEdit 选区配合使用，改造方块仍走**建筑学 · 物质的改造**计费。
@@ -723,7 +728,7 @@ Skript `portable_crafter_place.sk` 在服务端强制拦截违规放置。
 计费与操作：
 
 - 从分类页**取出**（左键 1 个、右键加减 1 个、中键一组直接进当前主手快捷栏、数字键 1～9 直接塞进对应快捷栏一组）按商店买价扣费，并**加收 100% 秒送费**（合计为买价的 2 倍）。零钱不够则整次操作回退。
-- 底部**生存背包与快捷栏之间**整理物品（含 Shift 快速移动）**不计费**，只挪自己已有的东西。
+- 在**生存背包、快捷栏和防具栏之间**整理已有物品（包括 Shift 快速移动和穿脱防具）**不计费**。
 - 把物品放回**分类页**按商店卖价回收入账（不能卖的会退回，不会凭空消失）。
 - **❌ 销毁格已禁用**：把物品放上去会退回它被拿出的那个背包槽；来自分类页、还没放进背包的则留在光标上。
 - 附魔装备、Slimefun 物品等带数据的特殊物品不能在创造栏买卖，操作会整次退回。 仅带原版样式的画可以放回分类页，按画的商店卖价回收（待服务器重启后生效）。
@@ -739,6 +744,14 @@ Skript `portable_crafter_place.sk` 在服务端强制拦截违规放置。
 购买 `**ultradepository.*` 时效权限**后，符合条件的拾取/掉落进入**本地统一仓库**；聊天提示可点「返回至背包」，一次取回**最近 1 分钟内**入库的该种物品（不必逐条点），空间不足则整批留存；返回后 **1 分钟内**该物不再自动入库。商店内对该商品按 **Ctrl+丢弃键** 可持久关闭或重新开启自动吸取。入库提示音为轻声，连续入库时约每 0.8 秒最多响一次。
 
 自动收集和聊天取回提示会显示具体物品名。仓库插件更新后，商店重载会同时刷新中文名称，缺少译名时显示物品 ID。
+
+带原版样式的画按样式分别入库，与随机样式的普通画分开。可点击聊天提示按原样取回，也可随时查看仓库里的画作和样式 ID。
+
+```text
+/mcwwsstash paintings
+```
+
+在命令末尾加上列表里的样式 ID，即可取回该样式最多 64 幅。附有额外自定义数据的画由玩家正常拾取。
 
 酿造商店收录的原版药水按药效、时长、等级和瓶型分别入库。点击夜视药水的「返回至背包」只会取回同款夜视药水。带额外自定义效果的药水和无法原样还原的灾厄之瓶由玩家正常拾取。
 

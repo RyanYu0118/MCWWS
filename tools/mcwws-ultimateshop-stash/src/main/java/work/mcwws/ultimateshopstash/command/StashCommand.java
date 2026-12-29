@@ -9,6 +9,7 @@ import work.mcwws.ultimateshopstash.McwwsUltimateShopStashPlugin;
 import work.mcwws.ultimateshopstash.migrate.UltraDepositoryMigrator;
 import work.mcwws.ultimateshopstash.util.Chat;
 import work.mcwws.ultimateshopstash.util.Messages;
+import work.mcwws.ultimateshopstash.util.PaintingVariant;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -29,6 +30,28 @@ public final class StashCommand implements CommandExecutor, TabCompleter {
             return false;
         }
         String sub = args[0].toLowerCase(Locale.ROOT);
+        if ("paintings".equals(sub)) {
+            if (!(sender instanceof Player player)) return true;
+            if (args.length == 1) {
+                var entries = plugin.storage().snapshot(player.getUniqueId()).entrySet().stream()
+                        .filter(entry -> PaintingVariant.isKey(entry.getKey()))
+                        .sorted(Map.Entry.comparingByKey()).toList();
+                if (entries.isEmpty()) {
+                    player.sendMessage("仓库里没有指定样式的画。");
+                } else {
+                    player.sendMessage("仓库画作（输入样式 ID 取回，每次最多 64 幅）");
+                    for (var entry : entries) {
+                        player.sendMessage(Messages.displayMaterial(entry.getKey()) + " ×" + entry.getValue()
+                                + "  " + PaintingVariant.style(entry.getKey()));
+                    }
+                }
+                return true;
+            }
+            String style = Messages.normalizeKey(args[1]);
+            if (!style.matches("[a-z0-9_]+") || args.length > 2) return false;
+            plugin.pendingReturns().returnStored(player, "painting/" + style, 64);
+            return true;
+        }
         if ("return".equals(sub)) {
             if (!(sender instanceof Player player) || args.length < 2) {
                 return true;
@@ -82,6 +105,9 @@ public final class StashCommand implements CommandExecutor, TabCompleter {
     public List<String> onTabComplete(CommandSender sender, Command command, String alias, String[] args) {
         if (args.length == 1) {
             List<String> out = new ArrayList<>();
+            if ("paintings".startsWith(args[0].toLowerCase(Locale.ROOT))) {
+                out.add("paintings");
+            }
             if ("exempt".startsWith(args[0].toLowerCase(Locale.ROOT))) {
                 out.add("exempt");
             }
@@ -94,6 +120,12 @@ public final class StashCommand implements CommandExecutor, TabCompleter {
                 }
             }
             return out;
+        }
+        if (args.length == 2 && "paintings".equalsIgnoreCase(args[0]) && sender instanceof Player player) {
+            String prefix = args[1].toLowerCase(Locale.ROOT);
+            return plugin.storage().snapshot(player.getUniqueId()).keySet().stream()
+                    .filter(PaintingVariant::isKey).map(PaintingVariant::style)
+                    .filter(style -> style.startsWith(prefix)).sorted().toList();
         }
         if (args.length == 2 && "exempt".equalsIgnoreCase(args[0]) && sender instanceof Player) {
             List<String> out = new ArrayList<>();
