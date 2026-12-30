@@ -114,11 +114,11 @@ mindmap
 ```
 
 1. **备份与裁切。** 以停服时取得的一致备份为输入。从仓库根目录执行 `python scripts/prepare-bluemap-surface.py D:/BlueMapSurface/20261119 --source D:/Backups/world --workers 8`（依赖 Python 的 `nbtlib` 和 JDK 25）。目标目录须不存在。`--workers` 只并行扫描；可用 `--region r.0.0.mca` 试跑，但不要把局部副本接入线上。脚本只在工作副本中移除 Y≥320 的方块、旧光照和高度图。
-2. **临时 Paper 重算光照。** 脚本自动启动只监听本机的临时实例，让它重算天空光和方块光。这个实例只操作工作副本，不依赖正式服在线，也不需要手动开副本服。区块按区域分批，每轮正常保存退出后写检查点。若完整裁切后中断，可对同一目标目录和源备份加 `--resume-light` 继续；`--light-batch-size` 可缩小每轮规模。光照到 100% 后还可能需要核对区域；成功写出 `surface-manifest.json` 才算基线完成。
-3. **正式服 BlueMap 烘焙瓦片。** 将 `plugins/BlueMap/maps/world_surface.conf` 的 `world` 指向已完成快照的 `world` 子目录，保留 `max-y: 319`，不改完整图的 `world.conf`。正式服运行时执行 `bluemap reload`；如果需要强制重烘焙旧瓦片，执行 `bluemap force-update world_surface`。**正式服是执行烘焙的进程，重渲的却是地表图，不是完整图。** 这一步占用正式服 CPU 和磁盘资源，但只读副本并写地表瓦片，不改写正式存档。用 `bluemap` 或控制台每分钟的状态播报查看进度；强制关机后队列清空不代表成功。烘焙后关闭网页高度开关，拉近和拉远检查同一位置，无需开启夜视。
+2. **临时 Paper 重算光照。** 脚本自动启动只监听本机的临时实例，让它重算天空光和方块光。这个实例只操作工作副本，也可以在正式服离线时运行。区块按区域分批，每轮正常保存退出后写检查点。`--light-batch-size` 可缩小每轮规模。用目录输入生成全量基线时，若完整裁切后中断，可用同一目标目录和源备份加 `--resume-light` 继续。看到 `surface-manifest.json` 才算快照生成完成。
+3. **正式服 BlueMap 烘焙瓦片。** 将 `plugins/BlueMap/maps/world_surface.conf` 的 `world` 指向已完成快照的 `world` 子目录，保留 `max-y: 319`。在正式服控制台依次执行 `bluemap reload light` 和 `bluemap update world_surface`，检查地表图并渲染有变化的区块。用 `bluemap` 或控制台每分钟的状态播报查看进度，并核对地表瓦片的写入时间。烘焙后关闭网页高度开关，拉近和拉远检查同一位置。
 4. **后续单向更新。** 用新备份和上一版清单生成增量副本，见下文。当前没有定时备份或自动发布。若要卸载正式服的烘焙负担，可另建独立 BlueMap 进程并在验收后发布地表瓦片；本服尚未部署这一方案。
 
-本次已完成的光照基线位于 `D:/Minecraft/服务器/BlueMapSurface/baseline-20261119-164745/world`。基线完成不等于网页瓦片已重渲完毕，后者以正式服的地表图渲染状态为准。
+当前地表图使用 `D:/Minecraft/服务器/BlueMapSurface/surface-20261229-184923/world`，源数据是 2026 年 12 月 25 日的 `26.3.zip`。原快照 `baseline-20261119-164745` 保留供回退。网页瓦片的更新进度以正式服的地表图渲染状态为准。
 
 手机地图在支持 Service Worker 的环境中会缓存已浏览的瓦片，上限 320 个，每个最多 384 KiB。版本号相同的地表瓦片优先从本机读取；发布新地表瓦片后要更新 `mcwws-tile-route.js` 中的 `SURFACE_TILE_VERSION`，并同时更新 BlueMap HTML 中该脚本的 `v` 参数。离线只可查看已缓存的资源和区域，地图首次打开及未访问过的区域需要网络。
 
@@ -148,6 +148,14 @@ flowchart TD
 ```powershell
 python scripts/prepare-bluemap-surface.py D:/BlueMapSurface/next --source D:/Backups/world-next --previous D:/BlueMapSurface/current
 ```
+
+如果备份是包含 `world/` 的 ZIP，可以直接传入归档路径。脚本读取世界元数据和所需区域，逐区释放临时解压文件。
+
+```powershell
+python scripts/prepare-bluemap-surface.py D:/BlueMapSurface/next --archive D:/Backups/server.zip --previous D:/BlueMapSurface/current --paper paper-26.3-277.jar --workers 6
+```
+
+如果上一批由不同 Paper 版本或世界元数据生成，先核对两批的维度和光照规则。确认兼容后可加 `--reuse-compatible-baseline`，脚本也会校验主世界的高度和光照设置。
 
 `--previous` 指向上一批已完成的目录（含 `surface-manifest.json`），不是其中的 `world` 子目录。脚本会比较裁切后的区块数据，只重算有变化的区域及其邻区；仅修改 Y≥320 的方块或旧光照时不触发重算。未受影响的区域直接复用；同盘时可能使用硬链接，所以生成的 `world` 只供 BlueMap 读取，不要用 Paper 打开或手动改写。备份、上一批地表图和现有瓦片不会被脚本修改。
 

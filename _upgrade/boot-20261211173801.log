@@ -1,0 +1,464 @@
+[17:25:09] [ServerMain/INFO]: [bootstrap] Running Java 25 (Java HotSpot(TM) 64-Bit Server VM 25.0.2+10-LTS-69; Oracle Corporation null) on Windows 11 10.0 (amd64)
+[17:25:09] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-273-main@f9a9898 (2026-12-01T09:41:35Z) for Minecraft 26.3
+[17:25:09] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[17:25:10] [ServerMain/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.4.20/kotlin-stdlib-2.4.20.pom
+[17:25:11] [ServerMain/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlin/kotlin-reflect/2.4.20/kotlin-reflect-2.4.20.pom
+[17:25:11] [ServerMain/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/kotlinx-serialization-json/1.13.0/kotlinx-serialization-json-1.13.0.pom
+[17:25:12] [ServerMain/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/kotlinx-serialization-bom/1.13.0/kotlinx-serialization-bom-1.13.0.pom
+[17:25:13] [ServerMain/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.13.0/kotlinx-serialization-json-jvm-1.13.0.pom
+[17:25:13] [ServerMain/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.4.10/kotlin-stdlib-2.4.10.pom
+[17:25:15] [ServerMain/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.13.0/kotlinx-serialization-core-jvm-1.13.0.pom
+[17:25:16] [ServerMain/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/kotlinx-serialization-cbor/1.13.0/kotlinx-serialization-cbor-1.13.0.pom
+[17:25:16] [ServerMain/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/kotlinx-serialization-cbor-jvm/1.13.0/kotlinx-serialization-cbor-jvm-1.13.0.pom
+[17:25:17] [ServerMain/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlin/kotlin-stdlib/2.4.20/kotlin-stdlib-2.4.20.jar
+[17:25:26] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-0-0/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlin/kotlin-reflect/2.4.20/kotlin-reflect-2.4.20.jar
+[17:25:26] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-0-1/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/kotlinx-serialization-json/1.13.0/kotlinx-serialization-json-1.13.0.jar
+[17:25:26] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-0-2/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/kotlinx-serialization-json-jvm/1.13.0/kotlinx-serialization-json-jvm-1.13.0.jar
+[17:25:26] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-0-4/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/kotlinx-serialization-cbor/1.13.0/kotlinx-serialization-cbor-1.13.0.jar
+[17:25:26] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-0-3/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/kotlinx-serialization-core-jvm/1.13.0/kotlinx-serialization-core-jvm-1.13.0.jar
+[17:25:27] [BasicRepositoryConnector-maven-central.storage-download.googleapis.com-0-4/INFO]: [MavenLibraryResolver] Downloading https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/kotlinx-serialization-cbor-jvm/1.13.0/kotlinx-serialization-cbor-jvm-1.13.0.jar
+[17:26:35] [ServerMain/INFO]: [PluginInitializerManager] Initialized 148 plugins
+[17:26:35] [ServerMain/INFO]: [PluginInitializerManager] Paper plugins (5):
+ - BKCommonLib (2.0.6), CommandAPI (12.1.0), CommandPrompterPaper (3.2.0), ProtocolLib (5.5.0-SNAPSHOT), Veinminer (2.14.1)
+[17:26:35] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (143):
+ - AdvancedAchievements (7.4.2), AdvancedGUI (2.2.10), AlchimiaVitae (Build 9 (git 95fc682)), AnvilPanel (${project.version}), AxiomPaper (6.0.1+26.3), BackpackPlus (1.5.6-beta), BanItem (3.7), BankPlus (6.4), BattlePass-Fork (v8.2.5), BetonQuest (3.3.0), BetterBags (1.2.1), BlueMap (5.31), BookNews (6.26), Bump (Build 43 (git 8952c73)), CMILib (1.6.1.4), Citizens (2.0.45-SNAPSHOT (build 4282)), CitizensGUI (1.12), ColorGradient (0.0.5-b1), ColoredAnvils (2.0.0), ColoredEnderChests (Build 6 (git bb51b4c)), CommandTimer (8.20.0), CoreChestsort (1.0.7), CreeperConfettiPro (4.2.0-bukkit), Cultivation (Build 16 (git efc77ed)), CurveBuilding (unspecified), DecentHolograms (2.10.2), DeluxeMenus (1.14.1-Release), Denizen (1.3.4-SNAPSHOT (build 7315-DEV)), Depenizen (2.1.1 (build 885)), DracFun (2.0.10), DyedBackpacks (Build 3 (git d4e0e45)), DynaTech (Build 83 (git 2e31d18)), EcoPower (Build 1 zh-CN(ybw0014) (git eca8ab1)), ElectricSpawners (Build 6 (git d54a6e6)), Essentials (2.22.0), EssentialsChat (2.22.0), EssentialsGeoIP (2.22.0), EssentialsSpawn (2.22.0), ExoticGarden (Build 17 (git 2a33c6d)), ExtraGear (Build 2 zh-CN(ybw0014) (git ff13031)), ExtraHeads (Build 7 (git 20065d1)), ExtraTools (Build 6 (git 204b2a5)), FNAmplifications (Build 14 (git d5faa38)), FakePlayerPlugin (2.0.3), FastAsyncWorldEdit (2.16.3+44adc13), FlowerPower (Build 8 (git 1e40794)), FluffyMachines (Build 40 (git 7583dd9)), FlyWithFood (2.0.7), FoliaCompatibleAPI (1.2.0), FoxyMachines (Build 34 (git 835ad8f)), GSit (3.9.0), Gastronomicon (Build 20 (git 72d0dbc)), GeneticChickengineering (Build 8 (git a6cd374)), Geyser-Spigot (2.12.2-SNAPSHOT), GriefPrevention (16.18.8), GuizhanLibPlugin (Build 62 (git aad97af)), HeadDB (6.0.0-rc.2), HotbarPets (Build 3 zh-CN(ybw0014) (git 92415a4)), ILoreEdit (2.7.2), InfiniteScoreboard (1.3.0), InfinityExpansion (Build 16 (git 850718f)), InventoryRollbackPlus (1.8.5), ItemCommand (1.3.3), ItemEdit (4.0.0), ItemNBTEdit (1.2.3), LiteSignIn (1.9.0.3), LiteXpansion (Build 35 (git 47857d1)), LuckPerms (5.5.95), MCWWS_AxiomSurvival (1.1.13), MCWWS_BuildBridge (1.1.1), MCWWS_EconomyLedger (1.1.0), MCWWS_IdeaAchievements (1.0.0), MCWWS_ImmersiveCreative (1.0.10), MCWWS_MultitoolFix (1.0.0), MCWWS_NewsArchive (1.1.0), MCWWS_PickBlockBuy (1.0.1), MCWWS_ResidenceQuiet (1.5.3), MCWWS_SFurnaceFix (1.0.0), MCWWS_UltimateAdvancements (1.0.0), MCWWS_UltimateShopFix (1.0.2), MCWWS_UltimateShopStash (1.0.2), MCWWS_UltimateTimberFix (1.4.0), MCWWS_WebHost (1.0.0), MCWWS_WorldEditSurvival (1.0.7), MobCapturer (Build 24 (git dc047fd)), MultitoolPlus (1.5.16), MyFirstAddon (Build 1 zh-CN(SlimefunGuguProject) (git 82208d8)), NBTAPI (2.16.2), One_day (${project.version}), ParticleNativeAPI (4.5.1), PlaceholderAPI (2.12.3), PlayerParticles (8.12), PluginPortal (3.8.7), PluginUpdater (1.0.11), PotionExpansion (Build 2 (git 81d4862)), PrivateStorage (Build 1 zh-CN(ybw0014) (git 7205ea3)), RandomBlockPlacement (1.2.0), Residence (6.0.2.4), Rtag (1.5.18), RykenSlimefunCustomizer (Build 2 (git d077b86)), SFCalc (Build 6 (git 3441e14)), SaneCrafting (0.1), ScreenInMC (2.0), ScriptBlockPlus (2.3.3), ScriptEntityPlus (1.2.3), Sentinel (2.9.4-SNAPSHOT (build 534)), ServerVariables (3.9.1), SetSpawn (5.5), Skript (2.17.2), SlimeGlue (Build 26 (git 435fd15)), SlimeTinker (Build 57 (git 41be204)), SlimeVoid (1.0), Slimefun (2f2a286-Beta), SlimefunLuckyBlocks (Build 4 (git 3ff0e5a)), SlimefunOreChunks (Build 1 zh-CN(ybw0014) (git 67879ed)), SlimefunWarfare (Build 12 (git 7f210c5)), SlimyBees (Build 1 zh-CN(SlimefunGuguProject) (git 810abc0)), SlimyRepair (Build 1 (git 790c41c)), SlimyTreeTaps (Build 2 zh-CN(ybw0014) (git 8a58b9f)), SoulJars (Build 10 (git 3bc8cab)), Supreme (Build 23 (git 98df1c4)), TCCoasters (2.0.1-SNAPSHOT), Train_Carts (2.0.5), TranscEndence (Build 11 (git 2352ccc)), UltimateAdvancementAPI (2.8.2), UltimateFood (1.5.0), UltimateShop (4.7.7), UltimateTimber (4.10.0), Vault (1.7.3-b131), ViaVersion (5.12.3), Webizen (0.2.6), WolfyUtilities (4.19.0.0), WorldEditSUI (1.8.0), WorldEditSlimefun (15), WorldGuard (7.0.21+2424-da30a99), ZMusic (2.10.3), ajLeaderboards (2.11.0), customcrafting (5.0-alpha.5), denizen-reflect (2.5.0), floodgate (2.2.5-SNAPSHOT (b138-fc99cfc)), skript-placeholders (1.7.2), skript-reflect (2.6.3), skript-yaml (1.7.2)
+[17:26:36] [ServerMain/INFO]: [CommandAPI] Loaded version PaperNMS_26_3
+[17:26:36] [ServerMain/INFO]: [CommandAPI] Hooked into Spigot successfully for Chat/ChatComponents
+[17:26:36] [ServerMain/INFO]: [CommandAPI] Hooked into Adventure for AdventureChat/AdventureChatComponents
+[17:26:36] [ServerMain/INFO]: [CommandAPI] Hooked into Paper for paper-specific API implementations
+[17:26:36] [ServerMain/INFO]: [CommandAPI] Loaded platform CommandAPIPaper > CommandAPIBukkit
+[17:26:38] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[17:26:38] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[17:26:38] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 334.8ms
+[17:26:40] [Worker-Main-8/INFO]: Loaded 1867 advancements
+[17:26:44] [Server thread/INFO]: Starting minecraft server version 26.3
+[17:26:44] [Server thread/INFO]: Loading properties
+[17:26:44] [Server thread/INFO]: This server is running Paper version 26.3-273-main@f9a9898 (2026-12-01T09:41:35Z) (Implementing API version 26.3.build.273-stable)
+[17:26:44] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[17:26:44] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[17:26:44] [Server thread/INFO]: Using 4 threads for Netty based IO
+[17:26:44] [Server thread/INFO]: [MoonriseCommon] Paper is using 6 worker threads, 1 I/O threads
+[17:26:44] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true (performance test)
+[17:26:44] [Server thread/INFO]: Default game type: SURVIVAL
+[17:26:44] [Server thread/INFO]: Generating keypair
+[17:26:44] [Server console handler/ERROR]: Caught previously unhandled exception :
+java.io.IOError: java.io.IOException: 句柄无效。
+	at org.jline.keymap.BindingReader.readCharacter(BindingReader.java:170) ~[jline-reader-3.20.0.jar:?]
+	at org.jline.keymap.BindingReader.readBinding(BindingReader.java:110) ~[jline-reader-3.20.0.jar:?]
+	at org.jline.keymap.BindingReader.readBinding(BindingReader.java:61) ~[jline-reader-3.20.0.jar:?]
+	at org.jline.reader.impl.LineReaderImpl.doReadBinding(LineReaderImpl.java:923) ~[jline-reader-3.20.0.jar:?]
+	at org.jline.reader.impl.LineReaderImpl.readBinding(LineReaderImpl.java:956) ~[jline-reader-3.20.0.jar:?]
+	at org.jline.reader.impl.LineReaderImpl.readLine(LineReaderImpl.java:651) ~[jline-reader-3.20.0.jar:?]
+	at org.jline.reader.impl.LineReaderImpl.readLine(LineReaderImpl.java:468) ~[jline-reader-3.20.0.jar:?]
+	at net.minecrell.terminalconsole.SimpleTerminalConsole.readCommands(SimpleTerminalConsole.java:158) ~[terminalconsoleappender-1.3.0.jar:?]
+	at net.minecrell.terminalconsole.SimpleTerminalConsole.start(SimpleTerminalConsole.java:141) ~[terminalconsoleappender-1.3.0.jar:?]
+	at net.minecraft.server.dedicated.DedicatedServer$1.run(DedicatedServer.java:175) ~[paper-26.3.jar:26.3-273-f9a9898]
+Caused by: java.io.IOException: 句柄无效。
+	at java.base/java.io.FileInputStream.read0(Native Method) ~[?:?]
+	at java.base/java.io.FileInputStream.read(FileInputStream.java:201) ~[?:?]
+	at java.base/java.io.FilterInputStream.read(FilterInputStream.java:71) ~[?:?]
+	at org.jline.utils.PumpThread.lambda$runLoop$0(PumpThread.java:84) ~[jline-terminal-4.4.6.jar:?]
+	at org.jline.utils.PumpThread.timedRead(PumpThread.java:177) ~[jline-terminal-4.4.6.jar:?]
+	at org.jline.utils.PumpThread.readAndDispatch(PumpThread.java:155) ~[jline-terminal-4.4.6.jar:?]
+	at org.jline.utils.PumpThread.runLoop(PumpThread.java:111) ~[jline-terminal-4.4.6.jar:?]
+	at org.jline.utils.PumpThread.runLoop(PumpThread.java:84) ~[jline-terminal-4.4.6.jar:?]
+	at org.jline.utils.NonBlockingInputStreamImpl.run(NonBlockingInputStreamImpl.java:201) ~[jline-terminal-4.4.6.jar:?]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+[17:26:44] [Server thread/INFO]: Starting Minecraft server on *:25565
+[17:26:44] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[17:26:44] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[17:26:44] [Server thread/ERROR]: [ModernPluginLoadingStrategy] Could not load 'plugins\customcrafting-5.0-alpha.5-paper-26.3.jar' in 'plugins'
+org.bukkit.plugin.UnknownDependencyException: Unknown/missing dependency plugins: [scafall]. Please download and install these plugins to run 'customcrafting'.
+	at io.papermc.paper.plugin.entrypoint.strategy.modern.ModernPluginLoadingStrategy.loadProviders(ModernPluginLoadingStrategy.java:82) ~[paper-26.3.jar:26.3-273-f9a9898]
+	at io.papermc.paper.plugin.storage.SimpleProviderStorage.enter(SimpleProviderStorage.java:38) ~[paper-26.3.jar:26.3-273-f9a9898]
+	at io.papermc.paper.plugin.entrypoint.LaunchEntryPointHandler.enter(LaunchEntryPointHandler.java:39) ~[paper-26.3.jar:26.3-273-f9a9898]
+	at org.bukkit.craftbukkit.CraftServer.loadPlugins(CraftServer.java:532) ~[paper-26.3.jar:26.3-273-f9a9898]
+	at net.minecraft.server.dedicated.DedicatedServer.initServer(DedicatedServer.java:297) ~[paper-26.3.jar:26.3-273-f9a9898]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1251) ~[paper-26.3.jar:26.3-273-f9a9898]
+	at net.minecraft.server.MinecraftServer.lambda$spin$0(MinecraftServer.java:300) ~[paper-26.3.jar:26.3-273-f9a9898]
+	at java.base/java.lang.Thread.run(Thread.java:1474) ~[?:?]
+[17:26:45] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loading 4 libraries... please wait
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library D:\Minecraft\服务器\26.3\libraries\ch\ethz\globis\phtree\phtree\2.8.2\phtree-2.8.2.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library D:\Minecraft\服务器\26.3\libraries\org\joml\joml\1.10.9\joml-1.10.9.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library D:\Minecraft\服务器\26.3\libraries\it\unimi\dsi\fastutil\8.5.16\fastutil-8.5.16.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library D:\Minecraft\服务器\26.3\libraries\team\unnamed\mocha\3.0.0\mocha-3.0.0.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library D:\Minecraft\服务器\26.3\libraries\org\javassist\javassist\3.30.2-GA\javassist-3.30.2-GA.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [Citizens] Loaded library D:\Minecraft\服务器\26.3\libraries\org\jetbrains\annotations\24.0.1\annotations-24.0.1.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [Denizen] Loading 2 libraries... please wait
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [Denizen] Loaded library D:\Minecraft\服务器\26.3\libraries\org\mongodb\mongodb-driver-sync\4.8.1\mongodb-driver-sync-4.8.1.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [Denizen] Loaded library D:\Minecraft\服务器\26.3\libraries\org\mongodb\bson\4.8.1\bson-4.8.1.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [Denizen] Loaded library D:\Minecraft\服务器\26.3\libraries\org\mongodb\mongodb-driver-core\4.8.1\mongodb-driver-core-4.8.1.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [Denizen] Loaded library D:\Minecraft\服务器\26.3\libraries\org\mongodb\bson-record-codec\4.8.1\bson-record-codec-4.8.1.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [Denizen] Loaded library D:\Minecraft\服务器\26.3\libraries\redis\clients\jedis\4.3.1\jedis-4.3.1.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [Denizen] Loaded library D:\Minecraft\服务器\26.3\libraries\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [Denizen] Loaded library D:\Minecraft\服务器\26.3\libraries\org\apache\commons\commons-pool2\2.11.1\commons-pool2-2.11.1.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [Denizen] Loaded library D:\Minecraft\服务器\26.3\libraries\org\json\json\20220320\json-20220320.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [Denizen] Loaded library D:\Minecraft\服务器\26.3\libraries\com\google\code\gson\gson\2.8.9\gson-2.8.9.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [BlueMap] Loading 1 libraries... please wait
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [BlueMap] Loaded library D:\Minecraft\服务器\26.3\libraries\com\flowpowered\flow-math\1.0.3\flow-math-1.0.3.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [WolfyUtilities] Loading 3 libraries... please wait
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [WolfyUtilities] Loaded library D:\Minecraft\服务器\26.3\libraries\com\google\inject\guice\5.1.0\guice-5.1.0.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [WolfyUtilities] Loaded library D:\Minecraft\服务器\26.3\libraries\javax\inject\javax.inject\1\javax.inject-1.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [WolfyUtilities] Loaded library D:\Minecraft\服务器\26.3\libraries\aopalliance\aopalliance\1.0\aopalliance-1.0.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [WolfyUtilities] Loaded library D:\Minecraft\服务器\26.3\libraries\com\google\guava\guava\30.1-jre\guava-30.1-jre.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [WolfyUtilities] Loaded library D:\Minecraft\服务器\26.3\libraries\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [WolfyUtilities] Loaded library D:\Minecraft\服务器\26.3\libraries\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [WolfyUtilities] Loaded library D:\Minecraft\服务器\26.3\libraries\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [WolfyUtilities] Loaded library D:\Minecraft\服务器\26.3\libraries\org\checkerframework\checker-qual\3.5.0\checker-qual-3.5.0.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [WolfyUtilities] Loaded library D:\Minecraft\服务器\26.3\libraries\com\google\errorprone\error_prone_annotations\2.3.4\error_prone_annotations-2.3.4.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [WolfyUtilities] Loaded library D:\Minecraft\服务器\26.3\libraries\com\google\j2objc\j2objc-annotations\1.3\j2objc-annotations-1.3.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [WolfyUtilities] Loaded library D:\Minecraft\服务器\26.3\libraries\org\apache\commons\commons-lang3\3.12.0\commons-lang3-3.12.0.jar
+[17:26:46] [Server thread/INFO]: [SpigotLibraryLoader] [WolfyUtilities] Loaded library D:\Minecraft\服务器\26.3\libraries\it\unimi\dsi\fastutil\8.5.6\fastutil-8.5.6.jar
+[17:26:47] [Server thread/INFO]: [me.wolfyscript.lib.org.reflections.Reflections] Reflections took 233 ms to scan 1 urls, producing 916 keys and 3327 values
+[17:26:47] [Server thread/INFO]: [WolfyUtilities] Register Default StackIdentifiers
+[17:26:47] [Server thread/WARN]: [org.bukkit.craftbukkit.legacy.CraftLegacy] Initializing Legacy Material Support. Unless you have legacy plugins and/or data this is a bug!
+[17:26:53] [Server thread/WARN]: Legacy plugin Webizen v0.2.6 does not specify an api-version.
+[17:26:54] [Server thread/WARN]: Legacy plugin One_day v${project.version} does not specify an api-version.
+[17:26:54] [Server thread/INFO]: [SpigotLibraryLoader] [HeadDB] Loading 1 libraries... please wait
+[17:26:54] [Server thread/INFO]: [SpigotLibraryLoader] [HeadDB] Loaded library D:\Minecraft\服务器\26.3\libraries\org\xerial\sqlite-jdbc\3.47.0.0\sqlite-jdbc-3.47.0.0.jar
+[17:26:54] [Server thread/INFO]: [SpigotLibraryLoader] [BackpackPlus] Loading 3 libraries... please wait
+[17:26:54] [Server thread/INFO]: [SpigotLibraryLoader] [BackpackPlus] Loaded library D:\Minecraft\服务器\26.3\libraries\com\zaxxer\HikariCP\4.0.3\HikariCP-4.0.3.jar
+[17:26:54] [Server thread/INFO]: [SpigotLibraryLoader] [BackpackPlus] Loaded library D:\Minecraft\服务器\26.3\libraries\org\slf4j\slf4j-api\2.0.0-alpha1\slf4j-api-2.0.0-alpha1.jar
+[17:26:54] [Server thread/INFO]: [SpigotLibraryLoader] [BackpackPlus] Loaded library D:\Minecraft\服务器\26.3\libraries\org\xerial\sqlite-jdbc\3.46.1.0\sqlite-jdbc-3.46.1.0.jar
+[17:26:54] [Server thread/INFO]: [SpigotLibraryLoader] [BackpackPlus] Loaded library D:\Minecraft\服务器\26.3\libraries\org\postgresql\postgresql\42.7.2\postgresql-42.7.2.jar
+[17:26:54] [Server thread/INFO]: [SpigotLibraryLoader] [BackpackPlus] Loaded library D:\Minecraft\服务器\26.3\libraries\org\checkerframework\checker-qual\3.42.0\checker-qual-3.42.0.jar
+[17:26:54] [Server thread/WARN]: Legacy plugin AdvancedGUI v2.2.10 does not specify an api-version.
+[17:26:54] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.12.3
+[17:26:54] [Server thread/INFO]: [ViaVersion] ViaVersion 5.12.3 is now loaded. Registering protocol transformers and injecting...
+[17:26:55] [Server thread/INFO]: [CommandPrompterPaper] Loading server plugin CommandPrompterPaper v3.2.0
+[17:26:55] [Server thread/INFO]: [LuckPerms] Loading server plugin LuckPerms v5.5.95
+[17:26:57] [Server thread/INFO]: [LuckPerms] Loading configuration...
+[17:26:57] [Server thread/INFO]: [Vault] Loading server plugin Vault v1.7.3-b131
+[17:26:57] [Server thread/INFO]: [FastAsyncWorldEdit] Loading server plugin FastAsyncWorldEdit v2.16.3+44adc13
+[17:26:58] [Server thread/INFO]: Got request to register class com.sk89q.worldedit.bukkit.BukkitServerInterface with WorldEdit [com.sk89q.worldedit.extension.platform.PlatformManager@44baa30]
+[17:26:58] [Server thread/INFO]: [PlaceholderAPI] Loading server plugin PlaceholderAPI v2.12.3
+[17:27:00] [Server thread/INFO]: [Slimefun] Loading server plugin Slimefun v2f2a286-Beta
+[17:27:00] [Server thread/INFO]: [SlimyTreeTaps] Loading server plugin SlimyTreeTaps vBuild 2 zh-CN(ybw0014) (git 8a58b9f)
+[17:27:00] [Server thread/INFO]: [GuizhanLibPlugin] Loading server plugin GuizhanLibPlugin vBuild 62 (git aad97af)
+[17:27:00] [Server thread/INFO]: [WorldGuard] Loading server plugin WorldGuard v7.0.21+2424-da30a99
+[17:27:00] [Server thread/INFO]: [LiteXpansion] Loading server plugin LiteXpansion vBuild 35 (git 47857d1)
+[17:27:00] [Server thread/INFO]: [Citizens] Loading server plugin Citizens v2.0.45-SNAPSHOT (build 4282)
+[17:27:00] [Server thread/INFO]: [ExoticGarden] Loading server plugin ExoticGarden vBuild 17 (git 2a33c6d)
+[17:27:00] [Server thread/INFO]: [InfinityExpansion] Loading server plugin InfinityExpansion vBuild 16 (git 850718f)
+[17:27:00] [Server thread/INFO]: [Denizen] Loading server plugin Denizen v1.3.4-SNAPSHOT (build 7315-DEV)
+[17:27:00] [Server thread/INFO]: [Essentials] Loading server plugin Essentials v2.22.0
+[17:27:00] [Server thread/INFO]: [BlueMap] Loading server plugin BlueMap v5.31
+[17:27:00] [Server thread/INFO]: [CMILib] Loading server plugin CMILib v1.6.1.4
+[17:27:00] [Server thread/INFO]: [ProtocolLib] Loading server plugin ProtocolLib v5.5.0-SNAPSHOT
+[17:27:00] [Server thread/INFO]: [DynaTech] Loading server plugin DynaTech vBuild 83 (git 2e31d18)
+[17:27:00] [Server thread/INFO]: [GriefPrevention] Loading server plugin GriefPrevention v16.18.8
+[17:27:00] [Server thread/INFO]: [floodgate] Loading server plugin floodgate v2.2.5-SNAPSHOT (b138-fc99cfc)
+[17:27:01] [Server thread/INFO]: [floodgate] 启动 Floodgate，耗时337ms
+[17:27:01] [Server thread/INFO]: [DecentHolograms] Loading server plugin DecentHolograms v2.10.2
+[17:27:01] [Server thread/INFO]: [Residence] Loading server plugin Residence v6.0.2.4
+[17:27:01] [Server thread/INFO]: [BKCommonLib] Loading server plugin BKCommonLib v2.0.6
+[17:27:03] [Server thread/INFO]: [TranscEndence] Loading server plugin TranscEndence vBuild 11 (git 2352ccc)
+[17:27:03] [Server thread/INFO]: [SlimefunWarfare] Loading server plugin SlimefunWarfare vBuild 12 (git 7f210c5)
+[17:27:03] [Server thread/INFO]: [FoliaCompatibleAPI] Loading server plugin FoliaCompatibleAPI v1.2.0
+[17:27:03] [Server thread/INFO]: [BetterBags] Loading server plugin BetterBags v1.2.1
+[17:27:03] [Server thread/INFO]: [UltimateShop] Loading server plugin UltimateShop v4.7.7
+[17:27:03] [Server thread/INFO]: [Train_Carts] Loading server plugin Train_Carts v2.0.5
+[17:27:04] [Server thread/INFO]: [Train_Carts] 0 detector rail regions loaded covering 0 blocks
+[17:27:04] [Server thread/INFO]: [Skript] Loading server plugin Skript v2.17.2
+[17:27:04] [Server thread/INFO]: [ScriptBlockPlus] Loading server plugin ScriptBlockPlus v2.3.3
+[17:27:04] [Server thread/INFO]: [SlimyRepair] Loading server plugin SlimyRepair vBuild 1 (git 790c41c)
+[17:27:04] [Server thread/INFO]: [PotionExpansion] Loading server plugin PotionExpansion vBuild 2 (git 81d4862)
+[17:27:04] [Server thread/INFO]: [DracFun] Loading server plugin DracFun v2.0.10
+[17:27:04] [Server thread/INFO]: [SoulJars] Loading server plugin SoulJars vBuild 10 (git 3bc8cab)
+[17:27:04] [Server thread/INFO]: [SlimeGlue] Loading server plugin SlimeGlue vBuild 26 (git 435fd15)
+[17:27:04] [Server thread/INFO]: [SlimefunLuckyBlocks] Loading server plugin SlimefunLuckyBlocks vBuild 4 (git 3ff0e5a)
+[17:27:04] [Server thread/INFO]: [SlimyBees] Loading server plugin SlimyBees vBuild 1 zh-CN(SlimefunGuguProject) (git 810abc0)
+[17:27:04] [Server thread/INFO]: [HotbarPets] Loading server plugin HotbarPets vBuild 3 zh-CN(ybw0014) (git 92415a4)
+[17:27:04] [Server thread/INFO]: [EcoPower] Loading server plugin EcoPower vBuild 1 zh-CN(ybw0014) (git eca8ab1)
+[17:27:04] [Server thread/INFO]: [AlchimiaVitae] Loading server plugin AlchimiaVitae vBuild 9 (git 95fc682)
+[17:27:04] [Server thread/INFO]: [Cultivation] Loading server plugin Cultivation vBuild 16 (git efc77ed)
+[17:27:04] [Server thread/INFO]: [Gastronomicon] Loading server plugin Gastronomicon vBuild 20 (git 72d0dbc)
+[17:27:04] [Server thread/INFO]: [DyedBackpacks] Loading server plugin DyedBackpacks vBuild 3 (git d4e0e45)
+[17:27:04] [Server thread/INFO]: [ItemEdit] Loading server plugin ItemEdit v4.0.0
+[17:27:04] [Server thread/INFO]: [GeneticChickengineering] Loading server plugin GeneticChickengineering vBuild 8 (git a6cd374)
+[17:27:04] [Server thread/INFO]: [FluffyMachines] Loading server plugin FluffyMachines vBuild 40 (git 7583dd9)
+[17:27:04] [Server thread/INFO]: [ColoredEnderChests] Loading server plugin ColoredEnderChests vBuild 6 (git bb51b4c)
+[17:27:04] [Server thread/INFO]: [FlowerPower] Loading server plugin FlowerPower vBuild 8 (git 1e40794)
+[17:27:04] [Server thread/INFO]: [SlimeTinker] Loading server plugin SlimeTinker vBuild 57 (git 41be204)
+[17:27:04] [Server thread/INFO]: [PrivateStorage] Loading server plugin PrivateStorage vBuild 1 zh-CN(ybw0014) (git 7205ea3)
+[17:27:04] [Server thread/INFO]: [MobCapturer] Loading server plugin MobCapturer vBuild 24 (git dc047fd)
+[17:27:04] [Server thread/INFO]: [ExtraHeads] Loading server plugin ExtraHeads vBuild 7 (git 20065d1)
+[17:27:04] [Server thread/INFO]: [SFCalc] Loading server plugin SFCalc vBuild 6 (git 3441e14)
+[17:27:04] [Server thread/INFO]: [ElectricSpawners] Loading server plugin ElectricSpawners vBuild 6 (git d54a6e6)
+[17:27:04] [Server thread/INFO]: [Supreme] Loading server plugin Supreme vBuild 23 (git 98df1c4)
+[17:27:04] [Server thread/INFO]: [ExtraGear] Loading server plugin ExtraGear vBuild 2 zh-CN(ybw0014) (git ff13031)
+[17:27:04] [Server thread/INFO]: [Bump] Loading server plugin Bump vBuild 43 (git 8952c73)
+[17:27:04] [Server thread/INFO]: [FNAmplifications] Loading server plugin FNAmplifications vBuild 14 (git d5faa38)
+[17:27:04] [Server thread/INFO]: [SlimefunOreChunks] Loading server plugin SlimefunOreChunks vBuild 1 zh-CN(ybw0014) (git 67879ed)
+[17:27:04] [Server thread/INFO]: [FoxyMachines] Loading server plugin FoxyMachines vBuild 34 (git 835ad8f)
+[17:27:04] [Server thread/INFO]: [ExtraTools] Loading server plugin ExtraTools vBuild 6 (git 204b2a5)
+[17:27:04] [Server thread/INFO]: [MCWWS_EconomyLedger] Loading server plugin MCWWS_EconomyLedger v1.1.0
+[17:27:04] [Server thread/INFO]: [UltimateTimber] Loading server plugin UltimateTimber v4.10.0
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loading dependency org.slf4j:slf4j-api:2.0.11 from https://repo1.maven.org/maven2
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loaded dependency 'slf4j-api-2.0.11' successfully.
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] ----------------------------
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loading dependency org.reactivestreams:reactive-streams:1.0.2 from https://repo1.maven.org/maven2
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loaded dependency 'reactive-streams-1.0.2' successfully.
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] ----------------------------
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loading dependency com.h2database:h2:1.4.200 from https://repo1.maven.org/maven2
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loaded dependency 'h2-1.4.200' successfully.
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] ----------------------------
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loading dependency org.apache.commons:commons-text:1.12.0 from https://repo1.maven.org/maven2
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loaded dependency 'commons-text-1.12.0' successfully.
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] ----------------------------
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loading dependency org.mariadb.jdbc:mariadb-java-client:3.2.0 from https://repo1.maven.org/maven2
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loaded dependency 'mariadb-java-client-3.2.0' successfully.
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] ----------------------------
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loading dependency com.cryptomorin:XSeries:13.7.1 from https://repo.songoda.com/repository/third-party/
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loaded dependency 'XSeries-13.7.1' successfully.
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] ----------------------------
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loading dependency com.zaxxer:HikariCP:4.0.3 from https://repo1.maven.org/maven2
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loaded dependency 'HikariCP-4.0.3' successfully.
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] ----------------------------
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loading dependency org.jooq:jooq:3.14.16 from https://repo1.maven.org/maven2
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loaded dependency 'jooq-3.14.16' successfully.
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] ----------------------------
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loading dependency org.apache.commons:commons-lang3:3.14.0 from https://repo1.maven.org/maven2
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] Loaded dependency 'commons-lang3-3.14.0' successfully.
+[17:27:04] [Server thread/INFO]: [com.songoda.ultimatetimber.core.CoreLogger] [UltimateTimber] [SongodaCore] ----------------------------
+[17:27:04] [Server thread/INFO]: [ItemCommand] Loading server plugin ItemCommand v1.3.3
+[17:27:04] [Server thread/INFO]: [UltimateAdvancementAPI] Loading server plugin UltimateAdvancementAPI v2.8.2
+[17:27:07] [Server thread/INFO]: [UltimateAdvancementAPI] Downloaded library https://repo1.maven.org/maven2/dev/jorel/commandapi-paper-shade/12.1.0/commandapi-paper-shade-12.1.0.jar
+[17:27:07] [Server thread/INFO]: [UltimateAdvancementAPI] Relocations applied to .libs\dev\jorel\commandapi-paper-shade\12.1.0\commandapi-paper-shade-12.1.0.jar
+[17:27:07] [Server thread/INFO]: [MCWWS_UltimateShopStash] Loading server plugin MCWWS_UltimateShopStash v1.0.2
+[17:27:07] [Server thread/INFO]: [MultitoolPlus] Loading server plugin MultitoolPlus v1.5.16
+[17:27:07] [Server thread/INFO]: [BankPlus] Loading server plugin BankPlus v6.4
+[17:27:07] [Server thread/INFO]: [AdvancedAchievements] Loading server plugin AdvancedAchievements v7.4.2
+[17:27:07] [Server thread/INFO]: [AxiomPaper] Loading server plugin AxiomPaper v6.0.1+26.3
+[17:27:07] [Server thread/INFO]: [BetonQuest] Loading server plugin BetonQuest v3.3.0
+[17:27:07] [Server thread/INFO]: [Sentinel] Loading server plugin Sentinel v2.9.4-SNAPSHOT (build 534)
+[17:27:07] [Server thread/INFO]: [CommandAPI] Loading server plugin CommandAPI v12.1.0
+[17:27:07] [Server thread/INFO]: [PluginPortal] Loading server plugin PluginPortal v3.8.7
+[17:27:07] [Server thread/INFO]: [ZMusic] Loading server plugin ZMusic v2.10.3
+[17:27:07] [Server thread/INFO]: [WorldEditSUI] Loading server plugin WorldEditSUI v1.8.0
+[17:27:07] [Server thread/INFO]: [WorldEditSlimefun] Loading server plugin WorldEditSlimefun v15
+[17:27:07] [Server thread/INFO]: [WolfyUtilities] Loading server plugin WolfyUtilities v4.19.0.0
+[17:27:07] [Server thread/INFO]: [WolfyUtilities] Register JSON de-/serializers
+[17:27:07] [Server thread/INFO]: [WolfyUtilities] Register JSON Operators
+[17:27:07] [Server thread/INFO]: [WolfyUtilities] Register JSON Value Providers
+[17:27:07] [Server thread/INFO]: [WolfyUtilities] Register CustomItem NBT Checks
+[17:27:07] [Server thread/INFO]: [WolfyUtilities] Register CustomItem Actions
+[17:27:07] [Server thread/INFO]: [WolfyUtilities] Register CustomItem Events
+[17:27:07] [Server thread/INFO]: [WolfyUtilities] Register Particle Animators
+[17:27:07] [Server thread/INFO]: [WolfyUtilities] Register Particle Shapes
+[17:27:07] [Server thread/INFO]: [WolfyUtilities] Register Particle Timers
+[17:27:07] [Server thread/INFO]: [WolfyUtilities] Register Custom Block Data
+[17:27:07] [Server thread/INFO]: [WolfyUtilities] Register Custom Player Data
+[17:27:07] [Server thread/INFO]: [WolfyUtilities] Register NBT Query Nodes
+[17:27:07] [Server thread/INFO]: [Webizen] Loading server plugin Webizen v0.2.6
+[17:27:07] [Server thread/INFO]: [Veinminer] Loading server plugin Veinminer v2.14.1
+[17:27:07] [Server thread/INFO]: [Veinminer] Detected platform: Paper
+[17:27:07] [Server thread/INFO]: [UltimateFood] Loading server plugin UltimateFood v1.5.0
+[17:27:07] [Server thread/INFO]: [TCCoasters] Loading server plugin TCCoasters v2.0.1-SNAPSHOT
+[17:27:07] [Server thread/INFO]: [SlimeVoid] Loading server plugin SlimeVoid v1.0
+[17:27:07] [Server thread/INFO]: [skript-yaml] Loading server plugin skript-yaml v1.7.2
+[17:27:07] [Server thread/INFO]: [skript-reflect] Loading server plugin skript-reflect v2.6.3
+[17:27:07] [Server thread/INFO]: [skript-placeholders] Loading server plugin skript-placeholders v1.7.2
+[17:27:07] [Server thread/INFO]: [SetSpawn] Loading server plugin SetSpawn v5.5
+[17:27:07] [Server thread/INFO]: [ServerVariables] Loading server plugin ServerVariables v3.9.1
+[17:27:07] [Server thread/INFO]: [ScriptEntityPlus] Loading server plugin ScriptEntityPlus v1.2.3
+[17:27:07] [Server thread/INFO]: [ScreenInMC] Loading server plugin ScreenInMC v2.0
+[17:27:07] [Server thread/INFO]: [SaneCrafting] Loading server plugin SaneCrafting v0.1
+[17:27:07] [Server thread/INFO]: [RykenSlimefunCustomizer] Loading server plugin RykenSlimefunCustomizer vBuild 2 (git d077b86)
+[17:27:07] [Server thread/INFO]: [Rtag] Loading server plugin Rtag v1.5.18
+[17:27:07] [Server thread/INFO]: [Rtag] Found version 26.3 (data version = 5023, package = v26_3_R1)
+[17:27:08] [Server thread/INFO]: [RandomBlockPlacement] Loading server plugin RandomBlockPlacement v1.2.0
+[17:27:08] [Server thread/INFO]: [PluginUpdater] Loading server plugin PluginUpdater v1.0.11
+[17:27:08] [Server thread/INFO]: [PlayerParticles] Loading server plugin PlayerParticles v8.12
+[17:27:08] [Server thread/INFO]: [ParticleNativeAPI] Loading server plugin ParticleNativeAPI v4.5.1
+[17:27:08] [Server thread/INFO]: [One_day] Loading server plugin One_day v${project.version}
+[17:27:08] [Server thread/INFO]: [MCWWS_WorldEditSurvival] Loading server plugin MCWWS_WorldEditSurvival v1.0.7
+[17:27:08] [Server thread/INFO]: [MCWWS_WebHost] Loading server plugin MCWWS_WebHost v1.0.0
+[17:27:08] [Server thread/INFO]: [MCWWS_UltimateTimberFix] Loading server plugin MCWWS_UltimateTimberFix v1.4.0
+[17:27:08] [Server thread/INFO]: [MCWWS_UltimateShopFix] Loading server plugin MCWWS_UltimateShopFix v1.0.2
+[17:27:08] [Server thread/INFO]: [MCWWS_UltimateAdvancements] Loading server plugin MCWWS_UltimateAdvancements v1.0.0
+[17:27:08] [Server thread/INFO]: [MCWWS_SFurnaceFix] Loading server plugin MCWWS_SFurnaceFix v1.0.0
+[17:27:08] [Server thread/INFO]: [MCWWS_ResidenceQuiet] Loading server plugin MCWWS_ResidenceQuiet v1.5.3
+[17:27:08] [Server thread/INFO]: [MCWWS_PickBlockBuy] Loading server plugin MCWWS_PickBlockBuy v1.0.1
+[17:27:08] [Server thread/INFO]: [MCWWS_NewsArchive] Loading server plugin MCWWS_NewsArchive v1.1.0
+[17:27:08] [Server thread/INFO]: [MCWWS_MultitoolFix] Loading server plugin MCWWS_MultitoolFix v1.0.0
+[17:27:08] [Server thread/INFO]: [MCWWS_ImmersiveCreative] Loading server plugin MCWWS_ImmersiveCreative v1.0.10
+[17:27:08] [Server thread/INFO]: [MCWWS_IdeaAchievements] Loading server plugin MCWWS_IdeaAchievements v1.0.0
+[17:27:08] [Server thread/INFO]: [MCWWS_BuildBridge] Loading server plugin MCWWS_BuildBridge v1.1.1
+[17:27:08] [Server thread/INFO]: [MCWWS_AxiomSurvival] Loading server plugin MCWWS_AxiomSurvival v1.1.13
+[17:27:08] [Server thread/INFO]: [LiteSignIn] Loading server plugin LiteSignIn v1.9.0.3
+[17:27:08] [Server thread/INFO]: [ItemNBTEdit] Loading server plugin ItemNBTEdit v1.2.3
+[17:27:08] [Server thread/INFO]: [InventoryRollbackPlus] Loading server plugin InventoryRollbackPlus v1.8.5
+[17:27:08] [Server thread/INFO]: [InfiniteScoreboard] Loading server plugin InfiniteScoreboard v1.3.0
+[17:27:08] [Server thread/INFO]: [ILoreEdit] Loading server plugin ILoreEdit v2.7.2
+[17:27:08] [Server thread/INFO]: [HeadDB] Loading server plugin HeadDB v6.0.0-rc.2
+[17:27:08] [Server thread/INFO]: [GSit] Loading server plugin GSit v3.9.0
+[17:27:08] [Server thread/INFO]: [Geyser-Spigot] Loading server plugin Geyser-Spigot v2.12.2-SNAPSHOT
+[17:27:08] [Server thread/INFO]: [Geyser-Spigot] 正在加载扩展...
+[17:27:08] [Server thread/INFO]: [Geyser-Spigot] 已加载 0 个扩展
+[17:27:08] [Server thread/INFO]: [FlyWithFood] Loading server plugin FlyWithFood v2.0.7
+[17:27:08] [Server thread/INFO]: [FakePlayerPlugin] Loading server plugin FakePlayerPlugin v2.0.3
+[17:27:08] [Server thread/INFO]: [EssentialsSpawn] Loading server plugin EssentialsSpawn v2.22.0
+[17:27:08] [Server thread/INFO]: [EssentialsGeoIP] Loading server plugin EssentialsGeoIP v2.22.0
+[17:27:08] [Server thread/INFO]: [EssentialsChat] Loading server plugin EssentialsChat v2.22.0
+[17:27:08] [Server thread/INFO]: [Depenizen] Loading server plugin Depenizen v2.1.1 (build 885)
+[17:27:08] [Server thread/INFO]: [denizen-reflect] Loading server plugin denizen-reflect v2.5.0
+[17:27:08] [Server thread/INFO]: [DeluxeMenus] Loading server plugin DeluxeMenus v1.14.1-Release
+[17:27:08] [Server thread/WARN]: [DeluxeMenus] Could not setup a NMS hook for your server version! The following Item options will not work: nbt_int, nbt_ints, nbt_string and nbt_strings.
+[17:27:08] [Server thread/INFO]: [CurveBuilding] Loading server plugin CurveBuilding vunspecified
+[17:27:08] [Server thread/INFO]: [CreeperConfettiPro] Loading server plugin CreeperConfettiPro v4.2.0-bukkit
+[17:27:08] [Server thread/INFO]: [CoreChestsort] Loading server plugin CoreChestsort v1.0.7
+[17:27:08] [Server thread/INFO]: [CommandTimer] Loading server plugin CommandTimer v8.20.0
+[17:27:08] [Server thread/INFO]: [ColorGradient] Loading server plugin ColorGradient v0.0.5-b1
+[17:27:08] [Server thread/INFO]: [ColoredAnvils] Loading server plugin ColoredAnvils v2.0.0
+[17:27:08] [Server thread/INFO]: [CitizensGUI] Loading server plugin CitizensGUI v1.12
+[17:27:08] [Server thread/INFO]: [MyFirstAddon] Loading server plugin MyFirstAddon vBuild 1 zh-CN(SlimefunGuguProject) (git 82208d8)
+[17:27:08] [Server thread/INFO]: [BookNews] Loading server plugin BookNews v6.26
+[17:27:08] [Server thread/INFO]: [BattlePass-Fork] Loading server plugin BattlePass-Fork vv8.2.5
+[17:27:08] [Server thread/INFO]: [BanItem] Loading server plugin BanItem v3.7
+[17:27:08] [Server thread/INFO]: [BackpackPlus] Loading server plugin BackpackPlus v1.5.6-beta
+[17:27:08] [Server thread/INFO]: [AnvilPanel] Loading server plugin AnvilPanel v${project.version}
+[17:27:08] [Server thread/INFO]: [ajLeaderboards] Loading server plugin ajLeaderboards v2.11.0
+[17:27:08] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for gson
+[17:27:08] [Server thread/INFO]: [ajLeaderboards] Checksum matched for gson
+[17:27:08] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for jar-relocator
+[17:27:08] [Server thread/INFO]: [ajLeaderboards] Checksum matched for jar-relocator
+[17:27:08] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for asm
+[17:27:08] [Server thread/INFO]: [ajLeaderboards] Checksum matched for asm
+[17:27:08] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for asm-commons
+[17:27:08] [Server thread/INFO]: [ajLeaderboards] Checksum matched for asm-commons
+[17:27:08] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for gson
+[17:27:08] [Server thread/INFO]: [ajLeaderboards] Checksum matched for gson
+[17:27:08] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for HikariCP
+[17:27:08] [Server thread/INFO]: [ajLeaderboards] Checksum matched for HikariCP
+[17:27:08] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for slf4j-api
+[17:27:09] [Server thread/INFO]: [ajLeaderboards] Checksum matched for slf4j-api
+[17:27:09] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for h2
+[17:27:09] [Server thread/INFO]: [ajLeaderboards] Checksum matched for h2
+[17:27:09] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for okhttp
+[17:27:09] [Server thread/INFO]: [ajLeaderboards] Checksum matched for okhttp
+[17:27:09] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for okio
+[17:27:09] [Server thread/INFO]: [ajLeaderboards] Checksum matched for okio
+[17:27:09] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for okio-jvm
+[17:27:09] [Server thread/INFO]: [ajLeaderboards] Checksum matched for okio-jvm
+[17:27:09] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for kotlin-stdlib-jdk8
+[17:27:09] [Server thread/INFO]: [ajLeaderboards] Checksum matched for kotlin-stdlib-jdk8
+[17:27:09] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for kotlin-stdlib
+[17:27:09] [Server thread/INFO]: [ajLeaderboards] Checksum matched for kotlin-stdlib
+[17:27:10] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for kotlin-stdlib-common
+[17:27:10] [Server thread/INFO]: [ajLeaderboards] Checksum matched for kotlin-stdlib-common
+[17:27:10] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for annotations
+[17:27:10] [Server thread/INFO]: [ajLeaderboards] Checksum matched for annotations
+[17:27:10] [Server thread/INFO]: [ajLeaderboards] Verifying checksum for kotlin-stdlib-jdk7
+[17:27:10] [Server thread/INFO]: [ajLeaderboards] Checksum matched for kotlin-stdlib-jdk7
+[17:27:10] [Server thread/INFO]: [AdvancedGUI] Loading server plugin AdvancedGUI v2.2.10
+[17:27:10] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[17:27:10] [Server thread/INFO]: [LuckPerms] Enabling LuckPerms v5.5.95
+[17:27:10] [Server thread/INFO]:         __    
+[17:27:10] [Server thread/INFO]:   |    |__)   LuckPerms v5.5.95
+[17:27:10] [Server thread/INFO]:   |___ |      Running on Bukkit - Paper
+[17:27:10] [Server thread/INFO]: 
+[17:27:11] [Server thread/INFO]: [LuckPerms] Loading storage provider... [H2]
+[17:27:11] [Server thread/INFO]: [LuckPerms] Loading internal permission managers...
+[17:27:12] [Server thread/INFO]: [LuckPerms] Performing initial data load...
+[17:27:12] [Server thread/INFO]: [LuckPerms] Successfully enabled. (took 1993ms)
+[17:27:12] [Server thread/INFO]: [Vault] Enabling Vault v1.7.3-b131
+[17:27:12] [Server thread/INFO]: [Vault] [Economy] Essentials Economy found: Waiting
+[17:27:12] [Server thread/INFO]: [Vault] [Permission] SuperPermissions loaded as backup permission system.
+[17:27:12] [Server thread/INFO]: [Vault] Enabled Version 1.7.3-b131
+[17:27:12] [Server thread/INFO]: [LuckPerms] Registered Vault permission & chat hook.
+[17:27:12] [Server thread/INFO]: [FastAsyncWorldEdit] Enabling FastAsyncWorldEdit v2.16.3+44adc13
+[17:27:12] [Server thread/INFO]: [com.fastasyncworldedit.core.Fawe] LZ4 Compression Binding loaded successfully
+[17:27:12] [Server thread/INFO]: [com.fastasyncworldedit.core.Fawe] ZSTD Compression Binding loaded successfully
+[17:27:12] [Server thread/INFO]: Registering commands with com.sk89q.worldedit.bukkit.BukkitServerInterface
+[17:27:12] [Server thread/INFO]: WEPIF: Vault detected! Using Vault for permissions
+[17:27:12] [Server thread/INFO]: Using com.sk89q.worldedit.bukkit.adapter.impl.fawe.v26_3.PaperweightFaweAdapter as the Bukkit adapter
+[17:27:12] [Server thread/INFO]: [ProtocolLib] Enabling ProtocolLib v5.5.0-SNAPSHOT
+[17:27:12] [Server thread/INFO]: [BKCommonLib] Enabling BKCommonLib v2.0.6
+[17:27:12] [Server thread/INFO]: [BKCommonLib] BKCommonLib is running on Paper (26.3-273-f9a9898 | mojmap) : (Unknown) (Minecraft 26.3)
+[17:27:12] [Server thread/INFO]: [BKCommonLib.Network] Now using the ProtocolLib library to provide Packet Listener and Monitor support
+[17:27:12] [Server thread/INFO]: [BKCommonLib] [RegionChangeTracker] Region block changes will be notified from FastAsyncWorldEdit (>= v1.17)
+[17:27:13] [Server thread/INFO]: [BKCommonLib] Please wait while we get our code ready...
+[17:27:13] [Server thread/INFO]: [BKCommonLib] BKCommonLib version 2.0.6 (build: 2110) enabled! (0.505s)
+[17:27:13] [Server thread/INFO]: [FoliaCompatibleAPI] Enabling FoliaCompatibleAPI v1.2.0
+[17:27:13] [Server thread/INFO]: [FoliaCompatibleAPI] Currently running on bukkit
+[17:27:13] [Server thread/INFO]: [UltimateAdvancementAPI] Enabling UltimateAdvancementAPI v2.8.2
+[17:27:13] [Server thread/INFO]: [WolfyUtilities] Enabling WolfyUtilities v4.19.0.0
+[17:27:13] [Server thread/INFO]: [WolfyUtilities] Minecraft version: 26.3.0
+[17:27:13] [Server thread/INFO]: [WolfyUtilities] WolfyUtils version: 4.19.0.0
+[17:27:13] [Server thread/INFO]: [WolfyUtilities] Environment: PROD
+[17:27:13] [Server thread/INFO]: [WolfyUtilities] Loading Plugin integrations: 
+[17:27:13] [Server thread/INFO]: [WolfyUtilities]  - PlaceholderAPI
+[17:27:13] [Server thread/INFO]: [WolfyUtilities]  - Denizen
+[17:27:13] [Server thread/INFO]: [WolfyUtilities] Create & Init Plugin integrations: 
+[17:27:13] [Server thread/INFO]: [WolfyUtilities] Register API references
+[17:27:13] [Server thread/INFO]: [WolfyUtilities] Loading Creative Mode Tabs
+[17:27:13] [Server thread/INFO]: [Veinminer] Enabling Veinminer v2.14.1
+[17:27:13] [Server thread/INFO]: [ParticleNativeAPI] Enabling ParticleNativeAPI v4.5.1
+[17:27:13] [Server thread/INFO]: Preparing level "world"
+[17:27:14] [Server thread/INFO]: Loading 25 persistent chunks for level 'minecraft:overworld'...
+[17:27:14] [Server thread/INFO]: Preparing spawn area: 28%
+[17:27:14] [Server thread/INFO]: Prepared spawn area in 258 ms
+[17:27:14] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_nether'...
+[17:27:14] [Server thread/INFO]: Prepared spawn area in 2 ms
+[17:27:14] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[17:27:14] [Server thread/INFO]: Prepared spawn area in 1 ms
+[17:27:14] [Server thread/INFO]: Done preparing level "world" (0.945s)
+[17:27:14] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.12.3
+[17:27:14] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 26.3 (777)
+[17:27:14] [Server thread/WARN]: [ViaVersion] ViaVersion does not have any compatible versions for this server version!
+[17:27:14] [Server thread/WARN]: [ViaVersion] ViaVersion only supports newer client versions. Use ViaBackwards to allow older versions (ViaRewind for 1.7/1.8) to join.
+[17:27:14] [Server thread/WARN]: [ViaVersion] Get setup help at https://viaversion.com/setup or download ViaBackwards/ViaRewind directly at https://ci.viaversion.com/
+[17:27:14] [Server thread/WARN]: [ViaVersion] Need more help? Join our Discord at https://viaversion.com/discord
+[17:27:14] [Server thread/INFO]: [BKCommonLib] ViaVersion detected, will use it to detect player game versions
+[17:27:14] [Server thread/INFO]: [CommandPrompterPaper] Enabling CommandPrompterPaper v3.2.0
+[17:27:14] [Server thread/INFO]: [CommandPrompter] >> Loaded presets: 4 prompts, 2 post commands
+[17:27:14] [Server thread/WARN]: [CommandPrompter] >> No screen provider matches Minecraft 26.3.
+[17:27:14] [Server thread/WARN]: [CommandPrompter] >> Supported screen targets: [26.1, 26.2]; current server version: 26.3. GUI prompts will fall back to chat.
+[17:27:14] [Server thread/INFO]: [CommandPrompter] >>  ✓ LuckPermsHook hooked
+[17:27:14] [Server thread/INFO]: [CommandPrompter] >> Using default Bukkit chat listener
+[17:27:14] [Server thread/INFO]: [CommandPrompter] >> CommandPrompterPaper v3.2.0 enabled.
+[17:27:14] [Server thread/INFO]: [PlaceholderAPI] Enabling PlaceholderAPI v2.12.3
+[17:27:14] [DefaultDispatcher-worker-2/INFO]: [de.miraculixx.veinminer.Veinminer] veinminer is up to date
+[17:27:15] [Server thread/INFO]: [PlaceholderAPI] Fetching available expansion information...
+[17:27:15] [Server thread/INFO]: [WolfyUtilities] init PAPI event
+[17:27:15] [Server thread/INFO]: [WolfyUtilities] Enabled plugin integration for PlaceholderAPI
+[17:27:15] [Server thread/INFO]: [Slimefun] Enabling Slimefun v2f2a286-Beta
+[17:27:15] [Server thread/INFO]: [Slimefun] 正在创建文件夹...
+[17:27:15] [Server thread/INFO]: [Slimefun] 正在加载数据库...
+[17:27:15] [Server thread/WARN]: [Slimefun] 检测到 block-storage 连接池大小配置小于读写线程总和, 可能会导致性能问题
+[17:27:15] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] SlimefunHikariPool - Starting...
+[17:27:15] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] SlimefunHikariPool - Added connection org.sqlite.jdbc4.JDBC4Connection@22a9f62c
+[17:27:15] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] SlimefunHikariPool - Start completed.
+[17:27:15] [Server thread/INFO]: [Slimefun] 当前数据库版本 3
+[17:27:15] [Server thread/INFO]: [Slimefun] 已启用延时写入功能
+[17:27:15] [Server thread/WARN]: [Slimefun] 检测到 profile-storage 连接池大小配置小于读写线程总和, 可能会导致性能问题
+[17:27:15] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] SlimefunHikariPool - Starting...
+[17:27:15] [Server thread/INFO]: [com.zaxxer.hikari.pool.HikariPool] SlimefunHikariPool - Added connection org.sqlite.jdbc4.JDBC4Connection@469b4669
+[17:27:15] [Server thread/INFO]: [com.zaxxer.hikari.HikariDataSource] SlimefunHikariPool - Start completed.
+[17:27:15] [Server thread/INFO]: [Slimefun] 当前数据库版本 3
+[17:27:15] [Server thread/INFO]: [Slimefun] 正在加载语言文件...
+[17:27:15] [Server thread/INFO]: Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[17:27:15] [Server thread/INFO]: [Slimefun] Loaded language "zh-CN"
+[17:27:15] [Server thread/INFO]: [Slimefun] Available languages: en, de, fr, it, es, ru, pl, uk, sv, nl, da, cs, ro, bg, pt, pt-BR, hu, lv, sk, vi, id, zh-CN, zh-TW, ja, ko, he, ar, tr, fa, th, tl
+[17:27:15] [Server thread/INFO]: [Slimefun] 加载矿物资源...
+[17:27:15] [Slimefun Metrics/INFO]: [Slimefun] MetricsModule does not exist, downloading...
+[17:27:15] [Server thread/INFO]: [Slimefun] 加载自定义标签...
+[17:27:15] [Server thread/INFO]: [Slimefun] 加载物品...
+[17:27:15] [Server thread/INFO]: [Slimefun] 加载研究项目...
+[17:27:15] [Server thread/INFO]: [Slimefun] 加载 Wiki 页面...
+[17:27:15] [Server thread/INFO]: [Slimefun] 加载了 Slimefun 中 486 个物品的 Wiki 页面
+[17:27:15] [Server thread/INFO]: [Slimefun] 正在注册监听器...
+[17:27:15] [Server thread/INFO]: [Slimefun] 成功接入 Vault
+[17:27:15] [Server thread/INFO]: [Slimefun] 正在加载第三方插件支持...
+[17:27:15] [Server thread/INFO]: [Slimefun] Hooked into Plugin: PlaceholderAPI v2.12.3
+[17:27:15] [Server thread/INFO]: [PlaceholderAPI] Successfully registered internal expansion: slimefun [2f2a286-Beta]
+[17:27:15] [Server thread/INFO]: [Slimefun] Hooked into Plugin: WorldEdit v2.16.3+44adc13
+[17:27:16] [Server thread/INFO]: [Slimefun] Slimefun 完成加载, 耗时 1.21s
+[17:27:16] [Server thread/INFO]: [SlimyTreeTaps] Enabling SlimyTreeTaps vBuild 2 zh-CN(ybw0014) (git 8a58b9f)
+[17:27:16] [Server thread/INFO]: [GuizhanLibPlugin] Enabling GuizhanLibPlugin vBuild 62 (git aad97af)
+[17:27:16] [Server thread/INFO]: [GuizhanLibPlugin] 开始加载 Minecraft 本地化文件
+[17:27:16] [Server thread/INFO]: [GuizhanLibPlugin] 当前版本: 26.3
+[17:27:16] [Server thread/INFO]: [GuizhanLibPlugin] 当前版本的本地化文件不存在，正在尝试下载（15秒未完成下载则超时）
+[17:27:17] [Slimefun Metrics/INFO]: [Slimefun] # Starting download of MetricsModule build: #29
+[17:27:18] [Slimefun Metrics/WARN]: [Slimefun] Failed to start metrics as the file could not be downloaded.

@@ -1,0 +1,42 @@
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-fix\src\main\java\work\mcwws\ultimateshopfix\McwwsUltimateShopFixPlugin.java:3: ����: �Ҳ�������
+import cn.superiormc.ultimateshop.managers.LocateManager;
+                                          ^
+  ����:   �� LocateManager
+  λ��: ����� cn.superiormc.ultimateshop.managers
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-fix\src\main\java\work\mcwws\ultimateshopfix\SafeLocateManager.java:3: ����: �Ҳ�������
+import cn.superiormc.ultimateshop.managers.LocateManager;
+                                          ^
+  ����:   �� LocateManager
+  λ��: ����� cn.superiormc.ultimateshop.managers
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-fix\src\main\java\work\mcwws\ultimateshopfix\SafeLocateManager.java:11: ����: �Ҳ�������
+public final class SafeLocateManager extends LocateManager {
+                                             ^
+  ����: �� LocateManager
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-fix\src\main\java\work\mcwws\ultimateshopfix\ItemStacks.java:49: ����: [removal] ItemStack �е� getTranslationKey() �ѹ�ʱ, �ұ��Ϊ��ɾ��
+        addKey(keys, () -> safe == null ? null : safe.getTranslationKey());
+                                                     ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-fix\src\main\java\work\mcwws\ultimateshopfix\ItemStacks.java:81: ����: [removal] ItemStack �е� getTranslationKey() �ѹ�ʱ, �ұ��Ϊ��ɾ��
+            item.getTranslationKey();
+                ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-fix\src\main\java\work\mcwws\ultimateshopfix\McwwsUltimateShopFixPlugin.java:66: ����: �Ҳ�������
+        LocateManager current = LocateManager.locateManager;
+        ^
+  ����:   �� LocateManager
+  λ��: �� McwwsUltimateShopFixPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-fix\src\main\java\work\mcwws\ultimateshopfix\McwwsUltimateShopFixPlugin.java:66: ����: �Ҳ�������
+        LocateManager current = LocateManager.locateManager;
+                                ^
+  ����:   ���� LocateManager
+  λ��: �� McwwsUltimateShopFixPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-fix\src\main\java\work\mcwws\ultimateshopfix\SafeLocateManager.java:13: ����: �������Ḳ�ǻ�ʵ�ֳ����͵ķ���
+    @Override
+    ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-fix\src\main\java\work\mcwws\ultimateshopfix\SafeLocateManager.java:21: ����: �Ҳ�������
+            vanilla = super.getLocateName(safe);
+                      ^
+  ����:   ���� super
+  λ��: �� SafeLocateManager
+ע: D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-fix\src\main\java\work\mcwws\ultimateshopfix\BuyMoreStackLimit.javaʹ�û򸲸����ѹ�ʱ�� API��
+ע: �й���ϸ��Ϣ, ��ʹ�� -Xlint:deprecation ���±��롣
+7 ������
+2 ������

@@ -1,0 +1,7 @@
+D:\Minecraft\������\26.3\tools\mcwws-news-archive\src\main\java\work\mcwws\newsarchive\McwwsNewsArchivePlugin.java:106: ����: [removal] Sound �е� valueOf(@org.jetbrains.annotations.NotNull String) �ѹ�ʱ, �ұ��Ϊ��ɾ��
+            player.playSound(player.getLocation(), Sound.valueOf(name.toUpperCase()), 1f, 1f);
+                                                        ^
+ע: D:\Minecraft\������\26.3\tools\mcwws-news-archive\src\main\java\work\mcwws\newsarchive\ArchiveGui.javaʹ�û򸲸����ѹ�ʱ�� API��
+ע: �й���ϸ��Ϣ, ��ʹ�� -Xlint:deprecation ���±��롣
+1 ������
+Built D:\Minecraft\服务器\26.3\plugins\MCWWS_NewsArchive-1.1.0.jar

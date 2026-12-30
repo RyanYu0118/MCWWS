@@ -1,0 +1,212 @@
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:5: ����: �����work.mcwws.ultimateshopstash.catalog������
+import work.mcwws.ultimateshopstash.catalog.ShopCatalog;
+                                           ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:6: ����: �����work.mcwws.ultimateshopstash.collect������
+import work.mcwws.ultimateshopstash.collect.CollectListener;
+                                           ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:7: ����: �����work.mcwws.ultimateshopstash.collect������
+import work.mcwws.ultimateshopstash.collect.ShopBuyDepositListener;
+                                           ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:8: ����: �����work.mcwws.ultimateshopstash.command������
+import work.mcwws.ultimateshopstash.command.StashCommand;
+                                           ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:9: ����: �����work.mcwws.ultimateshopstash.exempt������
+import work.mcwws.ultimateshopstash.exempt.ExemptManager;
+                                          ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:10: ����: �����work.mcwws.ultimateshopstash.gui������
+import work.mcwws.ultimateshopstash.gui.WithdrawGuiListener;
+                                       ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:11: ����: �����work.mcwws.ultimateshopstash.gui������
+import work.mcwws.ultimateshopstash.gui.WithdrawMenu;
+                                       ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:12: ����: �����work.mcwws.ultimateshopstash.migrate������
+import work.mcwws.ultimateshopstash.migrate.UltraDepositoryMigrator;
+                                           ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:13: ����: �����work.mcwws.ultimateshopstash.papi������
+import work.mcwws.ultimateshopstash.papi.StashExpansion;
+                                        ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:14: ����: �����work.mcwws.ultimateshopstash.returning������
+import work.mcwws.ultimateshopstash.returning.PendingReturnManager;
+                                             ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:15: ����: �����work.mcwws.ultimateshopstash.shop������
+import work.mcwws.ultimateshopstash.shop.ShopDropListener;
+                                        ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:16: ����: �����work.mcwws.ultimateshopstash.shop������
+import work.mcwws.ultimateshopstash.shop.ShopLorePatcher;
+                                        ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:17: ����: �����work.mcwws.ultimateshopstash.shop������
+import work.mcwws.ultimateshopstash.shop.ShopReloadListener;
+                                        ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:18: ����: �����work.mcwws.ultimateshopstash.storage������
+import work.mcwws.ultimateshopstash.storage.StashStorage;
+                                           ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:19: ����: �����work.mcwws.ultimateshopstash.trade������
+import work.mcwws.ultimateshopstash.trade.TradeInterceptor;
+                                         ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:20: ����: �����work.mcwws.ultimateshopstash.util������
+import work.mcwws.ultimateshopstash.util.ChineseItemNames;
+                                        ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:21: ����: �����work.mcwws.ultimateshopstash.util������
+import work.mcwws.ultimateshopstash.util.Messages;
+                                        ^
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:31: ����: �Ҳ�������
+    private Messages messages;
+            ^
+  ����:   �� Messages
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:32: ����: �Ҳ�������
+    private ShopCatalog catalog;
+            ^
+  ����:   �� ShopCatalog
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:33: ����: �Ҳ�������
+    private StashStorage storage;
+            ^
+  ����:   �� StashStorage
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:34: ����: �Ҳ�������
+    private ExemptManager exemptManager;
+            ^
+  ����:   �� ExemptManager
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:35: ����: �Ҳ�������
+    private WithdrawMenu withdrawMenu;
+            ^
+  ����:   �� WithdrawMenu
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:36: ����: �Ҳ�������
+    private ShopLorePatcher lorePatcher;
+            ^
+  ����:   �� ShopLorePatcher
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:37: ����: �Ҳ�������
+    private PendingReturnManager pendingReturns;
+            ^
+  ����:   �� PendingReturnManager
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:45: ����: �Ҳ�������
+    public Messages messages() {
+           ^
+  ����:   �� Messages
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:49: ����: �Ҳ�������
+    public ShopCatalog catalog() {
+           ^
+  ����:   �� ShopCatalog
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:53: ����: �Ҳ�������
+    public StashStorage storage() {
+           ^
+  ����:   �� StashStorage
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:57: ����: �Ҳ�������
+    public ExemptManager exemptManager() {
+           ^
+  ����:   �� ExemptManager
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:61: ����: �Ҳ�������
+    public WithdrawMenu withdrawMenu() {
+           ^
+  ����:   �� WithdrawMenu
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:65: ����: �Ҳ�������
+    public ShopLorePatcher lorePatcher() {
+           ^
+  ����:   �� ShopLorePatcher
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:69: ����: �Ҳ�������
+    public PendingReturnManager pendingReturns() {
+           ^
+  ����:   �� PendingReturnManager
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:121: ����: �Ҳ�������
+        getServer().getPluginManager().registerEvents(new CollectListener(this), this);
+                                                          ^
+  ����:   �� CollectListener
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:122: ����: �Ҳ�������
+        getServer().getPluginManager().registerEvents(new ShopBuyDepositListener(this), this);
+                                                          ^
+  ����:   �� ShopBuyDepositListener
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:123: ����: �Ҳ�������
+        getServer().getPluginManager().registerEvents(new ShopDropListener(this), this);
+                                                          ^
+  ����:   �� ShopDropListener
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:124: ����: �Ҳ�������
+        getServer().getPluginManager().registerEvents(new WithdrawGuiListener(this), this);
+                                                          ^
+  ����:   �� WithdrawGuiListener
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:126: ����: �Ҳ�������
+        getServer().getPluginManager().registerEvents(new ShopReloadListener(this), this);
+                                                          ^
+  ����:   �� ShopReloadListener
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:127: ����: �Ҳ�������
+        getServer().getPluginManager().registerEvents(new TradeInterceptor(this), this);
+                                                          ^
+  ����:   �� TradeInterceptor
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:129: ����: �Ҳ�������
+        StashCommand command = new StashCommand(this);
+        ^
+  ����:   �� StashCommand
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:129: ����: �Ҳ�������
+        StashCommand command = new StashCommand(this);
+                                   ^
+  ����:   �� StashCommand
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:134: ����: �Ҳ�������
+            new StashExpansion(this).register();
+                ^
+  ����:   �� StashExpansion
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:137: ����: �Ҳ�������
+        new UltraDepositoryMigrator(this).runIfNeeded();
+            ^
+  ����:   �� UltraDepositoryMigrator
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:143: ����: �Ҳ�������
+        ChineseItemNames.reload(this);
+        ^
+  ����:   ���� ChineseItemNames
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:144: ����: �Ҳ�������
+        messages = new Messages(this);
+                       ^
+  ����:   �� Messages
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:145: ����: �Ҳ�������
+        catalog = new ShopCatalog(this);
+                      ^
+  ����:   �� ShopCatalog
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:147: ����: �Ҳ�������
+        storage = new StashStorage(this);
+                      ^
+  ����:   �� StashStorage
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:148: ����: �Ҳ�������
+        exemptManager = new ExemptManager(this);
+                            ^
+  ����:   �� ExemptManager
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:149: ����: �Ҳ�������
+        withdrawMenu = new WithdrawMenu(this);
+                           ^
+  ����:   �� WithdrawMenu
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:150: ����: �Ҳ�������
+        lorePatcher = new ShopLorePatcher(this);
+                          ^
+  ����:   �� ShopLorePatcher
+  λ��: �� McwwsUltimateShopStashPlugin
+D:\Minecraft\������\26.3\tools\mcwws-ultimateshop-stash\src\main\java\work\mcwws\ultimateshopstash\McwwsUltimateShopStashPlugin.java:151: ����: �Ҳ�������
+        pendingReturns = new PendingReturnManager(this);
+                             ^
+  ����:   �� PendingReturnManager
+  λ��: �� McwwsUltimateShopStashPlugin
+49 ������

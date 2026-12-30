@@ -1,0 +1,17 @@
+D:\Minecraft\������\26.3\tools\mcwws-web-host\src\main\java\work\mcwws\webhost\McwwsWebHostPlugin.java:10: ����: �޷�����Namespaced
+public final class McwwsWebHostPlugin extends JavaPlugin {
+                                              ^
+  �Ҳ���net.kyori.adventure.key.Namespaced�����ļ�
+D:\Minecraft\������\26.3\tools\mcwws-web-host\src\main\java\work\mcwws\webhost\McwwsWebHostPlugin.java:27: ����: �޷�����Nullable
+        long delay = Math.max(getPluginConfig().getLong("startup-delay-ticks", 60L), 0L);
+                                               ^
+  �Ҳ���org.jetbrains.annotations.Nullable�����ļ�
+D:\Minecraft\������\26.3\tools\mcwws-web-host\src\main\java\work\mcwws\webhost\McwwsWebHostPlugin.java:31: ����: �޷�����ForwardingAudience
+            getServer().getScheduler().runTaskLater(this, () -> webProcess.start(), delay);
+                       ^
+  �Ҳ���net.kyori.adventure.audience.ForwardingAudience�����ļ�
+D:\Minecraft\������\26.3\tools\mcwws-web-host\src\main\java\work\mcwws\webhost\McwwsWebHostPlugin.java:78: ����: �޷�����Audience
+            sender.sendMessage("��c[MCWWS] WebHost δ��ʼ����");
+                  ^
+  �Ҳ���net.kyori.adventure.audience.Audience�����ļ�
+4 ������

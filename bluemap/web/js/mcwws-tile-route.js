@@ -9,7 +9,7 @@
     }
     window.__mcwwsTileRouteInstalled = true;
     const STORAGE_KEY = 'mcwws-gis-render-above-320';
-    const SURFACE_TILE_VERSION = 'relit-20261120-1';
+    const SURFACE_TILE_VERSION = 'relit-20261229-1';
 
     function renderAbove320() {
         try {
