@@ -6,7 +6,8 @@ $paths = Get-McwwsClientJarPaths -ProjectRoot $PSScriptRoot -ModName 'MCWWS_Sing
 $lib = Join-Path $repo 'tools/mcwws-axiom-survival-client/lib'
 $dependencies = Get-ChildItem (Join-Path $repo 'libraries') -Recurse -File -Filter '*.jar' |
     Where-Object { $_.Name -match '^(gson-2\.14|datafixerupper-|brigadier-|fastutil-)' }
-$classPath = (@("$lib/minecraft-client-26.3.jar", "$lib/fabric-loader-0.19.5.jar") + $dependencies.FullName) -join ';'
+$mixin = Get-Item (Join-Path $lib 'sponge-mixin-*.jar')
+$classPath = (@("$lib/minecraft-client-26.3.jar", "$lib/fabric-loader-0.19.5.jar") + $mixin.FullName + $dependencies.FullName) -join ';'
 $javaBin = if ($env:JAVA_HOME) { Join-Path $env:JAVA_HOME 'bin' } else { 'C:/Program Files/Java/jdk-25.0.2/bin' }
 $classes = Join-Path $paths.BuildDir ('classes-' + [guid]::NewGuid())
 New-Item -ItemType Directory -Path $classes -Force | Out-Null

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "id": "mcwws_singleplayer_builder",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "name": "MCWWS_SingleplayerBuilder",
   "description": "AI 建造工具连接当前 Java 版单人世界",
   "authors": [
@@ -9,6 +9,7 @@
   ],
   "icon": "assets/mcwws_singleplayer_builder/icon.png",
   "environment": "client",
+  "mixins": ["singleplayer-builder.mixins.json"],
   "entrypoints": {
     "client": [
       "work.mcwws.singlebuilder.BuilderMod"

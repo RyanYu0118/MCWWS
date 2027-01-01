@@ -34,6 +34,8 @@ public final class BuilderMod implements ClientModInitializer {
     private static final Set<String> PROTOCOLS = Set.of("2025-03-26", "2025-06-18", "2025-11-25");
     private static final Set<String> GROUND = Set.of("minecraft:grass_block", "minecraft:dirt", "minecraft:coarse_dirt",
             "minecraft:rooted_dirt", "minecraft:stone", "minecraft:gravel", "minecraft:cobblestone");
+    private static HttpServer http;
+    private static ExecutorService httpExecutor;
     private Plan pending;
     private Plan lastBuild;
 
@@ -44,14 +46,34 @@ public final class BuilderMod implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         try {
-            var http = HttpServer.create(new InetSocketAddress("127.0.0.1", PORT), 8);
+            http = HttpServer.create(new InetSocketAddress("127.0.0.1", PORT), 8);
             http.createContext("/mcp", this::handle);
-            http.setExecutor(Executors.newSingleThreadExecutor());
+            httpExecutor = Executors.newSingleThreadExecutor(
+                    Thread.ofPlatform().daemon().name("MCWWS-SingleplayerBuilder-HTTP").factory());
+            http.setExecutor(httpExecutor);
             http.start();
             System.out.println("[MCWWS_SingleplayerBuilder] http://127.0.0.1:8766/mcp");
         } catch (IOException e) {
             System.err.println("[MCWWS_SingleplayerBuilder] Unable to bind localhost: " + e.getMessage());
+        } catch (RuntimeException e) {
+            stopHttp();
+            throw e;
         }
+    }
+
+    public static void stopHttp() {
+        if (http == null) return;
+
+        try {
+            http.stop(0);
+        } finally {
+            http = null;
+            if (httpExecutor != null) {
+                httpExecutor.shutdownNow();
+                httpExecutor = null;
+            }
+        }
+        System.out.println("[MCWWS_SingleplayerBuilder] HTTP server stopped");
     }
 
     private void handle(HttpExchange exchange) throws IOException {

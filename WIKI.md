@@ -566,7 +566,7 @@ Skript `portable_crafter_place.sk` 在服务端强制拦截违规放置。
 
 ### 8.1.2 单人世界 AI 建造（测试版）
 
-Java 26.3 玩家可安装 Fabric 模组 **MCWWS_SingleplayerBuilder**。进入未共享的单人世界后，在本机桌面 AI 添加 Streamable HTTP MCP，地址为 `http://127.0.0.1:8766/mcp`。0.2.0 支持 AI 按笔记生成逐格方案，预览坐标范围、材料和覆盖清单，确认后施工。每份通用方案最多 2048 格，玩家可以选择强制覆盖，并撤销当前世界会话的最后一笔施工。旧版 12×3 万圣节石路入口仍可使用。[下载模组](https://github.com/RyanYu0118/MCWWS/releases/download/singleplayer-builder-v0.2.0/MCWWS_SingleplayerBuilder-0.2.0.jar)。构建与连接说明见 [单人建造模组](tools/mcwws-singleplayer-builder/README.md)。
+Java 26.3 玩家可安装 Fabric 模组 **MCWWS_SingleplayerBuilder**。进入未共享的单人世界后，在本机桌面 AI 添加 Streamable HTTP MCP，地址为 `http://127.0.0.1:8766/mcp`。模组支持 AI 按笔记生成逐格方案，预览坐标范围、材料和覆盖清单，确认后施工。每份通用方案最多 2048 格，玩家可以选择强制覆盖，并撤销当前世界会话的最后一笔施工。旧版 12×3 万圣节石路入口仍可使用。0.2.1 修复退出游戏后本地 HTTP 服务和线程池仍在运行的问题。修复版的构建与安装说明见 [单人建造模组](tools/mcwws-singleplayer-builder/README.md)。
 
 
 ### 8.2 曲线与曲面

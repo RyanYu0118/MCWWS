@@ -52,6 +52,7 @@ actor-player: YourName
 | `fawe_copy` / `fawe_paste` / `fawe_undo` / `fawe_redo` | 剪贴板与撤销 |
 | `fawe_schem_list` / `fawe_schem_load` / `fawe_schem_paste` | schematic |
 | `schem_index_status` / `schem_search` / `schem_info` / `schem_reindex` | 本地 Litematica 参考库检索（建建筑前先搜） |
+| `schem_contact_sheet` | 把指定的本地投影渲染成一张 16:9 PNG |
 
 ## Litematica 参考库索引
 
@@ -76,5 +77,26 @@ npm run schem:index:quick
 ```json
 "MCWWS_SCHEM_ROOT": "D:/Minecraft/游戏主体/.minecraft/schematics"
 ```
+
+## 投影缩略图
+
+`schem_contact_sheet` 支持 `.schem` 和 `.litematic`。用 `paths` 选择投影库内的文件，或用 `directory` 选择子目录。子目录有 `投影清单.csv` 时，可以用 `numbers` 按编号和输入顺序选取。单张图最多 120 份。
+
+```json
+{
+  "directory": "中世纪小镇房屋投影",
+  "numbers": [1, 10, 24],
+  "title": "中世纪小镇房屋候选"
+}
+```
+
+在运行 MCP 的电脑上安装 Python 和 `nbtlib`、`numpy`、`Pillow`。渲染复用本地 Minecraft Build Design 的 Atlas 和已安装的 Minecraft 客户端方块模型。
+
+- `MCWWS_PREVIEW_PYTHON` 可指定 Python 可执行文件。
+- `MCWWS_ATLAS_DIR` 可指定包含 `assets.py` 的 Atlas 目录。
+- `MCWWS_PREVIEW_CLIENT_JAR` 可指定客户端 JAR，默认使用本地 Java 26.3。
+- `MCWWS_PREVIEW_DIR` 可指定输出目录，默认是 `D:/Minecraft/服务器/概念设计图`。
+
+工具返回 PNG 路径、尺寸和失败文件。渲染在本地完成，MCP 响应直接返回路径，需要看图时再打开 PNG。
 
 仅监听 `127.0.0.1`，Bearer token 鉴权。管理端工具，不走网页商城 `:8002`。

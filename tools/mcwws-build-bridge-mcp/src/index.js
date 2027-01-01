@@ -3,6 +3,8 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { Agent, fetch as undiciFetch } from "undici";
 import { z } from "zod";
+import { spawn } from "node:child_process";
+import { fileURLToPath } from "node:url";
 import {
   buildIndex,
   indexStatus,
@@ -69,6 +71,35 @@ const server = new McpServer({
   name: "mcwws-build-bridge",
   version: "1.0.0",
 });
+
+function renderSchematicContactSheet(args, signal) {
+  const script = fileURLToPath(new URL("../scripts/render-schem-contact-sheet.py", import.meta.url));
+  return new Promise((resolve, reject) => {
+    const child = spawn(process.env.MCWWS_PREVIEW_PYTHON || "python", ["-X", "utf8", script], {
+      signal,
+      stdio: ["pipe", "pipe", "pipe"],
+      windowsHide: true,
+    });
+    let stdout = "";
+    let stderr = "";
+    child.stdout.setEncoding("utf8").on("data", (chunk) => { stdout += chunk; });
+    child.stderr.setEncoding("utf8").on("data", (chunk) => { stderr += chunk; });
+    child.on("error", reject);
+    child.stdin.on("error", reject);
+    child.on("close", (code) => {
+      if (code !== 0) {
+        reject(new Error(stderr.trim() || `Schematic renderer exited with code ${code}`));
+        return;
+      }
+      try {
+        resolve(JSON.parse(stdout));
+      } catch (error) {
+        reject(error);
+      }
+    });
+    child.stdin.end(JSON.stringify({ root: DEFAULT_SCHEM_ROOT, ...args }), "utf8");
+  });
+}
 
 server.tool(
   "list_players",
@@ -411,6 +442,29 @@ server.tool(
       return toolResult(schemInfo(p));
     } catch (e) {
       return toolError(e);
+    }
+  }
+);
+
+server.tool(
+  "schem_contact_sheet",
+  "Render selected local .schem and .litematic files into one 16:9 PNG. Returns the file path, dimensions, and any failed previews. No Minecraft server connection is needed.",
+  {
+    paths: z.array(z.string().min(1)).max(120).optional()
+      .describe("Schematic paths inside the local library, relative to its root or absolute"),
+    directory: z.string().min(1).optional()
+      .describe("A directory inside the local schematic library to scan recursively"),
+    numbers: z.array(z.number().int().positive()).min(1).max(120).optional()
+      .describe("Specific IDs in the chosen directory's 投影清单.csv, in desired order"),
+    title: z.string().min(1).max(100).optional(),
+    name: z.string().regex(/^[a-zA-Z0-9][a-zA-Z0-9_-]{0,79}$/).optional()
+      .describe("Name for the PNG without its extension; defaults to a unique name"),
+  },
+  async (args, { signal }) => {
+    try {
+      return toolResult(await renderSchematicContactSheet(args, signal));
+    } catch (error) {
+      return toolError(error);
     }
   }
 );

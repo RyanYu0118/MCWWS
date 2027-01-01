@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "work.mcwws.singlebuilder.mixin",
+  "client": ["MinecraftCloseMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -8,9 +8,11 @@ Minecraft Java 26.3、Fabric Loader 0.19.5 或兼容的新版本、Java 25。
 地址为 http://127.0.0.1:8766/mcp。保存连接后确认能看到
 player_status、preview_halloween_road、build_halloween_road 和
 undo_last_build。无状态 JSON 传输，游戏启动时监听本机端口。
+0.2.1 在退出客户端时关闭 HTTP 服务和请求线程池。更新时先把旧版 JAR
+备份到 mods 目录之外，再把新版本放入 mods 目录。
 如果切换到 AI 窗口时游戏会暂停，请用并排窗口运行或关掉游戏的失焦暂停。
 
-## 下载
+## 历史版下载
 
 [下载 0.2.0（Fabric / Java 26.3）](https://github.com/RyanYu0118/MCWWS/releases/download/singleplayer-builder-v0.2.0/MCWWS_SingleplayerBuilder-0.2.0.jar)
 
